@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mcanince2/gardrop/actions/workflows/ci.yml"><img src="https://github.com/mcanince2/gardrop/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python">
   <img src="https://img.shields.io/badge/flask-3.x-000000.svg" alt="Flask">
   <img src="https://img.shields.io/badge/AI-Google%20Gemini-ff7a59.svg" alt="Gemini">
