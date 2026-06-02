@@ -28,6 +28,14 @@
 - **Pinterest import** *(optional)* — pull clothing photos straight from your boards.
 - **Local-first** — everything runs on your machine in a SQLite database; no cloud account required.
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/wardrobe.png" alt="Gardrop wardrobe & virtual try-on" width="100%">
+</p>
+
+<p align="center"><i>Your digital closet — browse items by category, build outfits, and preview them on an AI model.</i></p>
+
 ## 📦 Requirements
 
 - Python 3.10+
