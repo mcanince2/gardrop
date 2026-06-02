@@ -1,0 +1,3713 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>GARDROP</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.js"></script>
+<style>
+/* ════════════════════════════════════════════════════════════════════════
+   GARDROP — Luxury Fashion Wardrobe
+   Palette: Obsidian / Ivory / Navy
+   ════════════════════════════════════════════════════════════════════════ */
+:root, [data-theme="dark"] {
+  --black: #0a0a0f;
+  --black-warm: #111118;
+  --navy: #1a2744;
+  --navy-light: #243352;
+  --navy-muted: rgba(26,39,68,0.55);
+  --ivory: #f0f0f5;
+  --ivory-dim: #b0b0be;
+  --ivory-faint: #6a6a7e;
+  --surface: #141419;
+  --card: #1a1a22;
+  --border: rgba(240,240,245,0.08);
+  --border-strong: rgba(240,240,245,0.14);
+  --success: #16a34a;
+  --danger: #dc2626;
+  --checker-a: var(--surface);
+  --checker-b: var(--black-warm);
+  --radius: 2px;
+  --radius-md: 6px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+}
+
+[data-theme="light"] {
+  --black: #ffffff;
+  --black-warm: #f5f5f7;
+  --navy: #1a2744;
+  --navy-light: #2a3f66;
+  --navy-muted: rgba(26,39,68,0.15);
+  --ivory: #0a0a0f;
+  --ivory-dim: #3a3a4a;
+  --ivory-faint: #7a7a8e;
+  --surface: #f0f0f3;
+  --card: #ffffff;
+  --border: rgba(10,10,15,0.08);
+  --border-strong: rgba(10,10,15,0.14);
+  --success: #16a34a;
+  --danger: #dc2626;
+  --checker-a: #e8e8ec;
+  --checker-b: #f2f2f5;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+
+body {
+  font-family: var(--font-body);
+  background: var(--black);
+  color: var(--ivory);
+  overflow-x: hidden;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.01em;
+}
+
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:3px}
+
+/* ── SVG Icon System ── */
+.icon {
+  width: 20px; height: 20px;
+  fill: none; stroke: currentColor;
+  stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.icon-sm { width: 16px; height: 16px; }
+.icon-lg { width: 24px; height: 24px; }
+.icon-xl { width: 32px; height: 32px; }
+.icon-hero { width: 48px; height: 48px; stroke-width: 1; }
+
+/* ── App Shell ── */
+#app { display: flex; flex-direction: column; height: 100dvh; }
+
+/* ── Header ── */
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 24px;
+  background: rgba(10,10,15,0.92);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+}
+.header-brand {
+  font-family: var(--font-display);
+  font-size: 26px; font-weight: 300;
+  letter-spacing: 8px; text-transform: uppercase;
+  color: var(--ivory);
+}
+.header-meta {
+  font-size: 10px; font-weight: 500;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: var(--ivory-faint);
+}
+.header-icon-btn {
+  width: 32px; height: 32px;
+  background: none; border: 1px solid var(--border);
+  color: var(--ivory-faint);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all 0.25s;
+  border-radius: 50%;
+}
+.header-icon-btn:hover { color: var(--ivory); border-color: var(--ivory-dim); }
+
+/* ── Main ── */
+.main {
+  flex: 1; overflow-y: auto;
+  padding-bottom: calc(72px + var(--safe-bottom));
+}
+
+/* ── Tabs ── */
+.tab-content {
+  display: none; padding: 24px;
+  animation: tabReveal 0.4s cubic-bezier(0.22,1,0.36,1);
+}
+.tab-content.active { display: block; }
+@keyframes tabReveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Bottom Nav ── */
+.bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  display: flex; align-items: stretch;
+  background: rgba(10,10,15,0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-top: 1px solid var(--border);
+  padding: 0 0 var(--safe-bottom);
+  z-index: 200;
+  height: 72px;
+}
+.nav-item {
+  flex: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 5px;
+  border: none; background: none; color: var(--ivory-faint);
+  font-size: 9px; font-weight: 500; font-family: var(--font-body);
+  letter-spacing: 1.5px; text-transform: uppercase;
+  cursor: pointer; transition: color 0.3s; position: relative;
+}
+.nav-item::after {
+  content: ''; position: absolute; top: 0; left: 50%;
+  transform: translateX(-50%); width: 0; height: 1px;
+  background: var(--ivory); transition: width 0.3s;
+}
+.nav-item.active { color: var(--ivory); }
+.nav-item.active::after { width: 32px; }
+.nav-item .icon { transition: transform 0.2s; }
+.nav-item:active .icon { transform: scale(0.9); }
+
+.nav-item.add-btn { position: relative; }
+.nav-item.add-btn .nav-add-circle {
+  width: 44px; height: 44px;
+  border: 1px solid var(--ivory-faint);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s;
+  margin-top: -8px;
+}
+.nav-item.add-btn.active .nav-add-circle,
+.nav-item.add-btn:hover .nav-add-circle {
+  background: var(--navy);
+  border-color: var(--navy-light);
+}
+
+/* ── Typography ── */
+.section-header {
+  margin-bottom: 24px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 300;
+  letter-spacing: 2px;
+}
+.section-sub {
+  font-size: 12px; color: var(--ivory-faint);
+  letter-spacing: 0.5px; margin-top: 6px;
+  line-height: 1.6;
+}
+
+/* ── Category Filter ── */
+.cat-filter {
+  display: flex; gap: 6px; overflow-x: auto;
+  padding: 0 0 20px; scrollbar-width: none;
+}
+.cat-filter::-webkit-scrollbar { display: none; }
+.cat-chip {
+  flex-shrink: 0;
+  padding: 8px 18px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ivory-faint);
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 1px; text-transform: uppercase;
+  cursor: pointer; transition: all 0.25s;
+  font-family: var(--font-body);
+  display: flex; align-items: center; gap: 6px;
+}
+.cat-chip:hover { border-color: var(--ivory-dim); color: var(--ivory-dim); }
+.cat-chip.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--ivory);
+}
+
+/* ── Item Grid ── */
+.item-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+@media(min-width:600px) { .item-grid { grid-template-columns: repeat(4,1fr); gap: 3px; } }
+@media(min-width:900px) { .item-grid { grid-template-columns: repeat(5,1fr); gap: 3px; } }
+
+.item-card {
+  position: relative;
+  background: var(--card);
+  aspect-ratio: 3/4;
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid transparent;
+  transition: border-color 0.3s;
+}
+.item-card:hover { border-color: var(--border-strong); }
+.item-card.selected { border-color: var(--navy-light); }
+.item-card.selected::after {
+  content: ''; position: absolute; inset: 0;
+  border: 2px solid var(--navy-light);
+  pointer-events: none;
+}
+.item-card img {
+  width: 100%; height: 100%; object-fit: contain;
+  padding: 12px;
+  background: repeating-conic-gradient(var(--surface) 0% 25%, var(--black-warm) 0% 50%) 50%/12px 12px;
+}
+.item-card .item-label {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 8px 10px 10px;
+  background: linear-gradient(transparent, rgba(10,10,15,0.9));
+  font-size: 10px; font-weight: 400;
+  letter-spacing: 0.5px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.item-card .item-cat {
+  position: absolute; top: 8px; left: 8px;
+  padding: 3px 8px;
+  background: var(--navy);
+  font-size: 8px; font-weight: 600;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: rgba(240,240,245,0.85);
+}
+.item-card .delete-btn {
+  position: absolute; top: 8px; right: 8px;
+  width: 28px; height: 28px;
+  background: rgba(10,10,15,0.7); border: 1px solid var(--border);
+  color: var(--ivory-dim); cursor: pointer;
+  display: none; align-items: center; justify-content: center;
+  backdrop-filter: blur(8px); transition: all 0.2s;
+}
+.item-card:hover .delete-btn { display: flex; }
+.item-card .delete-btn:hover { color: var(--danger); border-color: var(--danger); }
+
+/* ── Purchase Toggle ── */
+.purchase-toggle {
+  display: flex; align-items: center; gap: 0;
+  background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: 2px; overflow: hidden; margin-bottom: 16px;
+}
+.purchase-toggle-btn {
+  flex: 1; padding: 10px 16px;
+  background: transparent; border: none;
+  color: var(--ivory-faint); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.8px; text-transform: uppercase;
+  cursor: pointer; transition: all 0.25s;
+  font-family: var(--font-body);
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  position: relative;
+}
+.purchase-toggle-btn:first-child { border-right: 1px solid var(--border-strong); }
+.purchase-toggle-btn.active {
+  background: var(--navy); color: var(--ivory);
+}
+.purchase-toggle-btn .toggle-count {
+  font-size: 10px; font-weight: 600;
+  background: rgba(240,240,245,0.1); padding: 2px 7px;
+  border-radius: 10px; min-width: 20px; text-align: center;
+}
+.purchase-toggle-btn.active .toggle-count {
+  background: rgba(240,240,245,0.2);
+}
+
+.item-card .purchase-badge {
+  position: absolute; bottom: 40px; left: 8px;
+  padding: 3px 8px; font-size: 8px; font-weight: 700;
+  letter-spacing: 0.8px; text-transform: uppercase;
+  border-radius: 2px; pointer-events: none;
+}
+.item-card .purchase-badge.owned {
+  background: var(--success); color: #fff;
+}
+.item-card .purchase-badge.wishlist {
+  background: var(--navy-light); color: var(--ivory);
+}
+.item-card .purchase-btn {
+  position: absolute; bottom: 62px; right: 8px;
+  width: 28px; height: 28px;
+  background: rgba(10,10,15,0.7); border: 1px solid var(--border);
+  color: var(--ivory-dim); cursor: pointer;
+  display: none; align-items: center; justify-content: center;
+  backdrop-filter: blur(8px); transition: all 0.2s; font-size: 14px;
+}
+.item-card:hover .purchase-btn { display: flex; }
+.item-card .purchase-btn:hover { color: var(--success); border-color: var(--success); }
+
+/* ── Upload Zone ── */
+.upload-zone {
+  border: 1px solid var(--border-strong);
+  padding: 56px 24px;
+  text-align: center;
+  background: var(--surface);
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.upload-zone::before {
+  content: '';
+  position: absolute; inset: 4px;
+  border: 1px dashed var(--border-strong);
+  pointer-events: none;
+  transition: border-color 0.3s;
+}
+.upload-zone:hover, .upload-zone.dragover {
+  border-color: var(--navy);
+}
+.upload-zone:hover::before, .upload-zone.dragover::before {
+  border-color: var(--navy-light);
+}
+.upload-zone .icon-hero {
+  color: var(--ivory-faint);
+  margin-bottom: 16px;
+}
+.upload-zone p {
+  color: var(--ivory-dim);
+  font-size: 13px; letter-spacing: 0.3px;
+}
+.upload-zone .upload-hint {
+  font-size: 11px; color: var(--ivory-faint);
+  margin-top: 8px;
+}
+
+.camera-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 28px;
+  background: var(--navy);
+  color: var(--ivory); font-size: 11px; font-weight: 500;
+  letter-spacing: 2px; text-transform: uppercase;
+  border: none; cursor: pointer; margin-top: 20px;
+  font-family: var(--font-body);
+  transition: all 0.25s;
+}
+.camera-btn:hover { background: var(--navy-light); }
+.camera-btn:active { transform: scale(0.97); }
+
+/* ── Processing Overlay ── */
+.processing-overlay {
+  position: fixed; inset: 0; z-index: 500;
+  background: rgba(10,10,15,0.95);
+  display: none; align-items: center; justify-content: center;
+  flex-direction: column; gap: 24px;
+}
+.processing-overlay.active { display: flex; }
+
+.spinner {
+  width: 40px; height: 40px;
+  border: 1px solid var(--border);
+  border-top-color: var(--ivory);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg) } }
+
+.processing-text {
+  font-family: var(--font-display);
+  font-size: 18px; font-weight: 300;
+  letter-spacing: 2px;
+}
+.processing-sub {
+  font-size: 12px; color: var(--ivory-faint);
+  text-align: center; max-width: 260px;
+  line-height: 1.6;
+}
+
+/* ── Model Card ── */
+.models-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media(min-width:600px) { .models-grid { grid-template-columns: repeat(3, 1fr); } }
+@media(min-width:900px) { .models-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.model-card {
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  position: relative;
+}
+.model-card img {
+  width: 100%; aspect-ratio: 3/4; object-fit: cover;
+  display: block;
+}
+.model-card .model-info {
+  padding: 10px 12px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-top: 1px solid var(--border);
+}
+.model-card .model-name {
+  font-family: var(--font-display);
+  font-size: 14px; font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* ── Try-On Layout ── */
+.tryon-layout { display: flex; flex-direction: column; gap: 20px; }
+@media(min-width:768px) {
+  .tryon-layout { flex-direction: row; }
+  .tryon-preview { flex: 1; }
+  .tryon-sidebar { width: 340px; }
+}
+
+.tryon-preview {
+  background: var(--card);
+  border: 1px solid var(--border);
+  min-height: 320px;
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+.tryon-preview img {
+  max-width: 100%; max-height: 520px; object-fit: contain;
+}
+.tryon-placeholder { text-align: center; color: var(--ivory-faint); padding: 48px; }
+.tryon-placeholder .icon-hero { margin-bottom: 20px; opacity: 0.3; }
+.tryon-placeholder p {
+  font-size: 13px; letter-spacing: 0.5px;
+}
+
+.tryon-sidebar { display: flex; flex-direction: column; gap: 12px; }
+
+/* ── Settings ── */
+.setting-group {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+.setting-group label {
+  display: block;
+  font-size: 9px; font-weight: 600;
+  color: var(--ivory-faint);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.setting-group select,
+.setting-group input,
+.setting-group textarea {
+  width: 100%; padding: 10px 12px;
+  background: var(--black);
+  border: 1px solid var(--border-strong);
+  color: var(--ivory);
+  font-size: 13px; font-family: var(--font-body);
+  outline: none; transition: border-color 0.25s;
+  letter-spacing: 0.3px;
+}
+.setting-group select:focus,
+.setting-group input:focus,
+.setting-group textarea:focus {
+  border-color: var(--navy-light);
+}
+.setting-group select { cursor: pointer; }
+.setting-group textarea { resize: vertical; min-height: 64px; }
+
+/* ── Selected Items Bar ── */
+.selected-items-bar {
+  display: flex; gap: 6px; flex-wrap: wrap; padding: 4px 0;
+}
+.selected-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--navy-muted);
+  background: rgba(26,39,68,0.2);
+  font-size: 11px; color: var(--ivory-dim);
+  letter-spacing: 0.5px;
+}
+.selected-tag button {
+  background: none; border: none;
+  color: var(--ivory-faint); cursor: pointer;
+  font-size: 13px; line-height: 1;
+  transition: color 0.2s;
+}
+.selected-tag button:hover { color: var(--danger); }
+
+/* ── Generate Button ── */
+.generate-btn {
+  width: 100%; padding: 16px;
+  background: var(--navy);
+  border: none;
+  color: var(--ivory); font-size: 11px; font-weight: 600;
+  letter-spacing: 3px; text-transform: uppercase;
+  cursor: pointer; font-family: var(--font-body);
+  transition: all 0.3s;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+}
+.generate-btn:hover { background: var(--navy-light); }
+.generate-btn:active { transform: scale(0.98); }
+.generate-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+/* ── Suggestions ── */
+.suggestion-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.suggestion-chip {
+  padding: 7px 14px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ivory-dim);
+  font-size: 11px; letter-spacing: 0.5px;
+  cursor: pointer; font-family: var(--font-body);
+  transition: all 0.25s;
+}
+.suggestion-chip:hover {
+  border-color: var(--navy-light);
+  background: rgba(26,39,68,0.15);
+  color: var(--ivory);
+}
+
+/* ── Gallery Grid ── */
+.gallery-grid {
+  display: grid; grid-template-columns: repeat(2,1fr);
+  gap: 2px;
+}
+@media(min-width:600px) { .gallery-grid { grid-template-columns: repeat(3,1fr); } }
+
+.gallery-card {
+  overflow: hidden;
+  background: var(--card);
+  position: relative; cursor: pointer;
+}
+.gallery-card img {
+  width: 100%; aspect-ratio: 3/4;
+  object-fit: cover; display: block;
+  transition: transform 0.4s;
+}
+.gallery-card:hover img { transform: scale(1.03); }
+.gallery-card .gallery-actions {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 10px;
+  background: linear-gradient(transparent, rgba(10,10,15,0.85));
+  display: flex; justify-content: flex-end; gap: 6px;
+  opacity: 0; transition: opacity 0.3s;
+}
+.gallery-card:hover .gallery-actions { opacity: 1; }
+.gallery-card .gallery-date {
+  position: absolute; top: 10px; left: 10px;
+  padding: 4px 8px;
+  background: rgba(10,10,15,0.7);
+  backdrop-filter: blur(8px);
+  font-size: 9px; color: var(--ivory-faint);
+  letter-spacing: 1px; text-transform: uppercase;
+}
+
+/* ── Buttons ── */
+.btn {
+  padding: 8px 16px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ivory-dim);
+  font-size: 11px; font-weight: 500;
+  font-family: var(--font-body);
+  letter-spacing: 1px; text-transform: uppercase;
+  cursor: pointer; transition: all 0.25s;
+}
+.btn:hover { border-color: var(--ivory-dim); color: var(--ivory); }
+.btn-primary { background: var(--navy); border-color: var(--navy); color: var(--ivory); }
+.btn-primary:hover { background: var(--navy-light); }
+.btn-danger { border-color: rgba(248,113,113,0.3); color: var(--danger); }
+.btn-danger:hover { background: rgba(248,113,113,0.08); }
+.btn-sm { padding: 6px 12px; font-size: 10px; }
+
+/* ── Toast ── */
+.toast {
+  position: fixed; top: 20px; left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 28px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  color: var(--ivory); font-size: 13px;
+  letter-spacing: 0.3px;
+  z-index: 1000;
+  animation: toastIn 0.3s, toastOut 0.3s 2.7s forwards;
+}
+.toast.success { border-left: 2px solid var(--success); }
+.toast.error { border-left: 2px solid var(--danger); }
+@keyframes toastIn { from{opacity:0;transform:translateX(-50%) translateY(-16px)} }
+@keyframes toastOut { to{opacity:0;transform:translateX(-50%) translateY(-16px)} }
+
+/* ── Empty State ── */
+.empty-state {
+  text-align: center; padding: 72px 24px; color: var(--ivory-faint);
+}
+.empty-state .icon-hero { margin-bottom: 20px; opacity: 0.2; }
+.empty-state h3 {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 300;
+  color: var(--ivory-dim);
+  letter-spacing: 2px; margin-bottom: 8px;
+}
+.empty-state p {
+  font-size: 13px; max-width: 280px;
+  margin: 0 auto; line-height: 1.6;
+}
+
+/* ── Modals ── */
+.modal-overlay {
+  position: fixed; inset: 0; z-index: 400;
+  background: rgba(0,0,0,0.7);
+  display: none; align-items: flex-end; justify-content: center;
+}
+.modal-overlay.active { display: flex; }
+.modal {
+  width: 100%; max-width: 520px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 28px 24px;
+  max-height: 85vh; overflow-y: auto;
+  animation: slideUp 0.35s cubic-bezier(0.22,1,0.36,1);
+}
+@keyframes slideUp { from{transform:translateY(100%)} }
+.modal h3 {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 300;
+  letter-spacing: 2px; margin-bottom: 20px;
+}
+
+/* Pinterest */
+.pin-board-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md);
+  cursor: pointer; overflow: hidden; transition: border-color 0.2s;
+}
+.pin-board-card:hover { border-color: #E60023; }
+.pin-board-card img { width: 100%; height: 80px; object-fit: cover; }
+.pin-board-card .pin-board-info { padding: 8px; }
+.pin-board-card .pin-board-name { font-size: 12px; font-weight: 500; letter-spacing: 0.3px; }
+.pin-board-card .pin-board-count { font-size: 10px; color: var(--ivory-faint); margin-top: 2px; }
+
+.pin-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md);
+  cursor: pointer; overflow: hidden; position: relative; transition: border-color 0.2s, transform 0.15s;
+}
+.pin-card:hover { border-color: #E60023; transform: translateY(-2px); }
+.pin-card.importing { opacity: 0.5; pointer-events: none; }
+.pin-card.imported { border-color: var(--success); }
+.pin-card.imported::after {
+  content: ''; position: absolute; top: 6px; right: 6px;
+  width: 20px; height: 20px; border-radius: 50%; background: var(--success);
+  display: flex; align-items: center; justify-content: center;
+}
+.pin-card img { width: 100%; height: 120px; object-fit: cover; }
+.pin-card .pin-title {
+  padding: 6px 8px; font-size: 10px; color: var(--ivory-dim);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pin-loading {
+  display: flex; align-items: center; justify-content: center; padding: 40px;
+  color: var(--ivory-faint); font-size: 12px; gap: 8px;
+}
+
+.preview-modal {
+  position: fixed; inset: 0; z-index: 500;
+  background: rgba(10,10,15,0.97);
+  display: none; align-items: center; justify-content: center;
+  flex-direction: column;
+}
+.preview-modal.active { display: flex; }
+.preview-modal img {
+  max-width: 92%; max-height: 82vh;
+  object-fit: contain;
+}
+.preview-modal .close-preview {
+  position: absolute; top: 20px; right: 20px;
+  background: none; border: 1px solid var(--border);
+  color: var(--ivory); width: 40px; height: 40px;
+  cursor: pointer; display: flex;
+  align-items: center; justify-content: center;
+  transition: border-color 0.2s;
+}
+.preview-modal .close-preview:hover { border-color: var(--ivory-dim); }
+
+/* ── Model Selector Grid ── */
+.model-select-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 8px;
+}
+.model-select-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  cursor: pointer; transition: border-color 0.25s;
+}
+.model-select-card.selected { border-color: var(--navy-light); }
+.model-select-card img {
+  width: 100%; aspect-ratio: 3/4;
+  object-fit: cover; display: block;
+}
+.model-select-card .ms-name {
+  padding: 6px; text-align: center;
+  font-size: 10px; font-weight: 500;
+  letter-spacing: 0.5px;
+  background: var(--card);
+  border-top: 1px solid var(--border);
+}
+
+/* ── Divider ── */
+.divider {
+  width: 100%; height: 1px;
+  background: var(--border);
+  margin: 8px 0;
+}
+
+/* ── Theme Switcher ── */
+.theme-switcher {
+  display: flex; gap: 2px;
+  background: var(--black); border: 1px solid var(--border);
+  padding: 3px;
+}
+.theme-btn {
+  flex: 1; padding: 10px;
+  background: transparent; border: none;
+  color: var(--ivory-faint); font-size: 11px; font-weight: 500;
+  letter-spacing: 1px; text-transform: uppercase;
+  cursor: pointer; font-family: var(--font-body);
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  transition: all 0.25s;
+}
+.theme-btn:hover { color: var(--ivory-dim); }
+.theme-btn.active { background: var(--navy); color: #f0f0f5; }
+
+/* ── Bulk Upload ── */
+.bulk-progress-bar {
+  width: 160px; height: 3px;
+  background: var(--border);
+  margin-top: 6px;
+  overflow: hidden;
+}
+.bulk-progress-fill {
+  height: 100%; width: 0%;
+  background: var(--navy-light);
+  transition: width 0.4s;
+}
+.bulk-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 12px; max-height: 60vh; overflow-y: auto;
+}
+@media(min-width:600px) { .bulk-grid { grid-template-columns: repeat(3, 1fr); } }
+@media(min-width:900px) { .bulk-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.bulk-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+}
+.bulk-card.processing { opacity: 0.5; }
+.bulk-card.error { border-color: var(--danger); }
+.bulk-card .bulk-thumb {
+  width: 100%; aspect-ratio: 3/4;
+  object-fit: contain; display: block;
+  padding: 8px;
+  background: repeating-conic-gradient(var(--surface) 0% 25%, var(--black-warm) 0% 50%) 50%/10px 10px;
+}
+.bulk-card .bulk-spinner-wrap {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(10,10,15,0.7);
+}
+.bulk-card .bulk-fields {
+  padding: 8px;
+  display: flex; flex-direction: column; gap: 6px;
+  border-top: 1px solid var(--border);
+}
+.bulk-card .bulk-fields select,
+.bulk-card .bulk-fields input {
+  width: 100%; padding: 6px 8px;
+  background: var(--black);
+  border: 1px solid var(--border-strong);
+  color: var(--ivory);
+  font-size: 11px; font-family: var(--font-body);
+  outline: none;
+}
+.bulk-card .bulk-fields select:focus,
+.bulk-card .bulk-fields input:focus { border-color: var(--navy-light); }
+.bulk-card .bulk-remove {
+  position: absolute; top: 6px; right: 6px;
+  width: 22px; height: 22px;
+  background: rgba(10,10,15,0.7); border: 1px solid var(--border);
+  color: var(--ivory-dim); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 5; font-size: 12px;
+  transition: all 0.2s;
+}
+.bulk-card .bulk-remove:hover { color: var(--danger); border-color: var(--danger); }
+
+/* ── Try-On Mode Switcher ── */
+.tryon-mode-switcher {
+  display: flex; gap: 2px; margin-bottom: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 3px;
+}
+.tryon-mode-btn {
+  flex: 1; padding: 12px 16px;
+  background: transparent; border: none;
+  color: var(--ivory-faint); font-size: 11px; font-weight: 500;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  cursor: pointer; font-family: var(--font-body);
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: all 0.25s;
+}
+.tryon-mode-btn:hover { color: var(--ivory-dim); }
+.tryon-mode-btn.active {
+  background: var(--navy);
+  color: var(--ivory);
+}
+.tryon-mode-panel { display: none; }
+.tryon-mode-panel.active { display: block; animation: tabReveal 0.35s ease; }
+
+/* ── Visual Try-On Layout ── */
+.vto-main-layout {
+  display: flex; flex-direction: column; gap: 12px;
+}
+@media(min-width:768px) {
+  .vto-main-layout { flex-direction: row; gap: 16px; }
+  .vto-main-left { flex: 1; min-width: 0; }
+  .vto-main-right { width: 320px; flex-shrink: 0; display: flex; flex-direction: column; gap: 8px; }
+}
+@media(min-width:1024px) {
+  .vto-main-right { width: 360px; }
+}
+
+/* ── Visual Try-On Canvas ── */
+.vto-canvas-wrap {
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  overflow: hidden;
+}
+@media(min-width:768px) { .vto-canvas-wrap { margin-bottom: 0; position: sticky; top: 80px; } }
+.vto-canvas {
+  position: relative;
+  min-height: 360px;
+  max-height: 70vh;
+  overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  background: repeating-conic-gradient(var(--surface) 0% 25%, var(--black-warm) 0% 50%) 50%/16px 16px;
+  touch-action: none;
+}
+.vto-placeholder {
+  text-align: center; color: var(--ivory-faint); padding: 48px;
+}
+.vto-placeholder .icon-hero { margin-bottom: 16px; opacity: 0.25; }
+.vto-placeholder p { font-size: 13px; letter-spacing: 0.5px; }
+.vto-model-img {
+  max-width: 100%; max-height: 70vh; object-fit: contain;
+  pointer-events: none; user-select: none;
+}
+.vto-result-img {
+  max-width: 100%; max-height: 70vh; object-fit: contain;
+  position: absolute; inset: 0; margin: auto;
+}
+
+/* Placed Garment on Canvas */
+.vto-garment {
+  position: absolute;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.5));
+  transition: box-shadow 0.2s;
+  z-index: 10;
+}
+.vto-garment img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+.vto-garment:hover, .vto-garment.dragging {
+  z-index: 20;
+  filter: drop-shadow(0 4px 16px rgba(26,39,68,0.6));
+}
+.vto-garment .vto-garment-remove {
+  position: absolute; top: -8px; right: -8px;
+  width: 20px; height: 20px;
+  background: var(--danger); border: none; border-radius: 50%;
+  color: #fff; font-size: 11px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.2s;
+  z-index: 30;
+}
+.vto-garment:hover .vto-garment-remove { opacity: 1; }
+.vto-garment .vto-garment-resize {
+  position: absolute; bottom: -6px; right: -6px;
+  width: 16px; height: 16px;
+  background: var(--navy); border: 1px solid var(--ivory-dim);
+  cursor: nwse-resize;
+  opacity: 0; transition: opacity 0.2s;
+  z-index: 30;
+}
+.vto-garment:hover .vto-garment-resize { opacity: 1; }
+.vto-garment .vto-garment-label {
+  position: absolute; bottom: -22px; left: 50%;
+  transform: translateX(-50%);
+  font-size: 8px; color: var(--ivory-faint);
+  letter-spacing: 1px; text-transform: uppercase;
+  white-space: nowrap;
+  background: rgba(10,10,15,0.8);
+  padding: 2px 6px;
+  opacity: 0; transition: opacity 0.2s;
+}
+.vto-garment:hover .vto-garment-label { opacity: 1; }
+
+/* ── Garment Shelf ── */
+.vto-shelf {
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 12px;
+}
+.vto-shelf-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px;
+}
+.vto-shelf-header label {
+  font-size: 9px; font-weight: 600;
+  color: var(--ivory-faint);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.vto-shelf-tags {
+  display: flex; gap: 4px; overflow-x: auto;
+  padding: 0 0 10px; scrollbar-width: none;
+  margin-bottom: 2px;
+}
+.vto-shelf-tags::-webkit-scrollbar { display: none; }
+.vto-shelf-tag {
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ivory-faint);
+  font-size: 9px; font-weight: 500;
+  letter-spacing: 1px; text-transform: uppercase;
+  cursor: pointer; font-family: var(--font-body);
+  transition: all 0.2s;
+  display: flex; align-items: center; gap: 5px;
+}
+.vto-shelf-tag:hover { border-color: var(--ivory-dim); color: var(--ivory-dim); }
+.vto-shelf-tag.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--ivory);
+}
+.vto-shelf-items {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 6px; padding: 4px 0;
+}
+@media(max-width:767px) { .vto-shelf-items { grid-template-columns: repeat(4, 1fr); } }
+.vto-shelf-empty {
+  font-size: 12px; color: var(--ivory-faint);
+  letter-spacing: 0.3px; padding: 12px 0;
+  grid-column: 1/-1;
+}
+.vto-shelf-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  cursor: grab;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  transition: border-color 0.2s, transform 0.15s;
+  aspect-ratio: 3/4;
+}
+.vto-shelf-item:hover { border-color: var(--navy-light); }
+.vto-shelf-item:active { cursor: grabbing; }
+.vto-shelf-item img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  padding: 4px;
+  pointer-events: none;
+  background: repeating-conic-gradient(var(--surface) 0% 25%, var(--black-warm) 0% 50%) 50%/8px 8px;
+}
+.vto-shelf-item .vto-shelf-name {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 2px 4px;
+  background: rgba(10,10,15,0.85);
+  font-size: 7px; letter-spacing: 0.5px;
+  text-align: center;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  color: var(--ivory-dim);
+}
+
+/* ── Analysis Modal ── */
+.analysis-overlay {
+  position: fixed; inset: 0; z-index: 550;
+  background: rgba(10,10,15,0.97);
+  display: none; align-items: flex-start; justify-content: center;
+  overflow-y: auto; padding: 40px 16px;
+}
+.analysis-overlay.active { display: flex; }
+.analysis-panel {
+  width: 100%; max-width: 480px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  animation: slideUp 0.35s cubic-bezier(0.22,1,0.36,1);
+}
+.analysis-header {
+  padding: 20px 20px 16px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+.analysis-header h3 {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 300;
+  letter-spacing: 2px;
+}
+.analysis-score-big {
+  text-align: center; padding: 28px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.analysis-score-number {
+  font-family: var(--font-display);
+  font-size: 56px; font-weight: 300;
+  line-height: 1; letter-spacing: -2px;
+}
+.analysis-score-label {
+  font-size: 10px; color: var(--ivory-faint);
+  letter-spacing: 2px; text-transform: uppercase;
+  margin-top: 6px;
+}
+.analysis-bars { padding: 20px; }
+.analysis-bar-item {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 14px;
+}
+.analysis-bar-name {
+  width: 100px; flex-shrink: 0;
+  font-size: 10px; font-weight: 500;
+  letter-spacing: 0.5px; text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+.analysis-bar-track {
+  flex: 1; height: 4px;
+  background: var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.analysis-bar-fill {
+  height: 100%;
+  background: var(--navy-light);
+  transition: width 0.8s cubic-bezier(0.22,1,0.36,1);
+}
+.analysis-bar-score {
+  width: 28px; text-align: right;
+  font-size: 12px; font-weight: 500;
+  color: var(--ivory);
+}
+.analysis-bar-comment {
+  font-size: 11px; color: var(--ivory-faint);
+  margin: -8px 0 14px 112px;
+  line-height: 1.5; letter-spacing: 0.2px;
+}
+.analysis-section {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+}
+.analysis-section-title {
+  font-size: 9px; font-weight: 600;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--ivory-faint);
+  margin-bottom: 10px;
+}
+.analysis-section p {
+  font-size: 13px; color: var(--ivory-dim);
+  line-height: 1.7; letter-spacing: 0.2px;
+}
+.analysis-list {
+  list-style: none; padding: 0;
+}
+.analysis-list li {
+  font-size: 12px; color: var(--ivory-dim);
+  padding: 5px 0; letter-spacing: 0.2px;
+  line-height: 1.5;
+  display: flex; gap: 8px;
+}
+.analysis-list li::before {
+  content: ''; width: 4px; height: 4px;
+  background: var(--navy-light);
+  border-radius: 50%; flex-shrink: 0;
+  margin-top: 7px;
+}
+.analysis-list.cons li::before { background: var(--danger); }
+.analysis-list.suggestions li::before { background: var(--success); }
+.analysis-loading {
+  text-align: center; padding: 48px 20px;
+}
+
+/* ── Crop Modal ── */
+.crop-overlay {
+  position: fixed; inset: 0; z-index: 600;
+  background: rgba(10,10,15,0.98);
+  display: none; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.crop-overlay.active { display: flex; }
+.crop-header {
+  position: absolute; top: 0; left: 0; right: 0;
+  padding: 16px 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(10,10,15,0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  z-index: 2;
+}
+.crop-header h3 {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 300;
+  letter-spacing: 2px;
+}
+.crop-container {
+  width: 100%; max-width: 600px;
+  max-height: calc(100dvh - 160px);
+  margin-top: 60px;
+  overflow: hidden;
+}
+.crop-container img {
+  display: block; max-width: 100%;
+}
+.crop-actions {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 20px 24px;
+  display: flex; gap: 12px; justify-content: center;
+  background: rgba(10,10,15,0.9);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border);
+}
+.crop-actions .btn { min-width: 140px; text-align: center; }
+
+/* Cropper.js overrides for dark theme */
+.cropper-view-box { outline: 1px solid var(--navy-light); outline-color: rgba(26,39,68,0.8); }
+.cropper-line { background-color: var(--navy-light); }
+.cropper-point { background-color: var(--ivory); width: 8px; height: 8px; }
+.cropper-modal { background-color: rgba(10,10,15,0.6); }
+.cropper-dashed { border-color: rgba(240,240,245,0.15); }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     SVG ICON DEFINITIONS (hidden sprite)
+     ═══════════════════════════════════════════════════════════════════ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 0-2 2c0 .74.4 1.39 1 1.73V7l-7 5.4A2 2 0 0 0 5.23 16h13.54A2 2 0 0 0 20 12.4L13 7V5.73c.6-.34 1-.99 1-1.73a2 2 0 0 0-2-2z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.5 5.5L19 10l-5.5 1.5L12 17l-1.5-5.5L5 10l5.5-1.5L12 3z"/><path d="M19 15l.5 1.5L21 17l-1.5.5L19 19l-.5-1.5L17 17l1.5-.5L19 15z" stroke-width="1.2"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M20.38 3.46L16 2 13.5 4.5a2.12 2.12 0 0 1-3 0L8 2 3.62 3.46a1 1 0 0 0-.62.94v2.1a1 1 0 0 0 .76.97L7 8v13h10V8l3.24-.53a1 1 0 0 0 .76-.97V4.4a1 1 0 0 0-.62-.94z"/></symbol>
+  <symbol id="i-coat" viewBox="0 0 24 24"><path d="M4 22V8l-2-2 4-4h2l4 4 4-4h2l4 4-2 2v14"/><line x1="12" y1="6" x2="12" y2="22"/><path d="M7 12h4M13 12h4"/></symbol>
+  <symbol id="i-pants" viewBox="0 0 24 24"><path d="M5 2h14v6l-3 14H8L5 8V2z"/><line x1="12" y1="8" x2="12" y2="22"/></symbol>
+  <symbol id="i-dress" viewBox="0 0 24 24"><path d="M9 2h6l2 7-5 3 5 3v5H7v-5l5-3-5-3z"/></symbol>
+  <symbol id="i-shoe" viewBox="0 0 24 24"><path d="M3 18v-3a4 4 0 0 1 4-4h1l2-4h2l1 4h3l3 3v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-glasses" viewBox="0 0 24 24"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M10 15h4M2 15l1-6h4M22 15l-1-6h-4"/></symbol>
+  <symbol id="i-sock" viewBox="0 0 24 24"><path d="M8 2v10l-3 3a4 4 0 0 0 0 5.66 4 4 0 0 0 5.66 0l7.34-7.34V2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="i-wand" viewBox="0 0 24 24"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8l1.4 1.4M17.8 6.2l1.4-1.4M12.2 11.8l-1.4 1.4M12.2 6.2l-1.4-1.4"/><line x1="2" y1="22" x2="15" y2="9"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></symbol>
+  <symbol id="i-pinterest" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.08 2.46 7.58 5.97 9.12-.08-.72-.15-1.82.03-2.6.17-.72 1.07-4.55 1.07-4.55s-.27-.55-.27-1.36c0-1.27.74-2.22 1.66-2.22.78 0 1.16.59 1.16 1.29 0 .79-.5 1.97-.76 3.06-.22.91.46 1.65 1.35 1.65 1.62 0 2.87-1.71 2.87-4.18 0-2.18-1.57-3.71-3.81-3.71-2.59 0-4.12 1.95-4.12 3.96 0 .79.3 1.63.68 2.09.07.09.08.17.06.26-.07.29-.23.91-.26 1.04-.04.17-.14.21-.32.13-1.18-.55-1.92-2.28-1.92-3.67 0-2.98 2.17-5.72 6.25-5.72 3.28 0 5.83 2.34 5.83 5.46 0 3.26-2.05 5.88-4.9 5.88-.96 0-1.86-.5-2.17-1.09l-.59 2.25c-.21.82-.79 1.85-1.18 2.48A10 10 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+</svg>
+
+
+<div id="app">
+  <!-- ── Header ── -->
+  <header class="header">
+    <div>
+      <div class="header-brand">Gardrop</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <button class="header-icon-btn" onclick="openSettings()" title="Settings">
+        <svg class="icon icon-sm"><use href="#i-settings"/></svg>
+      </button>
+      <button class="header-icon-btn" onclick="openSettings()" title="Account">
+        <svg class="icon icon-sm"><use href="#i-user"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── Main Content ── -->
+  <div class="main">
+
+    <!-- Tab 1: Wardrobe -->
+    <div class="tab-content active" id="tab-wardrobe">
+      <div class="section-header">
+        <div class="section-title" data-i18n="collection">Collection</div>
+        <div class="section-sub" data-i18n="curated">Your curated wardrobe</div>
+      </div>
+      <div class="purchase-toggle" id="purchaseToggle">
+        <button class="purchase-toggle-btn active" onclick="filterPurchase('all',this)">
+          <svg class="icon icon-sm"><use href="#i-layers"/></svg>
+          Tümü
+          <span class="toggle-count" id="countAll">0</span>
+        </button>
+        <button class="purchase-toggle-btn" onclick="filterPurchase('owned',this)">
+          <svg class="icon icon-sm"><use href="#i-check"/></svg>
+          Satın Alınanlar
+          <span class="toggle-count" id="countOwned">0</span>
+        </button>
+        <button class="purchase-toggle-btn" onclick="filterPurchase('wishlist',this)">
+          <svg class="icon icon-sm"><use href="#i-heart"/></svg>
+          Alınacaklar
+          <span class="toggle-count" id="countWishlist">0</span>
+        </button>
+      </div>
+      <div class="cat-filter" id="catFilter"></div>
+      <div class="item-grid" id="wardrobeGrid"></div>
+      <div class="empty-state" id="wardrobeEmpty" style="display:none">
+        <svg class="icon icon-hero"><use href="#i-hanger"/></svg>
+        <h3 data-i18n="emptyWardrobe">Empty Wardrobe</h3>
+        <p data-i18n="emptyWardrobeSub">Add your first piece to start building your collection</p>
+      </div>
+    </div>
+
+    <!-- Tab 2: Add -->
+    <div class="tab-content" id="tab-add">
+      <div class="section-header">
+        <div class="section-title" data-i18n="addPiece">Add Pieces</div>
+        <div class="section-sub" data-i18n="addPieceSub">Upload single or multiple items &mdash; AI processes them automatically</div>
+      </div>
+
+      <!-- Upload Zone (single + bulk) -->
+      <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()">
+        <svg class="icon icon-hero"><use href="#i-upload"/></svg>
+        <p data-i18n="dropImages">Drop images or tap to browse</p>
+        <div class="upload-hint" data-i18n="selectMultiple">Select one or multiple images &mdash; JPG, PNG</div>
+        <div style="display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap">
+          <button class="camera-btn" onclick="event.stopPropagation();openCamera()">
+            <svg class="icon icon-sm"><use href="#i-camera"/></svg>
+            <span data-i18n="capture">Capture</span>
+          </button>
+          <button class="camera-btn" onclick="event.stopPropagation();document.getElementById('bulkFileInput').click()" style="background:var(--surface);border:1px solid var(--border-strong)">
+            <svg class="icon icon-sm"><use href="#i-layers"/></svg>
+            <span data-i18n="bulkUpload">Bulk Upload</span>
+          </button>
+          <button class="camera-btn" onclick="event.stopPropagation();openPinterestModal('item')" style="background:#E60023;border:1px solid #E60023;color:#fff">
+            <svg class="icon icon-sm"><use href="#i-pinterest"/></svg>
+            <span>Pinterest</span>
+          </button>
+        </div>
+      </div>
+      <input type="file" id="fileInput" accept="image/*" style="display:none" onchange="handleFileSelect(event)">
+      <input type="file" id="bulkFileInput" accept="image/*" multiple style="display:none" onchange="handleBulkSelect(event)">
+      <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display:none" onchange="handleFileSelect(event)">
+
+      <!-- Single Upload Preview (existing) -->
+      <div id="uploadPreview" style="display:none;margin-top:24px">
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div style="flex:1;min-width:140px">
+            <label class="setting-group" style="border:none;background:none;padding:0;margin-bottom:8px;display:block;font-size:9px;letter-spacing:2px" data-i18n="cropped">CROPPED</label>
+            <img id="previewOriginal" style="width:100%;border:1px solid var(--border);background:var(--card)">
+          </div>
+          <div style="flex:1;min-width:140px">
+            <label class="setting-group" style="border:none;background:none;padding:0;margin-bottom:8px;display:block;font-size:9px;letter-spacing:2px" data-i18n="aiGhost">AI GHOST</label>
+            <div id="previewGhostContainer" style="width:100%;border:1px solid var(--border);background:repeating-conic-gradient(var(--surface) 0% 25%, var(--black-warm) 0% 50%) 50%/12px 12px;min-height:200px;display:flex;align-items:center;justify-content:center">
+              <img id="previewGhost" style="width:100%;display:none">
+              <div class="spinner" id="ghostSpinner"></div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap" id="catResult">
+          <div class="setting-group" style="flex:1;min-width:140px">
+            <label data-i18n="category">Category</label>
+            <select id="editCategory"></select>
+          </div>
+          <div class="setting-group" style="flex:1;min-width:140px">
+            <label data-i18n="name">Name</label>
+            <input type="text" id="editName">
+          </div>
+          <div class="setting-group" style="flex:1;min-width:140px">
+            <label data-i18n="color">Color</label>
+            <input type="text" id="editColor">
+          </div>
+        </div>
+        <div style="margin-top:20px;display:flex;gap:8px">
+          <button class="btn" onclick="cancelUpload()" style="flex:1" data-i18n="cancel">Cancel</button>
+          <button class="btn btn-primary" onclick="saveItem()" id="saveBtn" style="flex:1" disabled data-i18n="saveToWardrobe">Save to Wardrobe</button>
+        </div>
+      </div>
+
+      <!-- Bulk Upload Preview -->
+      <div id="bulkPreview" style="display:none;margin-top:24px">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+          <div>
+            <div style="font-size:13px;font-weight:500;letter-spacing:0.3px"><span id="bulkProcessed">0</span> / <span id="bulkTotal">0</span> processed</div>
+            <div class="bulk-progress-bar"><div class="bulk-progress-fill" id="bulkProgressFill"></div></div>
+          </div>
+          <button class="btn btn-sm" onclick="cancelBulkUpload()">
+            <svg class="icon icon-sm" style="display:inline;vertical-align:-2px;margin-right:3px"><use href="#i-x"/></svg>
+            Cancel
+          </button>
+        </div>
+        <div class="bulk-grid" id="bulkGrid"></div>
+        <div style="margin-top:20px;display:flex;gap:8px">
+          <button class="btn" onclick="cancelBulkUpload()" style="flex:1" data-i18n="cancelAll">Cancel All</button>
+          <button class="btn btn-primary" onclick="saveBulkItems()" id="bulkSaveBtn" style="flex:1" disabled>
+            <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:4px"><use href="#i-check"/></svg>
+            <span data-i18n="saveAll">Save All to Wardrobe</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 3: Model -->
+    <div class="tab-content" id="tab-model">
+      <div class="section-header">
+        <div class="section-title" data-i18n="yourModel">Your Model</div>
+        <div class="section-sub" data-i18n="uploadModelFirst">Upload a full-body photo to try on outfits</div>
+      </div>
+
+      <div class="upload-zone" onclick="document.getElementById('modelFileInput').click()" style="margin-bottom:24px;padding:28px 24px">
+        <svg class="icon icon-lg"><use href="#i-user"/></svg>
+        <p style="margin-top:8px" data-i18n="uploadModel">Upload model photo</p>
+        <div class="upload-hint" data-i18n="modelHint">Straight pose, full body, well-lit</div>
+        <div style="display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap">
+          <button class="camera-btn" onclick="event.stopPropagation();document.getElementById('modelCameraInput').click()" style="padding:8px 20px">
+            <svg class="icon icon-sm"><use href="#i-camera"/></svg>
+            <span data-i18n="capture">Capture</span>
+          </button>
+          <button class="camera-btn" onclick="event.stopPropagation();openPinterestModal('model')" style="padding:8px 20px;background:#E60023;border:1px solid #E60023;color:#fff">
+            <svg class="icon icon-sm"><use href="#i-pinterest"/></svg>
+            <span>Pinterest</span>
+          </button>
+        </div>
+      </div>
+      <input type="file" id="modelFileInput" accept="image/*" style="display:none" onchange="handleModelUpload(event)">
+      <input type="file" id="modelCameraInput" accept="image/*" capture="user" style="display:none" onchange="handleModelUpload(event)">
+      <div id="modelsList"></div>
+    </div>
+
+    <!-- Tab 4: Try-On -->
+    <div class="tab-content" id="tab-tryon">
+      <div class="section-header">
+        <div class="section-title" data-i18n="tryOn">Virtual Try-On</div>
+      </div>
+
+      <!-- Mode Switcher -->
+      <div class="tryon-mode-switcher">
+        <button class="tryon-mode-btn active" onclick="switchTryonMode('2d', this)">
+          <svg class="icon icon-sm"><use href="#i-sparkles"/></svg>
+          <span data-i18n="tryOn">Virtual Try-On</span>
+        </button>
+        <button class="tryon-mode-btn" onclick="switchTryonMode('visual', this)">
+          <svg class="icon icon-sm"><use href="#i-layers"/></svg>
+          <span data-i18n="canvasTryOn">Canvas Try-On</span>
+        </button>
+      </div>
+
+      <!-- ═══ MODE 1: 2D Generate (existing) ═══ -->
+      <div class="tryon-mode-panel active" id="tryonMode2d">
+        <div class="tryon-layout">
+          <div class="tryon-preview" id="tryonPreview">
+            <div class="tryon-placeholder" id="tryonPlaceholder">
+              <svg class="icon icon-hero"><use href="#i-layers"/></svg>
+              <p data-i18n="selectModelAndGarments">Select a model and garments</p>
+            </div>
+            <img id="tryonResult" style="display:none">
+          </div>
+
+          <div class="tryon-sidebar">
+            <div class="setting-group">
+              <label data-i18n="model">Model</label>
+              <div class="model-select-grid" id="tryonModelGrid"></div>
+            </div>
+
+            <div class="setting-group">
+              <label data-i18n="selectedGarments">Selected Garments</label>
+              <div class="selected-items-bar" id="selectedItemsBar">
+                <span style="color:var(--ivory-faint);font-size:12px;letter-spacing:0.3px" data-i18n="chooseFromWardrobe">Choose from wardrobe</span>
+              </div>
+              <button class="btn btn-sm" onclick="openItemSelector()" style="margin-top:10px;width:100%">
+                <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:4px"><use href="#i-plus"/></svg>
+                <span data-i18n="addGarment">Add Garment</span>
+              </button>
+            </div>
+
+            <div class="setting-group">
+              <label data-i18n="pose">Pose</label>
+              <select id="poseSelect">
+                <option value="straight pose, facing camera">Straight</option>
+                <option value="walking pose, natural">Walking</option>
+                <option value="side pose, profile view">Profile</option>
+                <option value="sitting pose, relaxed">Sitting</option>
+                <option value="dynamic pose, in motion">Dynamic</option>
+                <option value="fashion editorial pose, professional">Editorial</option>
+              </select>
+            </div>
+
+            <div class="setting-group">
+              <label data-i18n="backdrop">Backdrop</label>
+              <select id="bgSelect">
+                <option value="clean white studio backdrop">White Studio</option>
+                <option value="modern city street, architecture">City Street</option>
+                <option value="lush green park, nature">Park</option>
+                <option value="luxury hotel lobby, marble">Hotel Lobby</option>
+                <option value="beach, ocean view">Beach</option>
+                <option value="minimalist interior, home">Interior</option>
+                <option value="night city lights, neon glow">Night City</option>
+                <option value="vintage cafe interior">Cafe</option>
+              </select>
+            </div>
+
+            <div style="display:flex;gap:8px">
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="season">Season</label>
+                <select id="seasonSelect">
+                  <option value="">Auto</option>
+                  <option value="spring, flowers blooming">Spring</option>
+                  <option value="summer, sunny, warm">Summer</option>
+                  <option value="autumn, falling leaves">Autumn</option>
+                  <option value="winter, snow, cold">Winter</option>
+                </select>
+              </div>
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="light">Light</label>
+                <select id="timeSelect">
+                  <option value="">Auto</option>
+                  <option value="morning light, soft">Morning</option>
+                  <option value="midday sun, bright">Midday</option>
+                  <option value="golden hour, warm tones">Golden Hour</option>
+                  <option value="night, artificial lighting">Night</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <label data-i18n="customPrompt">Custom Prompt</label>
+              <textarea id="customPrompt" placeholder="e.g. Windy day, hair flowing..."></textarea>
+            </div>
+
+            <div class="setting-group" id="suggestionsArea" style="display:none">
+              <label data-i18n="aiSuggestions">AI Style Suggestions</label>
+              <div class="suggestion-chips" id="suggestionChips"></div>
+            </div>
+
+            <button class="btn" onclick="getSuggestions()" style="width:100%;display:flex;align-items:center;justify-content:center;gap:8px">
+              <svg class="icon icon-sm"><use href="#i-wand"/></svg>
+              <span data-i18n="getSuggestions">Get AI Suggestions</span>
+            </button>
+
+            <button class="generate-btn" id="generateBtn" onclick="generateTryOn()" disabled>
+              <svg class="icon icon-sm"><use href="#i-sparkles"/></svg>
+              <span data-i18n="generate">Generate</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ MODE 2: Canvas Try-On ═══ -->
+      <div class="tryon-mode-panel" id="tryonModeVisual">
+
+        <!-- Model Selector (compact) -->
+        <div class="setting-group" style="margin-bottom:12px">
+          <label data-i18n="model">Model</label>
+          <div class="model-select-grid" id="vtoModelGrid" style="grid-template-columns:repeat(4,1fr)"></div>
+        </div>
+
+        <!-- Desktop: side-by-side layout -->
+        <div class="vto-main-layout">
+          <!-- Left: Canvas -->
+          <div class="vto-main-left">
+            <div class="vto-canvas-wrap">
+              <div class="vto-canvas" id="vtoCanvas">
+                <div class="vto-placeholder" id="vtoPlaceholder">
+                  <svg class="icon icon-hero"><use href="#i-user"/></svg>
+                  <p data-i18n="selectModel">Select a model above</p>
+                </div>
+                <img id="vtoModelImg" class="vto-model-img" style="display:none">
+                <img id="vtoResult" class="vto-result-img" style="display:none">
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Shelf + Settings -->
+          <div class="vto-main-right">
+            <!-- Garment Shelf with Category Tags -->
+            <div class="vto-shelf" id="vtoShelf">
+              <div class="vto-shelf-header">
+                <label data-i18n="dragOrTap">Drag or tap to add</label>
+                <button class="btn btn-sm" onclick="clearPlacedGarments()">
+                  <svg class="icon icon-sm" style="display:inline;vertical-align:-2px;margin-right:3px"><use href="#i-x"/></svg>
+                  <span data-i18n="clear">Clear</span>
+                </button>
+              </div>
+              <div class="vto-shelf-tags" id="vtoShelfTags"></div>
+              <div class="vto-shelf-items" id="vtoShelfItems">
+                <div class="vto-shelf-empty" data-i18n="emptyWardrobeSub">Add items to your wardrobe first</div>
+              </div>
+            </div>
+
+            <!-- Visual Settings -->
+            <div style="display:flex;gap:8px">
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="backdrop">Backdrop</label>
+                <select id="vtoBgSelect">
+                  <option value="clean white studio backdrop">White Studio</option>
+                  <option value="modern city street, architecture">City Street</option>
+                  <option value="lush green park, nature">Park</option>
+                  <option value="luxury hotel lobby, marble">Hotel Lobby</option>
+                  <option value="beach, ocean view">Beach</option>
+                  <option value="minimalist interior, home">Interior</option>
+                  <option value="night city lights, neon glow">Night City</option>
+                  <option value="vintage cafe interior">Cafe</option>
+                </select>
+              </div>
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="pose">Pose</label>
+                <select id="vtoPoseSelect">
+                  <option value="keep the original pose">Original Pose</option>
+                  <option value="straight pose, facing camera">Straight</option>
+                  <option value="walking pose, natural">Walking</option>
+                  <option value="fashion editorial pose">Editorial</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px">
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="season">Season</label>
+                <select id="vtoSeasonSelect">
+                  <option value="">Auto</option>
+                  <option value="spring, flowers blooming">Spring</option>
+                  <option value="summer, sunny, warm">Summer</option>
+                  <option value="autumn, falling leaves">Autumn</option>
+                  <option value="winter, snow, cold">Winter</option>
+                </select>
+              </div>
+              <div class="setting-group" style="flex:1">
+                <label data-i18n="light">Light</label>
+                <select id="vtoTimeSelect">
+                  <option value="">Auto</option>
+                  <option value="morning light, soft">Morning</option>
+                  <option value="golden hour, warm tones">Golden Hour</option>
+                  <option value="night, artificial lighting">Night</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="setting-group">
+              <label data-i18n="customPrompt">Custom Prompt</label>
+              <textarea id="vtoCustomPrompt" placeholder="e.g. Casual summer look, natural lighting..."></textarea>
+            </div>
+
+            <button class="generate-btn" id="vtoGenerateBtn" onclick="generateVisualTryOn()" disabled>
+              <svg class="icon icon-sm"><use href="#i-sparkles"/></svg>
+              <span data-i18n="generateCanvasTryOn">Generate Canvas Try-On</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tab 5: Gallery -->
+    <div class="tab-content" id="tab-gallery">
+      <div class="section-header">
+        <div class="section-title" data-i18n="gallery">Gallery</div>
+        <div class="section-sub" data-i18n="generatedLooks">Generated looks</div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <div class="empty-state" id="galleryEmpty" style="display:none">
+        <svg class="icon icon-hero"><use href="#i-image"/></svg>
+        <h3 data-i18n="noLooks">No Looks Yet</h3>
+        <p data-i18n="generateFirst">Generate your first outfit in the Try-On tab</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Bottom Nav ── -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" onclick="switchTab('wardrobe',this)">
+      <svg class="icon"><use href="#i-hanger"/></svg>
+      <span data-i18n="wardrobe">Wardrobe</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('model',this)">
+      <svg class="icon"><use href="#i-user"/></svg>
+      <span data-i18n="model">Model</span>
+    </button>
+    <button class="nav-item add-btn" onclick="switchTab('add',this)">
+      <div class="nav-add-circle">
+        <svg class="icon"><use href="#i-plus"/></svg>
+      </div>
+      <span></span>
+    </button>
+    <button class="nav-item" onclick="switchTab('tryon',this)">
+      <svg class="icon"><use href="#i-sparkles"/></svg>
+      <span data-i18n="tryOn">Try-On</span>
+    </button>
+    <button class="nav-item" onclick="switchTab('gallery',this)">
+      <svg class="icon"><use href="#i-grid"/></svg>
+      <span data-i18n="gallery">Gallery</span>
+    </button>
+  </nav>
+</div>
+
+<!-- Processing Overlay -->
+<div class="processing-overlay" id="processingOverlay">
+  <div class="spinner"></div>
+  <div class="processing-text" id="processingText">Processing&hellip;</div>
+  <div class="processing-sub" id="processingSub"></div>
+</div>
+
+<!-- Pinterest Browser Modal -->
+<div class="modal-overlay" id="pinterestModal">
+  <div class="modal" style="max-width:600px;max-height:85vh;display:flex;flex-direction:column">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-shrink:0">
+      <h3 style="margin:0;display:flex;align-items:center;gap:8px">
+        <svg class="icon" style="color:#E60023"><use href="#i-pinterest"/></svg>
+        <span data-i18n="pinterestImport">Pinterest'ten Aktar</span>
+      </h3>
+      <button class="btn btn-sm" onclick="closePinterestModal()">
+        <svg class="icon icon-sm"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <!-- Not connected state -->
+    <div id="pinNotConnected" style="text-align:center;padding:32px 0">
+      <svg class="icon icon-hero" style="color:#E60023;margin-bottom:12px"><use href="#i-pinterest"/></svg>
+      <p style="font-size:14px;margin-bottom:8px" data-i18n="pinterestNotConnected">Pinterest hesabınız bağlı değil</p>
+      <p style="font-size:12px;color:var(--ivory-faint);margin-bottom:20px" data-i18n="pinterestGoSettings">Ayarlar'dan Pinterest hesabınızı bağlayın</p>
+      <button class="btn btn-primary" onclick="closePinterestModal();openSettings()" style="margin:0 auto">
+        <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:6px"><use href="#i-key"/></svg>
+        <span data-i18n="settings">Ayarlar</span>
+      </button>
+    </div>
+
+    <!-- Connected state: tab bar -->
+    <div id="pinConnected" style="display:none;flex:1;display:flex;flex-direction:column;min-height:0">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-shrink:0">
+        <span style="font-size:11px;color:var(--ivory-faint)">@<span id="pinUsername"></span></span>
+        <span style="font-size:10px;color:var(--ivory-faint);opacity:0.5">|</span>
+        <span style="font-size:10px;color:var(--ivory-faint)" data-i18n="importAs">Aktarım türü:</span>
+        <select id="pinImportAs" style="font-size:11px;padding:2px 8px;min-width:auto" onchange="document.getElementById('pinterestModelName').style.display=this.value==='model'?'block':'none'">
+          <option value="item" data-i18n="garment">Kıyafet</option>
+          <option value="model">Model</option>
+        </select>
+      </div>
+
+      <div style="display:flex;gap:4px;margin-bottom:12px;flex-shrink:0">
+        <button class="cat-chip active" id="pinTabBoards" onclick="switchPinTab('boards')">
+          <svg class="icon icon-sm"><use href="#i-grid"/></svg>
+          <span data-i18n="boards">Panolar</span>
+        </button>
+        <button class="cat-chip" id="pinTabSaved" onclick="switchPinTab('saved')">
+          <svg class="icon icon-sm"><use href="#i-heart"/></svg>
+          <span data-i18n="savedPins">Kaydedilenler</span>
+        </button>
+        <button class="cat-chip" id="pinTabUrl" onclick="switchPinTab('url')">
+          <svg class="icon icon-sm"><use href="#i-link"/></svg>
+          URL
+        </button>
+      </div>
+
+      <!-- Boards view -->
+      <div id="pinViewBoards" style="flex:1;overflow-y:auto;min-height:0">
+        <div id="pinBoardsList" style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px"></div>
+        <!-- Pins in board -->
+        <div id="pinBoardPins" style="display:none">
+          <button class="btn btn-sm" onclick="backToBoards()" style="margin-bottom:12px">
+            ← <span data-i18n="backToBoards">Panolara Dön</span>
+          </button>
+          <div id="pinBoardPinsGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"></div>
+          <button class="btn btn-sm" id="pinBoardPinsMore" onclick="loadBoardPinsMore()" style="width:100%;margin-top:12px;display:none" data-i18n="loadMore">Daha Fazla</button>
+        </div>
+      </div>
+
+      <!-- Saved pins view -->
+      <div id="pinViewSaved" style="display:none;flex:1;overflow-y:auto;min-height:0">
+        <div id="pinSavedGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"></div>
+        <button class="btn btn-sm" id="pinSavedMore" onclick="loadSavedMore()" style="width:100%;margin-top:12px;display:none" data-i18n="loadMore">Daha Fazla</button>
+      </div>
+
+      <!-- URL paste view -->
+      <div id="pinViewUrl" style="display:none;flex:1">
+        <p style="font-size:12px;color:var(--ivory-faint);margin-bottom:12px;line-height:1.5" data-i18n="pinterestHint">Pinterest pin URL'sini veya doğrudan görsel linkini yapıştırın</p>
+        <div style="position:relative;margin-bottom:12px">
+          <svg class="icon icon-sm" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ivory-faint)"><use href="#i-link"/></svg>
+          <input type="text" id="pinterestUrl" placeholder="https://pin.it/... veya görsel URL" style="width:100%;padding-left:36px">
+        </div>
+        <div id="pinterestModelName" style="display:none;margin-bottom:12px">
+          <label style="font-size:11px;letter-spacing:1px;color:var(--ivory-faint);margin-bottom:4px;display:block" data-i18n="name">Name</label>
+          <input type="text" id="pinterestModelNameInput" value="Pinterest Model" style="width:100%">
+        </div>
+        <button class="btn btn-primary" onclick="importFromPinterestUrl()" id="pinterestImportBtn" style="width:100%">
+          <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:6px"><use href="#i-download"/></svg>
+          <span data-i18n="importPinterest">Aktar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Item Selector Modal -->
+<div class="modal-overlay" id="itemSelectorModal">
+  <div class="modal">
+    <h3 data-i18n="selectedGarments">Select Garments</h3>
+    <div class="cat-filter" id="modalCatFilter" style="margin-bottom:16px"></div>
+    <div class="item-grid" id="modalItemGrid" style="max-height:50vh;overflow-y:auto"></div>
+    <button class="btn btn-primary" onclick="closeItemSelector()" style="width:100%;margin-top:20px" data-i18n="done">Done</button>
+  </div>
+</div>
+
+<!-- Crop Modal -->
+<div class="crop-overlay" id="cropOverlay">
+  <div class="crop-header">
+    <h3>Crop Garment</h3>
+    <button class="btn btn-sm" onclick="cancelCrop()">
+      <svg class="icon icon-sm" style="display:inline;vertical-align:-2px;margin-right:4px"><use href="#i-x"/></svg>
+      <span data-i18n="cancel">Cancel</span>
+    </button>
+  </div>
+  <div class="crop-container">
+    <img id="cropImage" src="">
+  </div>
+  <div class="crop-actions">
+    <button class="btn" onclick="cancelCrop()" data-i18n="cancel">Cancel</button>
+    <button class="btn btn-primary" onclick="applyCrop()">
+      <svg class="icon icon-sm" style="display:inline;vertical-align:-2px;margin-right:4px"><use href="#i-check"/></svg>
+      Crop & Upload
+    </button>
+  </div>
+</div>
+
+<!-- Preview Modal -->
+<div class="preview-modal" id="previewModal">
+  <button class="close-preview" onclick="closePreview()">
+    <svg class="icon"><use href="#i-x"/></svg>
+  </button>
+  <img id="previewImage">
+</div>
+
+<!-- Analysis Modal -->
+<div class="analysis-overlay" id="analysisOverlay">
+  <div class="analysis-panel">
+    <div class="analysis-header">
+      <h3 data-i18n="outfitAnalysis">Outfit Analysis</h3>
+      <button class="btn btn-sm" onclick="closeAnalysis()">
+        <svg class="icon icon-sm"><use href="#i-x"/></svg>
+      </button>
+    </div>
+    <div id="analysisContent">
+      <div class="analysis-loading">
+        <div class="spinner" style="margin:0 auto 16px"></div>
+        <div style="font-family:var(--font-display);font-size:18px;font-weight:300;letter-spacing:2px">Analyzing outfit&hellip;</div>
+        <div style="font-size:12px;color:var(--ivory-faint);margin-top:8px">AI is evaluating your look</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div class="modal-overlay" id="settingsModal">
+  <div class="modal" style="max-width:440px">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">
+      <h3 style="margin:0" data-i18n="settings">Settings</h3>
+      <button class="btn btn-sm" onclick="closeSettings()">
+        <svg class="icon icon-sm"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <div class="setting-group" style="margin-bottom:12px">
+      <label>
+        <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:4px"><use href="#i-key"/></svg>
+        Gemini API Key
+      </label>
+      <div id="geminiEnvStatus"></div>
+      <input type="password" id="settingsGeminiKey" placeholder="AIzaSy...">
+      <div style="font-size:10px;color:var(--ivory-faint);margin-top:6px;letter-spacing:0.3px">
+        <a href="https://aistudio.google.com/apikey" target="_blank" style="color:var(--navy-light);text-decoration:none">Get key from Google AI Studio</a>
+      </div>
+    </div>
+
+    <div class="setting-group" style="margin-bottom:12px">
+      <label>
+        <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:4px"><use href="#i-key"/></svg>
+        OpenAI API Key
+      </label>
+      <input type="password" id="settingsOpenaiKey" placeholder="sk-...">
+      <div style="font-size:10px;color:var(--ivory-faint);margin-top:6px;letter-spacing:0.3px">
+        <a href="https://platform.openai.com/api-keys" target="_blank" style="color:var(--navy-light);text-decoration:none">Get key from OpenAI</a>
+      </div>
+    </div>
+
+    <div class="divider" style="margin:16px 0"></div>
+
+    <div class="setting-group" style="margin-bottom:12px">
+      <label data-i18n="language">Language</label>
+      <select id="settingsLang" onchange="setLanguage(this.value)">
+        <option value="tr">Turkce</option>
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Francais</option>
+        <option value="es">Espanol</option>
+        <option value="zh">中文</option>
+      </select>
+    </div>
+
+    <div class="setting-group" style="margin-bottom:12px">
+      <label data-i18n="theme">Theme</label>
+      <div class="theme-switcher">
+        <button class="theme-btn active" data-theme="dark" onclick="setTheme('dark')">
+          <svg class="icon icon-sm"><use href="#i-layers"/></svg>
+          <span data-i18n="dark">Dark</span>
+        </button>
+        <button class="theme-btn" data-theme="light" onclick="setTheme('light')">
+          <svg class="icon icon-sm"><use href="#i-image"/></svg>
+          <span data-i18n="lightTheme">Light</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="divider" style="margin:16px 0"></div>
+
+    <!-- Pinterest Connection -->
+    <div class="setting-group" style="margin-bottom:12px">
+      <label>
+        <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:4px;color:#E60023"><use href="#i-pinterest"/></svg>
+        Pinterest
+      </label>
+
+      <!-- Not connected -->
+      <div id="settingsPinDisconnected">
+        <div style="font-size:11px;color:var(--ivory-faint);margin-bottom:10px;line-height:1.5">
+          Pinterest hesabınızı bağlayarak panolarınızdan ve kayıtlı pinlerinizden kıyafet/model aktarabilirsiniz.
+        </div>
+        <div id="pinEnvStatus"></div>
+        <div id="pinManualCreds" style="margin-bottom:8px;display:none">
+          <input type="text" id="settingsPinAppId" placeholder="Pinterest App ID" style="width:100%;margin-bottom:6px">
+          <input type="password" id="settingsPinAppSecret" placeholder="Pinterest App Secret" style="width:100%">
+          <div style="font-size:10px;color:var(--ivory-faint);margin-top:6px;letter-spacing:0.3px">
+            <a href="https://developers.pinterest.com/apps/" target="_blank" style="color:#E60023;text-decoration:none">Pinterest Developer</a> — Redirect URI: <code id="pinRedirectUri" style="font-size:9px;color:var(--ivory-dim)"></code>
+          </div>
+        </div>
+        <button class="btn" onclick="connectPinterest()" style="width:100%;background:#E60023;border-color:#E60023;color:#fff">
+          <svg class="icon icon-sm" style="display:inline;vertical-align:-3px;margin-right:6px"><use href="#i-pinterest"/></svg>
+          Pinterest Bağla
+        </button>
+      </div>
+
+      <!-- Connected -->
+      <div id="settingsPinConnected" style="display:none">
+        <div style="display:flex;align-items:center;gap:10px;padding:10px;background:var(--surface);border-radius:var(--radius-md);margin-bottom:10px">
+          <div style="width:32px;height:32px;border-radius:50%;background:#E60023;display:flex;align-items:center;justify-content:center">
+            <svg class="icon icon-sm" style="color:#fff"><use href="#i-pinterest"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="font-size:13px;font-weight:500">@<span id="settingsPinUsername"></span></div>
+            <div style="font-size:10px;color:var(--success);letter-spacing:0.3px">Bağlı</div>
+          </div>
+          <button class="btn btn-sm" onclick="disconnectPinterest()" style="color:var(--danger);border-color:var(--danger)">
+            <svg class="icon icon-sm"><use href="#i-x"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider" style="margin:16px 0"></div>
+
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px">
+      <div style="width:36px;height:36px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center">
+        <svg class="icon icon-sm" style="color:#f0f0f5"><use href="#i-user"/></svg>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:500;letter-spacing:0.3px">Guest User</div>
+        <div style="font-size:10px;color:var(--ivory-faint);letter-spacing:0.5px">API keys stored locally</div>
+      </div>
+    </div>
+
+    <div id="settingsStatus" style="display:none;margin-bottom:12px;padding:8px 12px;font-size:11px;letter-spacing:0.3px;border:1px solid var(--success);color:var(--success)"></div>
+
+    <button class="generate-btn" onclick="saveSettings()" style="margin-top:4px">
+      <svg class="icon icon-sm"><use href="#i-check"/></svg>
+      Save Settings
+    </button>
+  </div>
+</div>
+
+<script>
+// ════════════════════════════════════════════════════════════════════════
+//  State
+// ════════════════════════════════════════════════════════════════════════
+let wardrobe = [];
+let models = [];
+let generated = [];
+let selectedCategory = 'all';
+let purchaseFilter = 'all';
+let selectedItems = new Set();
+let selectedModelId = null;
+let currentUploadData = null;
+let modalCategory = 'all';
+let cropper = null;
+let pendingFile = null;
+
+const CATEGORY_LABELS = {
+  all:'All', tops:'Tops', outerwear:'Outerwear',
+  bottoms:'Bottoms', dresses:'Dresses', shoes:'Shoes',
+  bags:'Bags', accessories:'Accessories', socks:'Socks', underwear:'Underwear'
+};
+
+const CATEGORY_ICONS = {
+  all:'i-layers', tops:'i-shirt', outerwear:'i-coat', bottoms:'i-pants',
+  dresses:'i-dress', shoes:'i-shoe', bags:'i-bag', accessories:'i-glasses',
+  socks:'i-sock', underwear:'i-layers'
+};
+
+// ════════════════════════════════════════════════════════════════════════
+//  Init
+// ════════════════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  loadWardrobe();
+  loadModels();
+  loadGenerated();
+  buildCategoryFilters();
+  setupDragDrop();
+  // Set language selector value and apply translations
+  document.getElementById('settingsLang').value = currentLang;
+  applyLanguage();
+});
+
+// ── Tab Navigation ──
+function switchTab(tab, el) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.getElementById(`tab-${tab}`).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  if (el) el.classList.add('active');
+  if (tab === 'tryon') updateTryonModelGrid();
+}
+
+// ── Category Filters ──
+function buildCategoryFilters() {
+  const html = Object.entries(CATEGORY_LABELS).map(([key, label]) =>
+    `<button class="cat-chip ${key==='all'?'active':''}" onclick="filterCategory('${key}',this)">
+      <svg class="icon icon-sm"><use href="#${CATEGORY_ICONS[key]||'i-layers'}"/></svg>
+      ${label}
+    </button>`
+  ).join('');
+  document.getElementById('catFilter').innerHTML = html;
+
+  const sel = document.getElementById('editCategory');
+  sel.innerHTML = Object.entries(CATEGORY_LABELS)
+    .filter(([k]) => k !== 'all')
+    .map(([k, v]) => `<option value="${k}">${v}</option>`)
+    .join('');
+}
+
+function filterCategory(cat, el) {
+  selectedCategory = cat;
+  document.querySelectorAll('#catFilter .cat-chip').forEach(c => c.classList.remove('active'));
+  if (el) el.classList.add('active');
+  renderWardrobe();
+}
+
+function filterPurchase(filter, el) {
+  purchaseFilter = filter;
+  document.querySelectorAll('.purchase-toggle-btn').forEach(b => b.classList.remove('active'));
+  if (el) el.classList.add('active');
+  renderWardrobe();
+}
+
+// ── Wardrobe ──
+async function loadWardrobe() {
+  try {
+    const res = await fetch('/api/wardrobe');
+    wardrobe = await res.json();
+    renderWardrobe();
+  } catch(e) { console.error(e); }
+}
+
+function renderWardrobe() {
+  let filtered = selectedCategory === 'all' ? wardrobe : wardrobe.filter(i => i.category === selectedCategory);
+  if (purchaseFilter === 'owned') filtered = filtered.filter(i => i.purchased === 1 || i.purchased === true);
+  else if (purchaseFilter === 'wishlist') filtered = filtered.filter(i => i.purchased === 0 || i.purchased === false);
+
+  // Update counts
+  const ownedCount = wardrobe.filter(i => i.purchased === 1 || i.purchased === true).length;
+  const wishlistCount = wardrobe.filter(i => i.purchased === 0 || i.purchased === false).length;
+  document.getElementById('countAll').textContent = wardrobe.length;
+  document.getElementById('countOwned').textContent = ownedCount;
+  document.getElementById('countWishlist').textContent = wishlistCount;
+
+  const grid = document.getElementById('wardrobeGrid');
+  const empty = document.getElementById('wardrobeEmpty');
+
+  if (!filtered.length) { grid.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+
+  grid.innerHTML = filtered.map(item => {
+    const isPurchased = item.purchased === 1 || item.purchased === true;
+    const badgeClass = isPurchased ? 'owned' : 'wishlist';
+    const badgeText = isPurchased ? '✓ Alındı' : '♡ Alınacak';
+    const toggleIcon = isPurchased ? '♡' : '✓';
+    const toggleTitle = isPurchased ? 'Alınacaklara taşı' : 'Satın alındı olarak işaretle';
+    return `
+    <div class="item-card" onclick="openPreviewItem('${item.ghost_path}')">
+      <img src="/${item.ghost_path}" alt="${item.name}" loading="lazy">
+      <span class="purchase-badge ${badgeClass}">${badgeText}</span>
+      <span class="item-cat">${item.subcategory || ''}</span>
+      <span class="item-label">${item.name}${item.color ? ' · ' + item.color : ''}</span>
+      <button class="purchase-btn" title="${toggleTitle}" onclick="event.stopPropagation();togglePurchased('${item.id}',${isPurchased ? 0 : 1})">
+        ${toggleIcon}
+      </button>
+      <button class="delete-btn" onclick="event.stopPropagation();deleteItem('${item.id}')">
+        <svg class="icon icon-sm"><use href="#i-x"/></svg>
+      </button>
+    </div>`;
+  }).join('');
+}
+
+async function togglePurchased(id, newValue) {
+  await fetch(`/api/wardrobe/${id}`, {
+    method: 'PATCH',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ purchased: newValue })
+  });
+  const item = wardrobe.find(i => i.id === id);
+  if (item) item.purchased = newValue;
+  renderWardrobe();
+  toast(newValue ? 'Satın alındı olarak işaretlendi' : 'Alınacaklara taşındı', 'success');
+}
+
+async function deleteItem(id) {
+  if (!confirm('Remove this piece?')) return;
+  await fetch(`/api/wardrobe/${id}`, { method: 'DELETE' });
+  selectedItems.delete(id);
+  loadWardrobe();
+  toast(t('removed'), 'success');
+}
+
+// ── Pinterest ──
+let pinterestImportType = 'item';
+let pinterestConnected = false;
+let pinCurrentBoard = null;
+let pinBoardBookmark = '';
+let pinSavedBookmark = '';
+
+function openPinterestModal(type) {
+  pinterestImportType = type;
+  document.getElementById('pinImportAs').value = type;
+  document.getElementById('pinterestModal').classList.add('active');
+  checkPinterestStatus();
+}
+
+function closePinterestModal() {
+  document.getElementById('pinterestModal').classList.remove('active');
+}
+
+async function checkPinterestStatus() {
+  try {
+    const res = await fetch('/api/pinterest/status');
+    const data = await res.json();
+    pinterestConnected = data.connected;
+
+    document.getElementById('pinNotConnected').style.display = data.connected ? 'none' : 'block';
+    const el = document.getElementById('pinConnected');
+    el.style.display = data.connected ? 'flex' : 'none';
+
+    if (data.connected) {
+      document.getElementById('pinUsername').textContent = data.username;
+      switchPinTab('boards');
+    }
+  } catch(e) {}
+}
+
+function switchPinTab(tab) {
+  ['boards', 'saved', 'url'].forEach(t => {
+    document.getElementById('pinView' + t.charAt(0).toUpperCase() + t.slice(1)).style.display = t === tab ? '' : 'none';
+    const btn = document.getElementById('pinTab' + t.charAt(0).toUpperCase() + t.slice(1));
+    if (btn) btn.classList.toggle('active', t === tab);
+  });
+
+  if (tab === 'boards' && !document.getElementById('pinBoardsList').children.length) loadBoards();
+  if (tab === 'saved' && !document.getElementById('pinSavedGrid').children.length) loadSavedPins();
+}
+
+async function loadBoards() {
+  const list = document.getElementById('pinBoardsList');
+  list.innerHTML = '<div class="pin-loading"><div class="spinner"></div> Panolar yükleniyor...</div>';
+  document.getElementById('pinBoardPins').style.display = 'none';
+  list.style.display = 'grid';
+
+  try {
+    const res = await fetch('/api/pinterest/boards');
+    const data = await res.json();
+    if (data.error) { list.innerHTML = `<p style="color:var(--danger);font-size:12px;grid-column:1/-1">${data.error}</p>`; return; }
+
+    list.innerHTML = data.boards.map(b => `
+      <div class="pin-board-card" onclick="openBoard('${b.id}', '${b.name.replace(/'/g,"\\'")}')">
+        ${b.cover ? `<img src="${b.cover}" alt="" loading="lazy">` : '<div style="height:80px;background:var(--navy-muted);display:flex;align-items:center;justify-content:center"><svg class="icon icon-lg" style="color:var(--ivory-faint)"><use href="#i-grid"/></svg></div>'}
+        <div class="pin-board-info">
+          <div class="pin-board-name">${b.name}</div>
+          <div class="pin-board-count">${b.pin_count} pin</div>
+        </div>
+      </div>
+    `).join('') || '<p style="color:var(--ivory-faint);font-size:12px;grid-column:1/-1">Pano bulunamadı</p>';
+  } catch(e) {
+    list.innerHTML = '<p style="color:var(--danger);font-size:12px;grid-column:1/-1">Yüklenemedi</p>';
+  }
+}
+
+async function openBoard(boardId, boardName) {
+  pinCurrentBoard = boardId;
+  pinBoardBookmark = '';
+  document.getElementById('pinBoardsList').style.display = 'none';
+  document.getElementById('pinBoardPins').style.display = 'block';
+  document.getElementById('pinBoardPinsGrid').innerHTML = '<div class="pin-loading" style="grid-column:1/-1"><div class="spinner"></div></div>';
+
+  await loadBoardPins(boardId, false);
+}
+
+async function loadBoardPins(boardId, append) {
+  try {
+    let url = `/api/pinterest/boards/${boardId}/pins`;
+    if (pinBoardBookmark) url += `?bookmark=${encodeURIComponent(pinBoardBookmark)}`;
+    const res = await fetch(url);
+    const data = await res.json();
+
+    pinBoardBookmark = data.bookmark || '';
+    document.getElementById('pinBoardPinsMore').style.display = pinBoardBookmark ? 'block' : 'none';
+
+    const grid = document.getElementById('pinBoardPinsGrid');
+    const html = data.pins.map(p => pinCardHtml(p)).join('');
+
+    if (append) grid.insertAdjacentHTML('beforeend', html);
+    else grid.innerHTML = html || '<p style="color:var(--ivory-faint);font-size:12px;grid-column:1/-1">Bu panoda pin yok</p>';
+  } catch(e) {
+    document.getElementById('pinBoardPinsGrid').innerHTML = '<p style="color:var(--danger);font-size:12px;grid-column:1/-1">Yüklenemedi</p>';
+  }
+}
+
+function loadBoardPinsMore() { loadBoardPins(pinCurrentBoard, true); }
+
+function backToBoards() {
+  document.getElementById('pinBoardPins').style.display = 'none';
+  document.getElementById('pinBoardsList').style.display = 'grid';
+}
+
+async function loadSavedPins(append) {
+  const grid = document.getElementById('pinSavedGrid');
+  if (!append) {
+    pinSavedBookmark = '';
+    grid.innerHTML = '<div class="pin-loading" style="grid-column:1/-1"><div class="spinner"></div></div>';
+  }
+
+  try {
+    let url = '/api/pinterest/saved';
+    if (pinSavedBookmark) url += `?bookmark=${encodeURIComponent(pinSavedBookmark)}`;
+    const res = await fetch(url);
+    const data = await res.json();
+
+    pinSavedBookmark = data.bookmark || '';
+    document.getElementById('pinSavedMore').style.display = pinSavedBookmark ? 'block' : 'none';
+
+    const html = data.pins.map(p => pinCardHtml(p)).join('');
+    if (append) grid.insertAdjacentHTML('beforeend', html);
+    else grid.innerHTML = html || '<p style="color:var(--ivory-faint);font-size:12px;grid-column:1/-1">Kayıtlı pin bulunamadı</p>';
+  } catch(e) {
+    if (!append) grid.innerHTML = '<p style="color:var(--danger);font-size:12px;grid-column:1/-1">Yüklenemedi</p>';
+  }
+}
+
+function loadSavedMore() { loadSavedPins(true); }
+
+function pinCardHtml(pin) {
+  if (!pin.image) return '';
+  const safeTitle = (pin.title || 'Pin').replace(/"/g, '&quot;').replace(/'/g, "\\'");
+  const safeImg = pin.image.replace(/"/g, '&quot;');
+  return `
+    <div class="pin-card" id="pin-${pin.id}" onclick="importPin('${pin.id}', '${safeImg}', '${safeTitle}')">
+      <img src="${pin.image}" alt="" loading="lazy">
+      <div class="pin-title">${pin.title || 'Pin'}</div>
+    </div>`;
+}
+
+async function importPin(pinId, imageUrl, title) {
+  const card = document.getElementById('pin-' + pinId);
+  if (!card || card.classList.contains('importing') || card.classList.contains('imported')) return;
+
+  card.classList.add('importing');
+  const importAs = document.getElementById('pinImportAs').value;
+  const modelName = title || 'Pinterest Model';
+
+  try {
+    const res = await fetch('/api/pinterest/import-pin', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ image_url: imageUrl, import_as: importAs, model_name: modelName }),
+    });
+    const data = await res.json();
+    card.classList.remove('importing');
+
+    if (data.error) { toast(data.error, 'error'); return; }
+
+    card.classList.add('imported');
+    if (data.type === 'model') { loadModels(); toast('Model aktarıldı', 'success'); }
+    else { loadWardrobe(); toast('Kıyafet aktarıldı', 'success'); }
+  } catch(e) {
+    card.classList.remove('importing');
+    toast('Aktarma hatası', 'error');
+  }
+}
+
+// URL-based import (fallback)
+async function importFromPinterestUrl() {
+  const url = document.getElementById('pinterestUrl').value.trim();
+  if (!url) { toast('URL gerekli', 'error'); return; }
+
+  const btn = document.getElementById('pinterestImportBtn');
+  btn.disabled = true;
+  const importAs = document.getElementById('pinImportAs').value;
+  showProcessing('Pinterest', 'Aktarılıyor...');
+
+  try {
+    const body = { image_url: url, import_as: importAs };
+    if (importAs === 'model') {
+      body.model_name = document.getElementById('pinterestModelNameInput').value || 'Pinterest Model';
+    }
+
+    const res = await fetch('/api/pinterest/import-pin', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    const data = await res.json();
+
+    if (data.error) { hideProcessing(); toast(data.error, 'error'); btn.disabled = false; return; }
+
+    closePinterestModal(); hideProcessing();
+    if (data.type === 'model') { loadModels(); toast('Model aktarıldı', 'success'); }
+    else { loadWardrobe(); toast('Kıyafet aktarıldı', 'success'); }
+  } catch(e) {
+    hideProcessing(); toast('Aktarma hatası: ' + e.message, 'error');
+  }
+  btn.disabled = false;
+}
+
+// Pinterest Settings functions
+async function connectPinterest() {
+  const appIdEl = document.getElementById('settingsPinAppId');
+  const appSecretEl = document.getElementById('settingsPinAppSecret');
+  const appId = appIdEl ? appIdEl.value.trim() : '';
+  const appSecret = appSecretEl ? appSecretEl.value.trim() : '';
+
+  if (appId) localStorage.setItem('gardrop_pin_app_id', appId);
+  if (appSecret) localStorage.setItem('gardrop_pin_app_secret', appSecret);
+
+  try {
+    const res = await fetch('/api/pinterest/connect', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ app_id: appId, app_secret: appSecret }),
+    });
+    const data = await res.json();
+
+    if (data.error) { toast(data.error, 'error'); return; }
+    if (data.auth_url) {
+      window.open(data.auth_url, 'pinterest_auth', 'width=600,height=700,scrollbars=yes');
+    }
+  } catch(e) { toast('Bağlantı hatası', 'error'); }
+}
+
+async function disconnectPinterest() {
+  await fetch('/api/pinterest/disconnect', { method: 'POST' });
+  pinterestConnected = false;
+  updatePinterestSettingsUI(false, '');
+  toast('Pinterest bağlantısı kesildi', 'success');
+}
+
+function updatePinterestSettingsUI(connected, username) {
+  document.getElementById('settingsPinDisconnected').style.display = connected ? 'none' : 'block';
+  document.getElementById('settingsPinConnected').style.display = connected ? 'block' : 'none';
+  if (connected) document.getElementById('settingsPinUsername').textContent = username;
+}
+
+// Listen for Pinterest OAuth callback
+window.addEventListener('message', async (e) => {
+  if (e.data && e.data.type === 'pinterest_connected') {
+    pinterestConnected = true;
+    const res = await fetch('/api/pinterest/status');
+    const data = await res.json();
+    updatePinterestSettingsUI(true, data.username);
+    toast('Pinterest bağlandı!', 'success');
+  }
+});
+
+// ── Upload ──
+function setupDragDrop() {
+  const zone = document.getElementById('uploadZone');
+  zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('dragover'); });
+  zone.addEventListener('dragleave', () => zone.classList.remove('dragover'));
+  zone.addEventListener('drop', e => {
+    e.preventDefault(); zone.classList.remove('dragover');
+    if (e.dataTransfer.files.length > 1) {
+      // Bulk drop
+      document.getElementById('bulkFileInput').files = e.dataTransfer.files;
+      handleBulkSelect({ target: { files: Array.from(e.dataTransfer.files) } });
+    } else if (e.dataTransfer.files.length === 1) {
+      showCropper(e.dataTransfer.files[0]);
+    }
+  });
+}
+
+function openCamera() { document.getElementById('cameraInput').click(); }
+
+function handleFileSelect(e) {
+  if (e.target.files.length) showCropper(e.target.files[0]);
+}
+
+function showCropper(file) {
+  if (!file.type.startsWith('image/')) { toast('Please select an image', 'error'); return; }
+  pendingFile = file;
+
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    const cropImg = document.getElementById('cropImage');
+    cropImg.src = ev.target.result;
+    document.getElementById('cropOverlay').classList.add('active');
+
+    // Destroy previous cropper if exists
+    if (cropper) { cropper.destroy(); cropper = null; }
+
+    // Wait for image to load then init cropper
+    cropImg.onload = () => {
+      cropper = new Cropper(cropImg, {
+        viewMode: 1,
+        dragMode: 'move',
+        autoCropArea: 0.85,
+        responsive: true,
+        background: false,
+        guides: true,
+        center: true,
+        highlight: false,
+        cropBoxMovable: true,
+        cropBoxResizable: true,
+        toggleDragModeOnDblclick: false,
+      });
+    };
+  };
+  reader.readAsDataURL(file);
+}
+
+function cancelCrop() {
+  document.getElementById('cropOverlay').classList.remove('active');
+  if (cropper) { cropper.destroy(); cropper = null; }
+  pendingFile = null;
+  document.getElementById('fileInput').value = '';
+  document.getElementById('cameraInput').value = '';
+}
+
+function applyCrop() {
+  if (!cropper) return;
+
+  const canvas = cropper.getCroppedCanvas({
+    maxWidth: 2048,
+    maxHeight: 2048,
+    imageSmoothingEnabled: true,
+    imageSmoothingQuality: 'high',
+  });
+
+  document.getElementById('cropOverlay').classList.remove('active');
+  cropper.destroy();
+  cropper = null;
+
+  canvas.toBlob(async (blob) => {
+    const croppedFile = new File([blob], pendingFile ? pendingFile.name : 'cropped.png', { type: 'image/png' });
+    pendingFile = null;
+    await processFile(croppedFile);
+  }, 'image/png');
+}
+
+async function processFile(file) {
+  showProcessing('Analyzing', 'AI is redrawing your garment as a clean ghost product photo');
+
+  const formData = new FormData();
+  formData.append('image', file);
+
+  try {
+    const res = await fetch('/api/upload', { method: 'POST', body: formData });
+    const data = await res.json();
+    if (data.error) { hideProcessing(); toast(data.error, 'error'); return; }
+
+    currentUploadData = data;
+    document.getElementById('uploadZone').style.display = 'none';
+    document.getElementById('uploadPreview').style.display = 'block';
+    document.getElementById('previewOriginal').src = '/' + data.original_path;
+    document.getElementById('previewGhost').src = '/' + data.ghost_path;
+    document.getElementById('previewGhost').style.display = 'block';
+    document.getElementById('ghostSpinner').style.display = 'none';
+    document.getElementById('editCategory').value = data.category;
+    document.getElementById('editName').value = data.name;
+    document.getElementById('editColor').value = data.color || '';
+    document.getElementById('saveBtn').disabled = false;
+    hideProcessing();
+    toast('Processed successfully', 'success');
+  } catch(e) {
+    hideProcessing();
+    toast('Upload failed: ' + e.message, 'error');
+  }
+}
+
+async function saveItem() {
+  if (!currentUploadData) return;
+  await fetch(`/api/wardrobe/${currentUploadData.id}`, {
+    method: 'PATCH',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      category: document.getElementById('editCategory').value,
+      name: document.getElementById('editName').value,
+      color: document.getElementById('editColor').value,
+    })
+  });
+  currentUploadData = null;
+  cancelUpload();
+  loadWardrobe();
+  toast('Saved to wardrobe', 'success');
+  document.querySelector('.nav-item').click();
+}
+
+function cancelUpload() {
+  document.getElementById('uploadZone').style.display = '';
+  document.getElementById('uploadPreview').style.display = 'none';
+  document.getElementById('bulkPreview').style.display = 'none';
+  document.getElementById('fileInput').value = '';
+  document.getElementById('cameraInput').value = '';
+  currentUploadData = null;
+}
+
+// ── Bulk Upload ──
+let bulkItems = []; // [{id, name, category, subcategory, color, ghost_path, original_path, status}]
+
+function handleBulkSelect(e) {
+  const files = Array.from(e.target.files);
+  if (!files.length) return;
+  e.target.value = '';
+
+  // If only 1 file, use single upload with crop
+  if (files.length === 1) {
+    showCropper(files[0]);
+    return;
+  }
+
+  // Start bulk processing
+  bulkItems = [];
+  document.getElementById('uploadZone').style.display = 'none';
+  document.getElementById('uploadPreview').style.display = 'none';
+  document.getElementById('bulkPreview').style.display = 'block';
+  document.getElementById('bulkTotal').textContent = files.length;
+  document.getElementById('bulkProcessed').textContent = '0';
+  document.getElementById('bulkProgressFill').style.width = '0%';
+  document.getElementById('bulkSaveBtn').disabled = true;
+  document.getElementById('bulkGrid').innerHTML = '';
+
+  // Create placeholder cards
+  files.forEach((file, i) => {
+    const uid = 'bulk_' + Date.now() + '_' + i;
+    bulkItems.push({ uid, file, status: 'pending', data: null });
+    appendBulkCard(uid, file);
+  });
+
+  // Process sequentially
+  processBulkQueue(0);
+}
+
+function appendBulkCard(uid, file) {
+  const grid = document.getElementById('bulkGrid');
+  const card = document.createElement('div');
+  card.className = 'bulk-card processing';
+  card.id = 'bulk-' + uid;
+
+  // Show local preview
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    card.querySelector('.bulk-thumb').src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+
+  const catOptions = Object.entries(CATEGORY_LABELS)
+    .filter(([k]) => k !== 'all')
+    .map(([k, v]) => `<option value="${k}">${v}</option>`)
+    .join('');
+
+  card.innerHTML = `
+    <img class="bulk-thumb" src="" draggable="false">
+    <div class="bulk-spinner-wrap" id="bspin-${uid}"><div class="spinner"></div></div>
+    <button class="bulk-remove" onclick="removeBulkItem('${uid}')">&times;</button>
+    <div class="bulk-fields">
+      <select id="bcat-${uid}">${catOptions}</select>
+      <input type="text" id="bname-${uid}" placeholder="Name">
+      <input type="text" id="bcolor-${uid}" placeholder="Color">
+    </div>
+  `;
+  grid.appendChild(card);
+
+  // Re-read for thumb
+  const reader2 = new FileReader();
+  reader2.onload = (ev) => {
+    card.querySelector('.bulk-thumb').src = ev.target.result;
+  };
+  reader2.readAsDataURL(file);
+}
+
+async function processBulkQueue(index) {
+  if (index >= bulkItems.length) {
+    document.getElementById('bulkSaveBtn').disabled = false;
+    toast('All items processed — review and save', 'success');
+    return;
+  }
+
+  const item = bulkItems[index];
+  if (item.status === 'removed') {
+    updateBulkProgress();
+    processBulkQueue(index + 1);
+    return;
+  }
+
+  item.status = 'processing';
+
+  try {
+    const formData = new FormData();
+    formData.append('image', item.file);
+    const res = await fetch('/api/upload', { method: 'POST', body: formData });
+    const data = await res.json();
+
+    if (data.error) {
+      item.status = 'error';
+      const card = document.getElementById('bulk-' + item.uid);
+      if (card) { card.classList.remove('processing'); card.classList.add('error'); }
+    } else {
+      item.status = 'done';
+      item.data = data;
+      const card = document.getElementById('bulk-' + item.uid);
+      if (card) {
+        card.classList.remove('processing');
+        card.querySelector('.bulk-thumb').src = '/' + data.ghost_path;
+        const spinner = card.querySelector('.bulk-spinner-wrap');
+        if (spinner) spinner.remove();
+        // Fill in AI results
+        const catSel = document.getElementById('bcat-' + item.uid);
+        if (catSel) catSel.value = data.category;
+        const nameInp = document.getElementById('bname-' + item.uid);
+        if (nameInp) nameInp.value = data.name;
+        const colorInp = document.getElementById('bcolor-' + item.uid);
+        if (colorInp) colorInp.value = data.color || '';
+      }
+    }
+  } catch(e) {
+    item.status = 'error';
+    const card = document.getElementById('bulk-' + item.uid);
+    if (card) { card.classList.remove('processing'); card.classList.add('error'); }
+  }
+
+  updateBulkProgress();
+  processBulkQueue(index + 1);
+}
+
+function updateBulkProgress() {
+  const total = bulkItems.filter(i => i.status !== 'removed').length;
+  const done = bulkItems.filter(i => i.status === 'done' || i.status === 'error').length;
+  document.getElementById('bulkProcessed').textContent = done;
+  document.getElementById('bulkTotal').textContent = total;
+  document.getElementById('bulkProgressFill').style.width = (total ? (done / total) * 100 : 0) + '%';
+}
+
+function removeBulkItem(uid) {
+  const item = bulkItems.find(i => i.uid === uid);
+  if (item) item.status = 'removed';
+  const card = document.getElementById('bulk-' + uid);
+  if (card) card.remove();
+  updateBulkProgress();
+  // If all removed, cancel
+  if (!bulkItems.filter(i => i.status !== 'removed').length) cancelBulkUpload();
+}
+
+async function saveBulkItems() {
+  const toSave = bulkItems.filter(i => i.status === 'done' && i.data);
+  if (!toSave.length) { toast('No items to save', 'error'); return; }
+
+  showProcessing('Saving', `Saving ${toSave.length} items to wardrobe`);
+
+  for (const item of toSave) {
+    const cat = document.getElementById('bcat-' + item.uid);
+    const name = document.getElementById('bname-' + item.uid);
+    const color = document.getElementById('bcolor-' + item.uid);
+    try {
+      await fetch(`/api/wardrobe/${item.data.id}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          category: cat ? cat.value : item.data.category,
+          name: name ? name.value : item.data.name,
+          color: color ? color.value : item.data.color,
+        })
+      });
+    } catch(e) { console.error(e); }
+  }
+
+  hideProcessing();
+  cancelBulkUpload();
+  loadWardrobe();
+  toast(`${toSave.length} items saved`, 'success');
+  document.querySelector('.nav-item').click();
+}
+
+function cancelBulkUpload() {
+  document.getElementById('uploadZone').style.display = '';
+  document.getElementById('bulkPreview').style.display = 'none';
+  document.getElementById('bulkFileInput').value = '';
+  bulkItems = [];
+}
+
+// ── Models ──
+async function loadModels() {
+  try {
+    const res = await fetch('/api/models');
+    models = await res.json();
+    renderModels();
+  } catch(e) { console.error(e); }
+}
+
+function renderModels() {
+  const c = document.getElementById('modelsList');
+  if (!models.length) {
+    c.innerHTML = `<div class="empty-state">
+      <svg class="icon icon-hero"><use href="#i-user"/></svg>
+      <h3>${t('noModel')}</h3><p>${t('noModelSub')}</p></div>`;
+    return;
+  }
+  c.innerHTML = '<div class="models-grid">' + models.map(m => `
+    <div class="model-card">
+      <img src="/${m.photo_path}" alt="${m.name}">
+      <div class="model-info">
+        <span class="model-name">${m.name}</span>
+        <button class="btn btn-danger btn-sm" onclick="deleteModel('${m.id}')" style="padding:4px 8px">
+          <svg class="icon icon-sm"><use href="#i-trash"/></svg>
+        </button>
+      </div>
+    </div>
+  `).join('') + '</div>';
+}
+
+async function handleModelUpload(e) {
+  if (!e.target.files.length) return;
+  const name = prompt('Model name:', 'Model') || 'Model';
+  showProcessing('Uploading model', 'Saving your photo');
+  const formData = new FormData();
+  formData.append('image', e.target.files[0]);
+  formData.append('name', name);
+  try {
+    await fetch('/api/models', { method: 'POST', body: formData });
+    hideProcessing(); loadModels(); toast(t('saved'), 'success');
+  } catch(err) { hideProcessing(); toast('Upload failed', 'error'); }
+  e.target.value = '';
+}
+
+async function deleteModel(id) {
+  if (!confirm('Remove this model?')) return;
+  await fetch(`/api/models/${id}`, { method: 'DELETE' });
+  if (selectedModelId === id) selectedModelId = null;
+  loadModels(); toast(t('removed'), 'success');
+}
+
+// ── Try-On ──
+function updateTryonModelGrid() {
+  const grid = document.getElementById('tryonModelGrid');
+  if (!models.length) {
+    grid.innerHTML = '<p style="font-size:12px;color:var(--ivory-faint);grid-column:1/-1;letter-spacing:0.3px">Upload a model first</p>';
+    return;
+  }
+  grid.innerHTML = models.map(m => `
+    <div class="model-select-card ${selectedModelId===m.id?'selected':''}" onclick="selectModel('${m.id}')">
+      <img src="/${m.photo_path}" alt="${m.name}">
+      <div class="ms-name">${m.name}</div>
+    </div>
+  `).join('');
+  updateGenerateBtn();
+}
+
+function selectModel(id) {
+  selectedModelId = id;
+  updateTryonModelGrid();
+  updateGenerateBtn();
+}
+
+function openItemSelector() {
+  document.getElementById('itemSelectorModal').classList.add('active');
+  renderModalItems();
+}
+
+function closeItemSelector() {
+  document.getElementById('itemSelectorModal').classList.remove('active');
+  updateSelectedItemsBar();
+  updateGenerateBtn();
+}
+
+function renderModalItems() {
+  const fHtml = Object.entries(CATEGORY_LABELS).map(([key, label]) =>
+    `<button class="cat-chip ${key===modalCategory?'active':''}" onclick="filterModalCategory('${key}',this)">
+      <svg class="icon icon-sm"><use href="#${CATEGORY_ICONS[key]||'i-layers'}"/></svg>
+      ${label}
+    </button>`
+  ).join('');
+  document.getElementById('modalCatFilter').innerHTML = fHtml;
+
+  const filtered = modalCategory === 'all' ? wardrobe : wardrobe.filter(i => i.category === modalCategory);
+  document.getElementById('modalItemGrid').innerHTML = filtered.map(item => `
+    <div class="item-card ${selectedItems.has(item.id)?'selected':''}" onclick="toggleItemSelection('${item.id}')">
+      <img src="/${item.ghost_path}" alt="${item.name}" loading="lazy">
+      <span class="item-cat">${item.subcategory||''}</span>
+      <span class="item-label">${item.name}</span>
+      ${selectedItems.has(item.id) ? '<div style="position:absolute;top:8px;right:8px;width:20px;height:20px;background:var(--navy);display:flex;align-items:center;justify-content:center"><svg class="icon icon-sm" style="width:12px;height:12px"><use href="#i-check"/></svg></div>' : ''}
+    </div>
+  `).join('');
+}
+
+function filterModalCategory(cat, el) {
+  modalCategory = cat;
+  document.querySelectorAll('#modalCatFilter .cat-chip').forEach(c => c.classList.remove('active'));
+  if (el) el.classList.add('active');
+  renderModalItems();
+}
+
+function toggleItemSelection(id) {
+  if (selectedItems.has(id)) selectedItems.delete(id); else selectedItems.add(id);
+  renderModalItems();
+}
+
+function updateSelectedItemsBar() {
+  const bar = document.getElementById('selectedItemsBar');
+  if (!selectedItems.size) {
+    bar.innerHTML = '<span style="color:var(--ivory-faint);font-size:12px;letter-spacing:0.3px">Choose from wardrobe</span>';
+    return;
+  }
+  const arr = wardrobe.filter(i => selectedItems.has(i.id));
+  bar.innerHTML = arr.map(item => `
+    <span class="selected-tag">
+      ${item.name}
+      <button onclick="removeSelectedItem('${item.id}')">
+        <svg class="icon" style="width:10px;height:10px"><use href="#i-x"/></svg>
+      </button>
+    </span>
+  `).join('');
+}
+
+function removeSelectedItem(id) {
+  selectedItems.delete(id);
+  updateSelectedItemsBar();
+  updateGenerateBtn();
+}
+
+function updateGenerateBtn() {
+  document.getElementById('generateBtn').disabled = !selectedModelId || !selectedItems.size;
+}
+
+async function getSuggestions() {
+  if (!selectedItems.size) { toast('Select garments first', 'error'); return; }
+  try {
+    const res = await fetch('/api/suggest-prompts', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({ item_ids: [...selectedItems] })
+    });
+    const data = await res.json();
+    if (data.suggestions && data.suggestions.length) {
+      document.getElementById('suggestionsArea').style.display = 'block';
+      document.getElementById('suggestionChips').innerHTML = data.suggestions.map((s, i) =>
+        `<button class="suggestion-chip" onclick="applySuggestion(${i})">${s.note || s.pose}</button>`
+      ).join('');
+      window._suggestions = data.suggestions;
+      toast('Suggestions ready', 'success');
+    }
+  } catch(e) { toast('Could not get suggestions', 'error'); }
+}
+
+function applySuggestion(index) {
+  const s = window._suggestions[index];
+  if (!s) return;
+  setSelectByPartial('poseSelect', s.pose);
+  setSelectByPartial('bgSelect', s.background);
+  setSelectByPartial('seasonSelect', s.season);
+  setSelectByPartial('timeSelect', s.time);
+  if (s.note) document.getElementById('customPrompt').value = s.note;
+  toast('Applied', 'success');
+}
+
+function setSelectByPartial(id, value) {
+  if (!value) return;
+  const sel = document.getElementById(id);
+  const lower = value.toLowerCase();
+  for (let opt of sel.options) {
+    if (opt.value.toLowerCase().includes(lower) || lower.includes(opt.text.toLowerCase())) {
+      sel.value = opt.value; return;
+    }
+  }
+}
+
+async function generateTryOn() {
+  if (!selectedModelId || !selectedItems.size) return;
+  showProcessing('Generating', 'AI is dressing your model — this may take a moment');
+
+  try {
+    const res = await fetch('/api/tryon', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({
+        model_id: selectedModelId,
+        item_ids: [...selectedItems],
+        pose: document.getElementById('poseSelect').value,
+        background: document.getElementById('bgSelect').value,
+        season: document.getElementById('seasonSelect').value,
+        time_of_day: document.getElementById('timeSelect').value,
+        custom_prompt: document.getElementById('customPrompt').value,
+      })
+    });
+    const data = await res.json();
+    hideProcessing();
+
+    if (data.error) { toast(data.error, 'error'); return; }
+
+    document.getElementById('tryonPlaceholder').style.display = 'none';
+    const img = document.getElementById('tryonResult');
+    img.src = '/' + data.result_path;
+    img.style.display = 'block';
+    img.onclick = () => openPreviewItem(data.result_path);
+
+    if (data.prompt_suggestion) document.getElementById('customPrompt').placeholder = data.prompt_suggestion;
+    loadGenerated();
+    toast('Look generated — tap to analyze', 'success');
+
+    // Auto-trigger analysis
+    setTimeout(() => analyzeOutfit(data.result_path), 500);
+  } catch(e) {
+    hideProcessing();
+    toast('Generation failed: ' + e.message, 'error');
+  }
+}
+
+// ── Gallery ──
+async function loadGenerated() {
+  try {
+    const res = await fetch('/api/generated');
+    generated = await res.json();
+    renderGallery();
+  } catch(e) { console.error(e); }
+}
+
+function renderGallery() {
+  const grid = document.getElementById('galleryGrid');
+  const empty = document.getElementById('galleryEmpty');
+  if (!generated.length) { grid.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+
+  grid.innerHTML = generated.map(g => {
+    const d = new Date(g.created_at).toLocaleDateString('en-GB', {day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+    return `
+    <div class="gallery-card">
+      <img src="/${g.result_path}" alt="Generated" onclick="openPreviewItem('${g.result_path}')">
+      <span class="gallery-date">${d}</span>
+      <div class="gallery-actions">
+        <button class="btn btn-sm btn-primary" onclick="event.stopPropagation();analyzeOutfit('${g.result_path}')" title="AI Analysis">
+          <svg class="icon icon-sm"><use href="#i-wand"/></svg>
+        </button>
+        <button class="btn btn-sm" onclick="downloadImage('/${g.result_path}')">
+          <svg class="icon icon-sm"><use href="#i-download"/></svg>
+        </button>
+        <button class="btn btn-danger btn-sm" onclick="deleteGenerated('${g.id}')">
+          <svg class="icon icon-sm"><use href="#i-trash"/></svg>
+        </button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+async function deleteGenerated(id) {
+  if (!confirm('Delete this look?')) return;
+  await fetch(`/api/generated/${id}`, { method: 'DELETE' });
+  loadGenerated(); toast(t('removed'), 'success');
+}
+
+function downloadImage(src) {
+  const a = document.createElement('a');
+  a.href = src; a.download = 'gardrop_look.png'; a.click();
+}
+
+// ── Preview ──
+function openPreviewItem(path) {
+  document.getElementById('previewImage').src = '/' + path;
+  document.getElementById('previewModal').classList.add('active');
+}
+function closePreview() {
+  document.getElementById('previewModal').classList.remove('active');
+}
+
+// ── UI Helpers ──
+function showProcessing(text, sub) {
+  document.getElementById('processingText').textContent = text;
+  document.getElementById('processingSub').textContent = sub || '';
+  document.getElementById('processingOverlay').classList.add('active');
+}
+function hideProcessing() {
+  document.getElementById('processingOverlay').classList.remove('active');
+}
+function toast(message, type = '') {
+  const el = document.createElement('div');
+  el.className = `toast ${type}`;
+  el.textContent = message;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 3000);
+}
+
+// ── Settings ──
+function openSettings() {
+  document.getElementById('settingsModal').classList.add('active');
+  // Load saved keys
+  document.getElementById('settingsGeminiKey').value = localStorage.getItem('gardrop_gemini_key') || '';
+  document.getElementById('settingsOpenaiKey').value = localStorage.getItem('gardrop_openai_key') || '';
+  document.getElementById('settingsStatus').style.display = 'none';
+
+  // Show .env status for Gemini
+  fetch('/api/settings').then(r => r.json()).then(data => {
+    const geminiEnv = document.getElementById('geminiEnvStatus');
+    if (data.gemini_from_env) {
+      geminiEnv.innerHTML = '<div style="font-size:11px;color:var(--success);margin-bottom:8px;padding:6px 8px;background:var(--card);border-radius:var(--radius-md);border:1px solid var(--success)">.env dosyasından yüklendi</div>';
+    } else {
+      geminiEnv.innerHTML = '';
+    }
+  }).catch(() => {});
+
+  // Check Pinterest status
+  fetch('/api/pinterest/status').then(r => r.json()).then(data => {
+    updatePinterestSettingsUI(data.connected, data.username);
+    const envStatus = document.getElementById('pinEnvStatus');
+    const manualCreds = document.getElementById('pinManualCreds');
+    const redirectUri = document.getElementById('pinRedirectUri');
+    if (redirectUri) redirectUri.textContent = location.origin + '/pinterest/callback';
+
+    if (data.has_env_credentials) {
+      envStatus.innerHTML = '<div style="font-size:11px;color:var(--success);margin-bottom:10px;padding:8px;background:var(--card);border-radius:var(--radius-md);border:1px solid var(--success)">App ID & Secret <code>.env</code> dosyasından yüklendi</div>';
+      manualCreds.style.display = 'none';
+    } else {
+      envStatus.innerHTML = '<div style="font-size:10px;color:var(--ivory-faint);margin-bottom:8px">.env dosyasında Pinterest bilgileri bulunamadı. Manuel girin veya .env\'e ekleyin.</div>';
+      manualCreds.style.display = 'block';
+      document.getElementById('settingsPinAppId').value = localStorage.getItem('gardrop_pin_app_id') || '';
+      document.getElementById('settingsPinAppSecret').value = localStorage.getItem('gardrop_pin_app_secret') || '';
+    }
+  }).catch(() => {});
+
+}
+
+function closeSettings() {
+  document.getElementById('settingsModal').classList.remove('active');
+}
+
+async function saveSettings() {
+  const geminiKey = document.getElementById('settingsGeminiKey').value.trim();
+  const openaiKey = document.getElementById('settingsOpenaiKey').value.trim();
+
+  // Save to localStorage
+  if (geminiKey) localStorage.setItem('gardrop_gemini_key', geminiKey);
+  else localStorage.removeItem('gardrop_gemini_key');
+
+  if (openaiKey) localStorage.setItem('gardrop_openai_key', openaiKey);
+  else localStorage.removeItem('gardrop_openai_key');
+
+  // Send to backend
+  try {
+    const res = await fetch('/api/settings', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ gemini_key: geminiKey, openai_key: openaiKey })
+    });
+    const data = await res.json();
+    const status = document.getElementById('settingsStatus');
+    status.style.display = 'block';
+    status.textContent = 'Settings saved successfully';
+    status.style.borderColor = 'var(--success)';
+    status.style.color = 'var(--success)';
+    setTimeout(() => closeSettings(), 1200);
+    toast('Settings saved', 'success');
+  } catch(e) {
+    toast('Failed to save settings', 'error');
+  }
+}
+
+// Load saved API keys on startup
+(function loadSavedKeys() {
+  const geminiKey = localStorage.getItem('gardrop_gemini_key');
+  const openaiKey = localStorage.getItem('gardrop_openai_key');
+  if (geminiKey || openaiKey) {
+    fetch('/api/settings', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ gemini_key: geminiKey || '', openai_key: openaiKey || '' })
+    }).catch(() => {});
+  }
+})();
+
+// ── i18n ──
+let currentLang = 'tr';
+const i18n = {
+  tr: {
+    collection: 'Koleksiyon', curated: 'Gardrobunuz', addPiece: 'Parça Ekle', addPieceSub: 'Yükle veya fotoğrafla — AI arka planı kaldırır ve otomatik kategoriler',
+    dropImages: 'Resimleri sürükle veya gözat', selectMultiple: 'Tek veya çoklu resim seçin — JPG, PNG',
+    capture: 'Çek', bulkUpload: 'Toplu Yükle', cropped: 'KIRPILMIŞ', aiGhost: 'AI GHOST',
+    category: 'Kategori', name: 'İsim', color: 'Renk', cancel: 'İptal', saveToWardrobe: 'Gardıroba Kaydet',
+    yourModel: 'Modeliniz', uploadModel: 'Model fotoğrafı yükle', modelHint: 'Düz duruş, tam boy, iyi aydınlatma',
+    tryOn: 'Virtual Try-On', canvasTryOn: 'Canvas Try-On', generate: 'Oluştur',
+    gallery: 'Galeri', generatedLooks: 'Oluşturulan görünümler', noLooks: 'Henüz Görünüm Yok',
+    wardrobe: 'Gardrop', model: 'Model', settings: 'Ayarlar',
+    emptyWardrobe: 'Boş Gardrop', emptyWardrobeSub: 'Koleksiyonunuzu oluşturmak için ilk parçanızı ekleyin',
+    pose: 'Poz', backdrop: 'Arka Plan', season: 'Mevsim', light: 'Işık', customPrompt: 'Özel Prompt',
+    aiSuggestions: 'AI Stil Önerileri', getSuggestions: 'AI Önerileri Al',
+    selectedGarments: 'Seçili Kıyafetler', addGarment: 'Kıyafet Ekle', chooseFromWardrobe: 'Gardroptan seçin',
+    dragOrTap: 'Sürükle veya tıkla', clear: 'Temizle',
+    outfitAnalysis: 'Kombin Analizi', analyzing: 'Analiz ediliyor...', aiEvaluating: 'AI görünümünüzü değerlendiriyor',
+    overallScore: 'Genel Puan / 10', summary: 'Özet', strengths: 'Güçlü Yönler', weaknesses: 'Zayıf Yönler', suggestions: 'Öneriler',
+    pieces: 'parça', saved: 'Kaydedildi', removed: 'Kaldırıldı', processed: 'İşlendi',
+    saveAll: 'Tümünü Kaydet', cancelAll: 'Tümünü İptal Et', done: 'Tamam',
+    selectModel: 'Yukarıdan model seçin', selectModelAndGarments: 'Model ve kıyafet seçin',
+    uploadModelFirst: 'Önce model yükleyin', noModel: 'Model Yok', noModelSub: 'Denemeye başlamak için tam boy fotoğraf yükleyin',
+    generateFirst: 'İlk kombininizi Deneme sekmesinde oluşturun',
+    theme: 'Tema', language: 'Dil', dark: 'Koyu', lightTheme: 'Açık',
+    savingItems: 'öğe gardıroba kaydediliyor', lookGenerated: 'Görünüm oluşturuldu',
+    generateCanvasTryOn: 'Canvas Try-On Oluştur', generateVisualTryOn: 'Virtual Try-On Oluştur',
+    scoreColorHarmony: 'Renk Uyumu', scoreStyle: 'Stil', scoreFit: 'Kesim & Siluet', scoreSeasonal: 'Mevsim', scoreAccessories: 'Aksesuar', scoreTrend: 'Trend', scoreOverall: 'Genel Etki',
+    pinterestImport: 'Pinterest\'ten Aktar', pinterestHint: 'Pinterest pin URL\'sini veya doğrudan görsel linkini yapıştırın', importPinterest: 'Aktar',
+  },
+  en: {
+    collection: 'Collection', curated: 'Your curated wardrobe', addPiece: 'Add Pieces', addPieceSub: 'Upload or photograph — AI removes background and categorizes automatically',
+    dropImages: 'Drop images or tap to browse', selectMultiple: 'Select one or multiple images — JPG, PNG',
+    capture: 'Capture', bulkUpload: 'Bulk Upload', cropped: 'CROPPED', aiGhost: 'AI GHOST',
+    category: 'Category', name: 'Name', color: 'Color', cancel: 'Cancel', saveToWardrobe: 'Save to Wardrobe',
+    yourModel: 'Your Model', uploadModel: 'Upload model photo', modelHint: 'Straight pose, full body, well-lit',
+    tryOn: 'Virtual Try-On', canvasTryOn: 'Canvas Try-On', generate: 'Generate',
+    gallery: 'Gallery', generatedLooks: 'Generated looks', noLooks: 'No Looks Yet',
+    wardrobe: 'Wardrobe', model: 'Model', settings: 'Settings',
+    emptyWardrobe: 'Empty Wardrobe', emptyWardrobeSub: 'Add your first piece to start building your collection',
+    pose: 'Pose', backdrop: 'Backdrop', season: 'Season', light: 'Light', customPrompt: 'Custom Prompt',
+    aiSuggestions: 'AI Style Suggestions', getSuggestions: 'Get AI Suggestions',
+    selectedGarments: 'Selected Garments', addGarment: 'Add Garment', chooseFromWardrobe: 'Choose from wardrobe',
+    dragOrTap: 'Drag or tap to add', clear: 'Clear',
+    outfitAnalysis: 'Outfit Analysis', analyzing: 'Analyzing...', aiEvaluating: 'AI is evaluating your look',
+    overallScore: 'Overall Score / 10', summary: 'Summary', strengths: 'Strengths', weaknesses: 'Weaknesses', suggestions: 'Suggestions',
+    pieces: 'pieces', saved: 'Saved', removed: 'Removed', processed: 'Processed',
+    saveAll: 'Save All to Wardrobe', cancelAll: 'Cancel All', done: 'Done',
+    selectModel: 'Select a model above', selectModelAndGarments: 'Select a model and garments',
+    uploadModelFirst: 'Upload a model first', noModel: 'No Model', noModelSub: 'Upload a full-body photo to start trying on outfits',
+    generateFirst: 'Generate your first outfit in the Try-On tab',
+    theme: 'Theme', language: 'Language', dark: 'Dark', lightTheme: 'Light',
+    savingItems: 'items saving to wardrobe', lookGenerated: 'Look generated',
+    generateCanvasTryOn: 'Generate Canvas Try-On', generateVisualTryOn: 'Generate Virtual Try-On',
+    scoreColorHarmony: 'Color Harmony', scoreStyle: 'Style', scoreFit: 'Fit & Silhouette', scoreSeasonal: 'Seasonal', scoreAccessories: 'Accessories', scoreTrend: 'Trend', scoreOverall: 'Overall Impact',
+    pinterestImport: 'Import from Pinterest', pinterestHint: 'Paste a Pinterest pin URL or direct image link', importPinterest: 'Import',
+  },
+  de: {
+    collection: 'Kollektion', curated: 'Ihre kuratierte Garderobe', addPiece: 'Hinzufügen', addPieceSub: 'Hochladen oder fotografieren — KI entfernt den Hintergrund und kategorisiert automatisch',
+    dropImages: 'Bilder ablegen oder durchsuchen', selectMultiple: 'Ein oder mehrere Bilder auswählen — JPG, PNG',
+    capture: 'Aufnahme', bulkUpload: 'Massenupload', cropped: 'ZUGESCHNITTEN', aiGhost: 'KI GHOST',
+    category: 'Kategorie', name: 'Name', color: 'Farbe', cancel: 'Abbrechen', saveToWardrobe: 'In Garderobe speichern',
+    yourModel: 'Ihr Modell', uploadModel: 'Modellfoto hochladen', modelHint: 'Gerade Haltung, Ganzkörper, gut beleuchtet',
+    tryOn: 'Virtuell Anprobe', canvasTryOn: 'Canvas Anprobe', generate: 'Generieren',
+    gallery: 'Galerie', generatedLooks: 'Generierte Looks', noLooks: 'Noch keine Looks',
+    wardrobe: 'Garderobe', model: 'Modell', settings: 'Einstellungen',
+    emptyWardrobe: 'Leere Garderobe', emptyWardrobeSub: 'Fügen Sie Ihr erstes Stück hinzu',
+    pose: 'Pose', backdrop: 'Hintergrund', season: 'Saison', light: 'Licht', customPrompt: 'Eigener Prompt',
+    aiSuggestions: 'KI Stilvorschläge', getSuggestions: 'KI Vorschläge',
+    selectedGarments: 'Ausgewählte Kleidung', addGarment: 'Kleidung hinzufügen', chooseFromWardrobe: 'Aus Garderobe wählen',
+    dragOrTap: 'Ziehen oder tippen', clear: 'Leeren',
+    outfitAnalysis: 'Outfit-Analyse', analyzing: 'Analyse läuft...', aiEvaluating: 'KI bewertet Ihren Look',
+    overallScore: 'Gesamtpunktzahl / 10', summary: 'Zusammenfassung', strengths: 'Stärken', weaknesses: 'Schwächen', suggestions: 'Vorschläge',
+    pieces: 'Stücke', saved: 'Gespeichert', removed: 'Entfernt', processed: 'Verarbeitet',
+    saveAll: 'Alle speichern', cancelAll: 'Alle abbrechen', done: 'Fertig',
+    selectModel: 'Modell oben auswählen', selectModelAndGarments: 'Modell und Kleidung auswählen',
+    uploadModelFirst: 'Erst Modell hochladen', noModel: 'Kein Modell', noModelSub: 'Laden Sie ein Ganzkörperfoto hoch',
+    generateFirst: 'Erstellen Sie Ihr erstes Outfit im Anprobe-Tab',
+    theme: 'Thema', language: 'Sprache', dark: 'Dunkel', lightTheme: 'Hell',
+    savingItems: 'Artikel werden gespeichert', lookGenerated: 'Look generiert',
+    generateCanvasTryOn: 'Canvas Anprobe generieren', generateVisualTryOn: 'Virtuell Anprobe generieren',
+    scoreColorHarmony: 'Farbharmonie', scoreStyle: 'Stil', scoreFit: 'Passform & Silhouette', scoreSeasonal: 'Saison', scoreAccessories: 'Accessoires', scoreTrend: 'Trend', scoreOverall: 'Gesamtwirkung',
+    pinterestImport: 'Von Pinterest importieren', pinterestHint: 'Pinterest-Pin-URL oder direkten Bildlink einfügen', importPinterest: 'Importieren',
+  },
+  fr: {
+    collection: 'Collection', curated: 'Votre garde-robe', addPiece: 'Ajouter', addPieceSub: 'Téléchargez ou photographiez — l\'IA supprime l\'arrière-plan et catégorise automatiquement',
+    dropImages: 'Déposer ou parcourir', selectMultiple: 'Sélectionnez une ou plusieurs images — JPG, PNG',
+    capture: 'Capturer', bulkUpload: 'Téléchargement en lot', cropped: 'RECADRÉ', aiGhost: 'IA GHOST',
+    category: 'Catégorie', name: 'Nom', color: 'Couleur', cancel: 'Annuler', saveToWardrobe: 'Enregistrer',
+    yourModel: 'Votre Modèle', uploadModel: 'Télécharger photo modèle', modelHint: 'Pose droite, corps entier, bien éclairé',
+    tryOn: 'Essayage Virtuel', canvasTryOn: 'Essayage Canvas', generate: 'Générer',
+    gallery: 'Galerie', generatedLooks: 'Looks générés', noLooks: 'Aucun Look',
+    wardrobe: 'Garde-robe', model: 'Modèle', settings: 'Paramètres',
+    emptyWardrobe: 'Garde-robe Vide', emptyWardrobeSub: 'Ajoutez votre première pièce',
+    pose: 'Pose', backdrop: 'Décor', season: 'Saison', light: 'Lumière', customPrompt: 'Prompt personnalisé',
+    aiSuggestions: 'Suggestions IA', getSuggestions: 'Obtenir suggestions IA',
+    selectedGarments: 'Vêtements sélectionnés', addGarment: 'Ajouter vêtement', chooseFromWardrobe: 'Choisir dans la garde-robe',
+    dragOrTap: 'Glisser ou appuyer', clear: 'Effacer',
+    outfitAnalysis: 'Analyse de Tenue', analyzing: 'Analyse en cours...', aiEvaluating: 'L\'IA évalue votre look',
+    overallScore: 'Score Global / 10', summary: 'Résumé', strengths: 'Points Forts', weaknesses: 'Points Faibles', suggestions: 'Suggestions',
+    pieces: 'pièces', saved: 'Enregistré', removed: 'Supprimé', processed: 'Traité',
+    saveAll: 'Tout enregistrer', cancelAll: 'Tout annuler', done: 'Terminé',
+    selectModel: 'Sélectionnez un modèle', selectModelAndGarments: 'Sélectionnez modèle et vêtements',
+    uploadModelFirst: 'Téléchargez d\'abord un modèle', noModel: 'Aucun Modèle', noModelSub: 'Téléchargez une photo corps entier',
+    generateFirst: 'Créez votre premier outfit dans l\'onglet Essayage',
+    theme: 'Thème', language: 'Langue', dark: 'Sombre', lightTheme: 'Clair',
+    savingItems: 'articles en cours d\'enregistrement', lookGenerated: 'Look généré',
+    generateCanvasTryOn: 'Générer Canvas', generateVisualTryOn: 'Générer Essayage Virtuel',
+    scoreColorHarmony: 'Harmonie des couleurs', scoreStyle: 'Style', scoreFit: 'Coupe & Silhouette', scoreSeasonal: 'Saison', scoreAccessories: 'Accessoires', scoreTrend: 'Tendance', scoreOverall: 'Impact global',
+    pinterestImport: 'Importer de Pinterest', pinterestHint: 'Collez l\'URL du pin Pinterest ou le lien direct de l\'image', importPinterest: 'Importer',
+  },
+  es: {
+    collection: 'Colección', curated: 'Tu armario curado', addPiece: 'Añadir', addPieceSub: 'Sube o fotografía — la IA elimina el fondo y categoriza automáticamente',
+    dropImages: 'Arrastra imágenes o navega', selectMultiple: 'Selecciona una o varias imágenes — JPG, PNG',
+    capture: 'Capturar', bulkUpload: 'Subida masiva', cropped: 'RECORTADO', aiGhost: 'IA GHOST',
+    category: 'Categoría', name: 'Nombre', color: 'Color', cancel: 'Cancelar', saveToWardrobe: 'Guardar en armario',
+    yourModel: 'Tu Modelo', uploadModel: 'Subir foto del modelo', modelHint: 'Pose recta, cuerpo completo, bien iluminado',
+    tryOn: 'Prueba Virtual', canvasTryOn: 'Prueba Canvas', generate: 'Generar',
+    gallery: 'Galería', generatedLooks: 'Looks generados', noLooks: 'Sin Looks Aún',
+    wardrobe: 'Armario', model: 'Modelo', settings: 'Ajustes',
+    emptyWardrobe: 'Armario Vacío', emptyWardrobeSub: 'Añade tu primera pieza',
+    pose: 'Pose', backdrop: 'Fondo', season: 'Temporada', light: 'Luz', customPrompt: 'Prompt personalizado',
+    aiSuggestions: 'Sugerencias IA', getSuggestions: 'Obtener sugerencias IA',
+    selectedGarments: 'Prendas seleccionadas', addGarment: 'Añadir prenda', chooseFromWardrobe: 'Elegir del armario',
+    dragOrTap: 'Arrastra o toca', clear: 'Limpiar',
+    outfitAnalysis: 'Análisis de Outfit', analyzing: 'Analizando...', aiEvaluating: 'La IA evalúa tu look',
+    overallScore: 'Puntuación Global / 10', summary: 'Resumen', strengths: 'Fortalezas', weaknesses: 'Debilidades', suggestions: 'Sugerencias',
+    pieces: 'piezas', saved: 'Guardado', removed: 'Eliminado', processed: 'Procesado',
+    saveAll: 'Guardar todo', cancelAll: 'Cancelar todo', done: 'Hecho',
+    selectModel: 'Selecciona un modelo arriba', selectModelAndGarments: 'Selecciona modelo y prendas',
+    uploadModelFirst: 'Sube un modelo primero', noModel: 'Sin Modelo', noModelSub: 'Sube una foto de cuerpo completo',
+    generateFirst: 'Genera tu primer outfit en la pestaña Prueba',
+    theme: 'Tema', language: 'Idioma', dark: 'Oscuro', lightTheme: 'Claro',
+    savingItems: 'artículos guardándose', lookGenerated: 'Look generado',
+    generateCanvasTryOn: 'Generar Canvas', generateVisualTryOn: 'Generar Prueba Virtual',
+    scoreColorHarmony: 'Armonía de color', scoreStyle: 'Estilo', scoreFit: 'Ajuste & Silueta', scoreSeasonal: 'Temporada', scoreAccessories: 'Accesorios', scoreTrend: 'Tendencia', scoreOverall: 'Impacto general',
+    pinterestImport: 'Importar de Pinterest', pinterestHint: 'Pega la URL del pin de Pinterest o el enlace directo de la imagen', importPinterest: 'Importar',
+  },
+  zh: {
+    collection: '收藏', curated: '您的精选衣橱', addPiece: '添加', addPieceSub: '上传或拍照 — AI自动去除背景并分类',
+    dropImages: '拖放图片或点击浏览', selectMultiple: '选择一张或多张图片 — JPG, PNG',
+    capture: '拍摄', bulkUpload: '批量上传', cropped: '已裁剪', aiGhost: 'AI透明',
+    category: '类别', name: '名称', color: '颜色', cancel: '取消', saveToWardrobe: '保存到衣橱',
+    yourModel: '您的模特', uploadModel: '上传模特照片', modelHint: '站直，全身，光线充足',
+    tryOn: '虚拟试穿', canvasTryOn: '画布试穿', generate: '生成',
+    gallery: '画廊', generatedLooks: '生成的造型', noLooks: '暂无造型',
+    wardrobe: '衣橱', model: '模特', settings: '设置',
+    emptyWardrobe: '空衣橱', emptyWardrobeSub: '添加您的第一件单品',
+    pose: '姿势', backdrop: '背景', season: '季节', light: '光线', customPrompt: '自定义提示',
+    aiSuggestions: 'AI风格建议', getSuggestions: '获取AI建议',
+    selectedGarments: '已选服装', addGarment: '添加服装', chooseFromWardrobe: '从衣橱选择',
+    dragOrTap: '拖动或点击添加', clear: '清除',
+    outfitAnalysis: '穿搭分析', analyzing: '分析中...', aiEvaluating: 'AI正在评估您的造型',
+    overallScore: '总分 / 10', summary: '摘要', strengths: '优势', weaknesses: '不足', suggestions: '建议',
+    pieces: '件', saved: '已保存', removed: '已删除', processed: '已处理',
+    saveAll: '全部保存', cancelAll: '全部取消', done: '完成',
+    selectModel: '请在上方选择模特', selectModelAndGarments: '选择模特和服装',
+    uploadModelFirst: '请先上传模特', noModel: '无模特', noModelSub: '上传全身照开始试穿',
+    generateFirst: '在试穿标签页生成您的第一套穿搭',
+    theme: '主题', language: '语言', dark: '深色', lightTheme: '浅色',
+    savingItems: '件物品正在保存', lookGenerated: '造型已生成',
+    generateCanvasTryOn: '生成画布试穿', generateVisualTryOn: '生成虚拟试穿',
+    scoreColorHarmony: '色彩搭配', scoreStyle: '风格', scoreFit: '剪裁与轮廓', scoreSeasonal: '季节', scoreAccessories: '配饰', scoreTrend: '潮流', scoreOverall: '整体印象',
+    pinterestImport: '从Pinterest导入', pinterestHint: '粘贴Pinterest图钉URL或直接图片链接', importPinterest: '导入',
+  }
+};
+
+function t(key) { return (i18n[currentLang] || i18n.en)[key] || (i18n.en)[key] || key; }
+
+function setLanguage(lang) {
+  currentLang = lang;
+  localStorage.setItem('gardrop_lang', lang);
+  document.getElementById('settingsLang').value = lang;
+  applyLanguage();
+}
+
+function applyLanguage() {
+  // Update all [data-i18n] elements
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    el.textContent = t(el.dataset.i18n);
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    el.placeholder = t(el.dataset.i18nPlaceholder);
+  });
+  // Update item count
+  if (wardrobe) {
+  }
+}
+
+// Load saved language
+(function loadLang() {
+  const saved = localStorage.getItem('gardrop_lang') || 'tr';
+  currentLang = saved;
+  // Will apply after DOM ready
+})();
+
+// ── Theme ──
+function setTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('gardrop_theme', theme);
+  document.querySelectorAll('.theme-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.theme === theme);
+  });
+}
+
+// Load saved theme
+(function loadTheme() {
+  const saved = localStorage.getItem('gardrop_theme') || 'dark';
+  setTheme(saved);
+})();
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closePreview(); closeItemSelector(); cancelCrop(); closeSettings(); closeAnalysis(); }
+});
+
+// ── Outfit Analysis ──
+function getScoreLabels() {
+  return {
+    color_harmony: t('scoreColorHarmony'),
+    style_consistency: t('scoreStyle'),
+    fit_silhouette: t('scoreFit'),
+    seasonal: t('scoreSeasonal'),
+    accessories: t('scoreAccessories'),
+    trend: t('scoreTrend'),
+    overall_impact: t('scoreOverall')
+  };
+}
+
+function scoreColor(score) {
+  if (score >= 8) return 'var(--success)';
+  if (score >= 6) return 'var(--navy-light)';
+  if (score >= 4) return '#f59e0b';
+  return 'var(--danger)';
+}
+
+async function analyzeOutfit(imagePath) {
+  document.getElementById('analysisOverlay').classList.add('active');
+  document.getElementById('analysisContent').innerHTML = `
+    <div class="analysis-loading">
+      <div class="spinner" style="margin:0 auto 16px"></div>
+      <div style="font-family:var(--font-display);font-size:18px;font-weight:300;letter-spacing:2px">${t('analyzing')}</div>
+      <div style="font-size:12px;color:var(--ivory-faint);margin-top:8px">${t('aiEvaluating')}</div>
+    </div>`;
+
+  try {
+    const res = await fetch('/api/analyze-outfit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ image_path: imagePath, lang: currentLang })
+    });
+    const data = await res.json();
+
+    if (data.error) {
+      document.getElementById('analysisContent').innerHTML = `
+        <div class="analysis-loading">
+          <div style="color:var(--danger);font-size:14px">${data.error}</div>
+        </div>`;
+      return;
+    }
+
+    renderAnalysis(data);
+  } catch(e) {
+    document.getElementById('analysisContent').innerHTML = `
+      <div class="analysis-loading">
+        <div style="color:var(--danger);font-size:14px">Analysis failed: ${e.message}</div>
+      </div>`;
+  }
+}
+
+function renderAnalysis(data) {
+  const overall = data.overall_score || 0;
+  const scores = data.scores || {};
+
+  let barsHtml = '';
+  for (const [key, label] of Object.entries(getScoreLabels())) {
+    const s = scores[key] || { score: 0, comment: '' };
+    barsHtml += `
+      <div class="analysis-bar-item">
+        <div class="analysis-bar-name">${label}</div>
+        <div class="analysis-bar-track">
+          <div class="analysis-bar-fill" style="width:${s.score * 10}%;background:${scoreColor(s.score)}"></div>
+        </div>
+        <div class="analysis-bar-score" style="color:${scoreColor(s.score)}">${s.score}</div>
+      </div>
+      ${s.comment ? `<div class="analysis-bar-comment">${s.comment}</div>` : ''}`;
+  }
+
+  const prosHtml = (data.pros || []).map(p => `<li>${p}</li>`).join('');
+  const consHtml = (data.cons || []).map(c => `<li>${c}</li>`).join('');
+  const suggestHtml = (data.suggestions || []).map(s => `<li>${s}</li>`).join('');
+
+  document.getElementById('analysisContent').innerHTML = `
+    <div class="analysis-score-big">
+      <div class="analysis-score-number" style="color:${scoreColor(overall)}">${overall}</div>
+      <div class="analysis-score-label">${t('overallScore')}</div>
+    </div>
+    <div class="analysis-bars">${barsHtml}</div>
+    ${data.summary ? `
+    <div class="analysis-section">
+      <div class="analysis-section-title">${t('summary')}</div>
+      <p>${data.summary}</p>
+    </div>` : ''}
+    ${prosHtml ? `
+    <div class="analysis-section">
+      <div class="analysis-section-title">${t('strengths')}</div>
+      <ul class="analysis-list">${prosHtml}</ul>
+    </div>` : ''}
+    ${consHtml ? `
+    <div class="analysis-section">
+      <div class="analysis-section-title">${t('weaknesses')}</div>
+      <ul class="analysis-list cons">${consHtml}</ul>
+    </div>` : ''}
+    ${suggestHtml ? `
+    <div class="analysis-section">
+      <div class="analysis-section-title">${t('suggestions')}</div>
+      <ul class="analysis-list suggestions">${suggestHtml}</ul>
+    </div>` : ''}
+  `;
+}
+
+function closeAnalysis() {
+  document.getElementById('analysisOverlay').classList.remove('active');
+}
+
+// ════════════════════════════════════════════════════════════════════════
+//  Visual Try-On
+// ════════════════════════════════════════════════════════════════════════
+let vtoSelectedModelId = null;
+let placedGarments = []; // {id, itemId, x, y, width, height, element}
+let dragState = null;
+let vtoShelfCategory = 'all';
+
+function switchTryonMode(mode, btn) {
+  document.querySelectorAll('.tryon-mode-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.tryon-mode-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById(mode === '2d' ? 'tryonMode2d' : 'tryonModeVisual').classList.add('active');
+  if (mode === 'visual') {
+    updateVtoModelGrid();
+    updateVtoShelf();
+  }
+}
+
+// ── VTO Model Grid ──
+function updateVtoModelGrid() {
+  const grid = document.getElementById('vtoModelGrid');
+  if (!models.length) {
+    grid.innerHTML = '<p style="font-size:12px;color:var(--ivory-faint);grid-column:1/-1">Upload a model first</p>';
+    return;
+  }
+  grid.innerHTML = models.map(m => `
+    <div class="model-select-card ${vtoSelectedModelId===m.id?'selected':''}" onclick="selectVtoModel('${m.id}')">
+      <img src="/${m.photo_path}" alt="${m.name}">
+      <div class="ms-name">${m.name}</div>
+    </div>
+  `).join('');
+}
+
+function selectVtoModel(id) {
+  vtoSelectedModelId = id;
+  const model = models.find(m => m.id === id);
+  if (model) {
+    document.getElementById('vtoPlaceholder').style.display = 'none';
+    document.getElementById('vtoResult').style.display = 'none';
+    const img = document.getElementById('vtoModelImg');
+    img.src = '/' + model.photo_path;
+    img.style.display = 'block';
+  }
+  updateVtoModelGrid();
+  updateVtoGenerateBtn();
+}
+
+// ── VTO Garment Shelf ──
+function updateVtoShelf() {
+  // Build category tags
+  const tagsContainer = document.getElementById('vtoShelfTags');
+  const cats = ['all', ...new Set(wardrobe.map(i => i.category))];
+  tagsContainer.innerHTML = cats.map(cat => {
+    const label = CATEGORY_LABELS[cat] || cat;
+    const icon = CATEGORY_ICONS[cat] || 'i-layers';
+    return `<button class="vto-shelf-tag ${vtoShelfCategory===cat?'active':''}" onclick="filterVtoShelf('${cat}', this)">
+      <svg class="icon" style="width:12px;height:12px"><use href="#${icon}"/></svg>
+      ${label}
+    </button>`;
+  }).join('');
+
+  // Render filtered items
+  const container = document.getElementById('vtoShelfItems');
+  const filtered = vtoShelfCategory === 'all' ? wardrobe : wardrobe.filter(i => i.category === vtoShelfCategory);
+  if (!filtered.length) {
+    container.innerHTML = '<div class="vto-shelf-empty">No items in this category</div>';
+    return;
+  }
+  container.innerHTML = filtered.map(item => `
+    <div class="vto-shelf-item" data-item-id="${item.id}"
+         onclick="autoPlaceGarment('${item.id}')"
+         onpointerdown="startShelfDrag(event, '${item.id}')">
+      <img src="/${item.ghost_path}" alt="${item.name}" draggable="false">
+      <div class="vto-shelf-name">${item.name}</div>
+    </div>
+  `).join('');
+}
+
+function filterVtoShelf(cat, el) {
+  vtoShelfCategory = cat;
+  document.querySelectorAll('.vto-shelf-tag').forEach(t => t.classList.remove('active'));
+  if (el) el.classList.add('active');
+  updateVtoShelf();
+}
+
+// ── Shelf Drag → Place on Canvas ──
+function startShelfDrag(e, itemId) {
+  e.preventDefault();
+  _shelfDragMoved = false;
+  const item = wardrobe.find(i => i.id === itemId);
+  if (!item) return;
+
+  const startX = e.clientX;
+  const startY = e.clientY;
+  let ghost = null;
+
+  const canvas = document.getElementById('vtoCanvas');
+
+  const onMove = (ev) => {
+    const dx = Math.abs(ev.clientX - startX);
+    const dy = Math.abs(ev.clientY - startY);
+    if (dx < 5 && dy < 5) return; // threshold before starting drag
+    _shelfDragMoved = true;
+
+    if (!ghost) {
+      ghost = document.createElement('div');
+      ghost.className = 'vto-garment dragging';
+      ghost.style.width = '80px';
+      ghost.style.height = '100px';
+      ghost.style.position = 'fixed';
+      ghost.style.zIndex = '1000';
+      ghost.style.pointerEvents = 'none';
+      ghost.style.opacity = '0.85';
+      ghost.innerHTML = `<img src="/${item.ghost_path}" draggable="false">`;
+      document.body.appendChild(ghost);
+    }
+    ghost.style.left = (ev.clientX - 40) + 'px';
+    ghost.style.top = (ev.clientY - 50) + 'px';
+  };
+
+  const onUp = (ev) => {
+    document.removeEventListener('pointermove', onMove);
+    document.removeEventListener('pointerup', onUp);
+    if (ghost) ghost.remove();
+
+    if (_shelfDragMoved) {
+      const cr = canvas.getBoundingClientRect();
+      if (ev.clientX >= cr.left && ev.clientX <= cr.right && ev.clientY >= cr.top && ev.clientY <= cr.bottom) {
+        const relX = ((ev.clientX - cr.left) / cr.width) * 100;
+        const relY = ((ev.clientY - cr.top) / cr.height) * 100;
+        placeGarmentOnCanvas(item, relX, relY);
+      }
+    }
+    // Reset after a tick so onclick can check it
+    setTimeout(() => { _shelfDragMoved = false; }, 50);
+  };
+
+  document.addEventListener('pointermove', onMove);
+  document.addEventListener('pointerup', onUp);
+}
+
+let _shelfDragMoved = false;
+
+function autoPlaceGarment(itemId) {
+  // Don't place if user was dragging
+  if (_shelfDragMoved) return;
+  const item = wardrobe.find(i => i.id === itemId);
+  if (!item || !vtoSelectedModelId) { toast('Select a model first', 'error'); return; }
+
+  // Smart placement based on category
+  let yPos = 40; // default: torso
+  const cat = item.category;
+  if (cat === 'accessories' || cat === 'bags') yPos = 10;
+  else if (cat === 'tops' || cat === 'outerwear') yPos = 25;
+  else if (cat === 'dresses') yPos = 35;
+  else if (cat === 'bottoms') yPos = 55;
+  else if (cat === 'socks') yPos = 75;
+  else if (cat === 'shoes') yPos = 82;
+
+  // Offset x slightly for each placed garment to avoid overlap
+  const xPos = 35 + (placedGarments.length % 3) * 10;
+  placeGarmentOnCanvas(item, xPos, yPos);
+  toast(`${item.name} added`, 'success');
+}
+
+function placeGarmentOnCanvas(item, xPercent, yPercent) {
+  const canvas = document.getElementById('vtoCanvas');
+  const uid = 'pg_' + Date.now();
+
+  const el = document.createElement('div');
+  el.className = 'vto-garment';
+  el.id = uid;
+  el.style.left = Math.max(0, Math.min(85, xPercent - 7)) + '%';
+  el.style.top = Math.max(0, Math.min(80, yPercent - 8)) + '%';
+  el.style.width = '15%';
+  el.innerHTML = `
+    <img src="/${item.ghost_path}" draggable="false">
+    <button class="vto-garment-remove" onclick="removePlacedGarment('${uid}')">&times;</button>
+    <div class="vto-garment-resize" onpointerdown="startResizeGarment(event, '${uid}')"></div>
+    <div class="vto-garment-label">${item.name}</div>
+  `;
+
+  // Make it draggable on canvas
+  el.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('.vto-garment-remove') || e.target.closest('.vto-garment-resize')) return;
+    e.preventDefault();
+    startCanvasDrag(e, uid);
+  });
+
+  canvas.appendChild(el);
+
+  placedGarments.push({
+    uid, itemId: item.id, name: item.name,
+    category: item.category, ghost_path: item.ghost_path,
+    element: el
+  });
+
+  updateVtoGenerateBtn();
+}
+
+function removePlacedGarment(uid) {
+  const el = document.getElementById(uid);
+  if (el) el.remove();
+  placedGarments = placedGarments.filter(g => g.uid !== uid);
+  updateVtoGenerateBtn();
+}
+
+function clearPlacedGarments() {
+  placedGarments.forEach(g => { if (g.element) g.element.remove(); });
+  placedGarments = [];
+  updateVtoGenerateBtn();
+}
+
+// ── Canvas Drag (move placed garment) ──
+function startCanvasDrag(e, uid) {
+  const el = document.getElementById(uid);
+  if (!el) return;
+  el.classList.add('dragging');
+  el.style.cursor = 'grabbing';
+
+  const canvas = document.getElementById('vtoCanvas');
+  const canvasRect = canvas.getBoundingClientRect();
+  const startX = e.clientX;
+  const startY = e.clientY;
+  const origLeft = parseFloat(el.style.left);
+  const origTop = parseFloat(el.style.top);
+
+  const onMove = (ev) => {
+    const dx = ((ev.clientX - startX) / canvasRect.width) * 100;
+    const dy = ((ev.clientY - startY) / canvasRect.height) * 100;
+    el.style.left = Math.max(0, Math.min(90, origLeft + dx)) + '%';
+    el.style.top = Math.max(0, Math.min(90, origTop + dy)) + '%';
+  };
+
+  const onUp = () => {
+    document.removeEventListener('pointermove', onMove);
+    document.removeEventListener('pointerup', onUp);
+    el.classList.remove('dragging');
+    el.style.cursor = 'grab';
+  };
+
+  document.addEventListener('pointermove', onMove);
+  document.addEventListener('pointerup', onUp);
+}
+
+// ── Resize Garment ──
+function startResizeGarment(e, uid) {
+  e.preventDefault();
+  e.stopPropagation();
+  const el = document.getElementById(uid);
+  if (!el) return;
+
+  const canvas = document.getElementById('vtoCanvas');
+  const canvasRect = canvas.getBoundingClientRect();
+  const startX = e.clientX;
+  const origWidth = parseFloat(el.style.width);
+
+  const onMove = (ev) => {
+    const dx = ((ev.clientX - startX) / canvasRect.width) * 100;
+    el.style.width = Math.max(5, Math.min(60, origWidth + dx)) + '%';
+  };
+
+  const onUp = () => {
+    document.removeEventListener('pointermove', onMove);
+    document.removeEventListener('pointerup', onUp);
+  };
+
+  document.addEventListener('pointermove', onMove);
+  document.addEventListener('pointerup', onUp);
+}
+
+function updateVtoGenerateBtn() {
+  document.getElementById('vtoGenerateBtn').disabled = !vtoSelectedModelId || !placedGarments.length;
+}
+
+// ── Generate Visual Try-On ──
+async function generateVisualTryOn() {
+  if (!vtoSelectedModelId || !placedGarments.length) return;
+
+  // Gather placement data
+  const canvas = document.getElementById('vtoCanvas');
+  const canvasRect = canvas.getBoundingClientRect();
+  const placements = placedGarments.map(g => {
+    const el = g.element;
+    const left = parseFloat(el.style.left);
+    const top = parseFloat(el.style.top);
+    const width = parseFloat(el.style.width);
+    // Map position to body zone
+    let zone = 'torso';
+    if (top < 15) zone = 'head/hat area';
+    else if (top < 40) zone = 'upper body/torso';
+    else if (top < 60) zone = 'waist/hip area';
+    else if (top < 80) zone = 'legs/lower body';
+    else zone = 'feet/shoes';
+
+    return {
+      item_id: g.itemId,
+      name: g.name,
+      category: g.category,
+      zone: zone,
+      x_percent: Math.round(left),
+      y_percent: Math.round(top),
+      size_percent: Math.round(width)
+    };
+  });
+
+  showProcessing('Generating', 'AI is creating your visual try-on — this may take a moment');
+
+  try {
+    const res = await fetch('/api/visual-tryon', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model_id: vtoSelectedModelId,
+        placements: placements,
+        background: document.getElementById('vtoBgSelect').value,
+        pose: document.getElementById('vtoPoseSelect').value,
+        season: document.getElementById('vtoSeasonSelect').value,
+        time_of_day: document.getElementById('vtoTimeSelect').value,
+        custom_prompt: document.getElementById('vtoCustomPrompt').value,
+      })
+    });
+    const data = await res.json();
+    hideProcessing();
+
+    if (data.error) { toast(data.error, 'error'); return; }
+
+    // Show result on canvas
+    document.getElementById('vtoModelImg').style.display = 'none';
+    placedGarments.forEach(g => { if (g.element) g.element.style.display = 'none'; });
+    const resultImg = document.getElementById('vtoResult');
+    resultImg.src = '/' + data.result_path;
+    resultImg.style.display = 'block';
+    resultImg.onclick = () => openPreviewItem(data.result_path);
+
+    loadGenerated();
+    toast('Visual try-on generated — analyzing...', 'success');
+    setTimeout(() => analyzeOutfit(data.result_path), 500);
+  } catch(e) {
+    hideProcessing();
+    toast('Generation failed: ' + e.message, 'error');
+  }
+}
+</script>
+</body>
+</html>

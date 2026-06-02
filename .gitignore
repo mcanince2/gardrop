@@ -1,0 +1,28 @@
+# Secrets / environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Database (created automatically on first run)
+wardrobe.db
+*.sqlite3
+
+# User-generated content (created automatically on first run)
+static/uploads/
+static/ghosts/
+static/models/
+static/generated/
+
+# OS / editors / AI agents
+.DS_Store
+.vscode/
+.claude/
+
+# Auto-generated project context (reveals local paths)
+CODEBASE.md
