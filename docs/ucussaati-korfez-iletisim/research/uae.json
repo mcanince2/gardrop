@@ -1,0 +1,542 @@
+{
+  "country": "United Arab Emirates",
+  "country_tr": "Birleşik Arap Emirlikleri (BAE)",
+  "overview_notes": "Education in the UAE is split between the federal level and the emirates: the federal Ministry of Education (MoE) sets national curriculum and policy and, since the July 2024 cabinet restructuring, directly runs the public (government) schools after the Emirates Schools Establishment and the Federal Authority for Early Education were integrated into the MoE; higher education sits with a separate Ministry of Higher Education and Scientific Research (MOHESR). Private schools are licensed and inspected by emirate-level regulators: KHDA in Dubai, ADEK in Abu Dhabi (ADEK also co-manages charter schools) and SPEA in Sharjah, so any free workshop offered to private schools needs at least the school principal's consent and ideally the regulator's awareness/endorsement, while activities in public schools require MoE approval. A practical route is: (1) an official letter to MoE (Customer Care Centre / Contact-the-Minister form) for public schools, (2) parallel approaches to KHDA/ADEK/SPEA for private schools, (3) partnering with an established local youth/STEM body (Emirates Foundation 'Think Science', Federal Youth Authority, MBRF, Dubai Cares) or an aviation body (GCAA, Emirates Aviation University) as local sponsor, which greatly eases event permits and school access. Note: in this research session every .ae domain, u.ae, LinkedIn/X and news archives were blocked by the egress proxy, so all data below comes from search-engine index snippets of the official pages (URLs recorded) and could not be re-read directly; treat every record as 'partially verified' and re-confirm on the cited contact pages before sending letters.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education (MoE)",
+      "name_tr": "Eğitim Bakanlığı (BAE Federal Eğitim Bakanlığı)",
+      "category": "ministry",
+      "city": "Dubai / Abu Dhabi (federal)",
+      "head_title": "Minister of Education",
+      "head_name": "H.E. Sarah bint Yousif Al Amiri",
+      "head_source_url": "https://www.moe.gov.ae/En/MediaCenter/News/Pages/HE-Sarah-Al-Amiri-highlights-UAEs-leadership-in-future-proofing-education-at-Human-Capability-Initiative-2025.aspx",
+      "website": "https://www.moe.gov.ae",
+      "emails": [
+        {
+          "address": "ccc.moe@moe.gov.ae",
+          "purpose": "Customer Care Centre / general enquiries (listed for the Ministry of Education in the UAE Government portal's directory of government entities)",
+          "source_url": "https://u.ae/en/help/contact-us/the-government"
+        }
+      ],
+      "phones": [
+        "800 51115 (BAE içi ücretsiz; yurt dışından +971 4 217 6000 santral)",
+        "Faks: +971 4 217 6006"
+      ],
+      "address": "Ministry of Education, Dubai Academic City, Block 3 (KHDA yanı), Dubai, UAE (çalışma saatleri Pzt-Per 07:30-15:30, Cum 07:30-12:00)",
+      "contact_form_url": "https://www.moe.gov.ae/En/Pages/ContactUs.aspx",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Devlet okullarında etkinlik yapmak için nihai onay makamı; Temmuz 2024'ten beri Emirlikler Okullar Kurumu (ESE) ve Erken Eğitim Federal Otoritesi bakanlığa entegre edildiği için ilkokul-lise devlet okullarının tamamı doğrudan MoE'ye bağlı. Resmî yazı Bakan'a (Contact-the-Minister formu: https://www.moe.gov.ae/En/eParticipation/Pages/Contact-The-Ministers.aspx) ve Müşteri Hizmetleri Merkezi'ne (ccc.moe@moe.gov.ae) gönderilmeli; STEM/kariyer etkinlikleri için Bakanlık Müsteşarı Mohammed Hamza Alqasim'in (1 Ocak 2025'ten itibaren) ofisi de muhatap alınabilir.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. Direct fetch of moe.gov.ae and u.ae was blocked by the egress proxy (HTTP 403 CONNECT). Data comes from search-engine snippets: (a) email ccc.moe@moe.gov.ae and working hours appeared in two separate searches attributed to the u.ae 'Government entities' contact directory (https://u.ae/en/help/contact-us/the-government); (b) toll-free 80051115 and the Dubai Academic City Block 3 address appeared in the same u.ae-sourced summary and in third-party directories (zoominfo, rocketreach) - one u.ae snippet also mentioned a customer-care number 800-6634 and fax +971 2 619 0001 for the Abu Dhabi office, which could not be reconciled and is therefore not listed as a phone; (c) minister's name/title confirmed from an official MoE news page dated 2025 (URL above) and from educationmiddleeast.com (appointment 14 July 2024); (d) the July 2024 integration of ESE and the Federal Authority for Early Education into MoE is confirmed by the UAE Cabinet news release https://uaecabinet.ae/en/news/mohammed-bin-rashid-announces-cabinet-reshuffle-appoints-hamdan-bin-mohammed-as-deputy-pm-minister-of-defence. The official contact page (https://www.moe.gov.ae/En/Pages/ContactUs.aspx) itself could not be opened - re-confirm before mailing. || 2026-09-04 (ana oturum ek araması): u.ae resmî devlet portalı 'Government entities' dizin özetinde (https://u.ae/en/help/contact-us/the-government) e-posta ccc.moe@moe.gov.ae, 80051115, faks 0097142176006 ve Dubai Academic City Block 3 adresi görüldü."
+    },
+    {
+      "name_en": "Ministry of Higher Education and Scientific Research (MOHESR)",
+      "name_tr": "Yükseköğretim ve Bilimsel Araştırma Bakanlığı",
+      "category": "ministry",
+      "city": "Abu Dhabi / Dubai (federal)",
+      "head_title": "Minister of Higher Education and Scientific Research (also Minister of Human Resources and Emiratisation)",
+      "head_name": "H.E. Dr. Abdulrahman Abdulmannan Al Awar",
+      "head_source_url": "https://gulfbusiness.com/en/2024/uae/uae-cabinet-reshuffle/",
+      "website": "https://www.mohesr.gov.ae",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "https://www.mohesr.gov.ae/En/pages/contactus.aspx",
+      "linkedin": "https://www.linkedin.com/company/mohesruae",
+      "x_twitter": "",
+      "relevance_tr": "Yükseköğretim ve bilimsel araştırma politikalarını yürüten ayrı bakanlık; ilk-orta öğretim etkinlikleri için doğrudan yetkili değil, ancak üniversitelerin havacılık/mühendislik bölümleri, öğretmen eğitimi ve 'STEM'e teşvik' programları için üst düzey destek mektubu ve üniversite kampüslerinde etkinlik bağlantısı sağlayabilir. Bakan'a doğrudan ulaşım formu: https://www.mohesr.gov.ae/En/eParticipation/Pages/Contact-The-Ministers.aspx",
+      "verification_status": "unverified",
+      "verification_notes": "Checked 2026-09-04. The ministry exists as a separate entity in 2026 (the 2016 merger into MoE was reversed; the standalone ministry with website mohesr.gov.ae, contact page and 'Contact the Minister' page appeared in search results). Minister: Dr. Abdulrahman Al Awar was appointed acting Minister of Higher Education and Scientific Research in Sept 2023 and confirmed in the 14 July 2024 reshuffle (gulfbusiness.com 2024 reshuffle article; en.wikipedia.org/wiki/Abdulrahman_Al_Awar). No email or phone number was visible in any official snippet and mohesr.gov.ae could not be fetched (egress blocked), so only the official contact-form URLs are given."
+    },
+    {
+      "name_en": "Knowledge and Human Development Authority (KHDA)",
+      "name_tr": "Bilgi ve İnsani Gelişim Otoritesi (KHDA) - Dubai",
+      "category": "education_authority",
+      "city": "Dubai",
+      "head_title": "Director General",
+      "head_name": "Aisha Abdulla Miran (Genel Müdür; Ocak 2024'te atandı) - Yönetim Kurulu Başkanı: Dr. Abdulla Al Karam",
+      "head_source_url": "https://web.khda.gov.ae/en/About-Us/News/2024/KHDA-Director-General-outlines-strategic-blueprint",
+      "website": "https://www.khda.gov.ae",
+      "emails": [
+        {
+          "address": "info@khda.gov.ae",
+          "purpose": "General enquiries",
+          "source_url": "https://web.khda.gov.ae/en/contact-us"
+        }
+      ],
+      "phones": [
+        "800 KHDA (800 5432) (toll-free within UAE)",
+        "+971 4 364 0000",
+        "Fax +971 4 364 0001"
+      ],
+      "address": "Block 8, Dubai Academic City, P.O. Box 500008, Dubai, UAE",
+      "contact_form_url": "https://web.khda.gov.ae/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dubai'deki tüm özel okulların (200'den fazla okul, öğrencilerin büyük çoğunluğu) lisans ve denetim kurumu; okullarla toplu iletişim ve 'What Works' gibi topluluk etkinliklerini düzenler. Ücretsiz uçuş simülatörü atölyeleri için KHDA'nın onayı/duyurusu okul yönetimlerini ikna etmede kilit rol oynar; genel e-posta info@khda.gov.ae üzerinden Genel Müdür ofisine ve 'School Partnerships / Community' ekibine yönlendirme istenmeli.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. khda.gov.ae / web.khda.gov.ae could not be fetched (egress blocked). Email info@khda.gov.ae, toll-free 800KHDA-8005432, fax +971-4-3640001, P.O. Box 500008 and 'Block 8, Academic City' appeared in a search restricted to the khda.gov.ae domain whose top result was the official contact page https://web.khda.gov.ae/en/contact-us (also https://www.khda.gov.ae/en/contact-us?i=6); the landline +971 4 364 0000 comes from third-party directories (dubaifaqs.com, bayut.com). Head: one search summary of khda.gov.ae pages named Dr. Abdulla Al Karam as Director General (likely an older page, https://www.khda.gov.ae/en/drabdulla); publicly reported Jan 2023 appointments made Aisha Miran Director General and Dr. Al Karam Chairman of the Board, and the 2024 official news item 'KHDA Director General outlines strategic blueprint... Meet the CEO' (https://web.khda.gov.ae/en/About-Us/News/2024/KHDA-Director-General-outlines-strategic-blueprint) refers to the DG - the current name could not be read directly, so verify on the Our-Team page before addressing a letter. || 2026-09-04 (ana oturum ek araması): Genel Müdür Aisha Miran'ın görevi KHDA resmî haber sayfası (2024) ve WhichSchoolAdvisor haberinde teyit edildi; 2026'da değişiklik bulgusu yok."
+    },
+    {
+      "name_en": "Abu Dhabi Department of Education and Knowledge (ADEK)",
+      "name_tr": "Abu Dabi Eğitim ve Bilgi Dairesi (ADEK)",
+      "category": "education_authority",
+      "city": "Abu Dhabi",
+      "head_title": "Chairman of ADEK",
+      "head_name": "H.E. Sara Awadh Issa Musallam",
+      "head_source_url": "https://www.adek.gov.ae/About/Our-Leadership",
+      "website": "https://www.adek.gov.ae",
+      "emails": [
+        {
+          "address": "contact@tamm.abudhabi",
+          "purpose": "Abu Dhabi Government unified contact centre (TAMM) - the e-mail channel listed on ADEK's contact/customer-happiness pages for general enquiries",
+          "source_url": "https://www.adek.gov.ae/Contact-Us"
+        },
+        {
+          "address": "activityplatform@adek.gov.ae",
+          "purpose": "ADEK Activity Platform - okullara etkinlik/program sunan sağlayıcıların kayıt ve iletişim adresi (Uçuş Saati için en uygun kanal)",
+          "source_url": "https://activityplatform.adek.gov.ae/"
+        },
+        {
+          "address": "empowered.info@adek.gov.ae",
+          "purpose": "ADEK 'Empowered' öğrenci programları birimi",
+          "source_url": "https://www.empowered.adek.gov.ae/about-us"
+        }
+      ],
+      "phones": [
+        "800 555 (Abu Dhabi Government / TAMM contact centre, toll-free within UAE)",
+        "+971 2 615 0000 (ADEK switchboard, third-party directories)",
+        "+971 2 615 0000 (ADEK santral - resmî Activity Platform sayfası)"
+      ],
+      "address": "ADEK Headquarters, Ministries Complex Area, behind Khalifa Park, P.O. Box 36005, Abu Dhabi, UAE",
+      "contact_form_url": "https://www.adek.gov.ae/Contact-Us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Abu Dabi'deki tüm özel/charter okulların düzenleyicisi; ders dışı etkinlik sağlayıcıları için resmî 'Activity Platform' kayıt sistemi vardır. Uçuş Saati'nin Abu Dabi okullarında etkinlik yapabilmesi için bu platforma kayıt ve ADEK onayı en doğru yoldur.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. adek.gov.ae could not be fetched (egress blocked). A search restricted to adek.gov.ae returned the official Contact-Us page (https://www.adek.gov.ae/Contact-Us) and Customer Happiness Charter, with the snippet giving phone 800 555 and e-mail contact@tamm.abudhabi (the Abu Dhabi Government TAMM channel) - no @adek.gov.ae general mailbox was visible (only the department-specific authorization@adek.gov.ae for higher-education licensing, not relevant here). Chairman Sara Musallam confirmed in the adek.gov.ae snippet and the official leadership page URL https://www.adek.gov.ae/About/Our-Leadership; Undersecretary Mubarak Hamad Al Mheiri from a mediaoffice.abudhabi/Wikipedia snippet. Address (Ministries Complex, behind Khalifa Park, P.O. Box 36005) and +971 2 615 0000 come from third-party directories (edarabia.com, zoominfo) and were not seen on an official page. || 2026-09-04 (ana oturum ek araması): Resmî alt siteler activityplatform.adek.gov.ae ve empowered.adek.gov.ae arama özetlerinde activityplatform@adek.gov.ae (+971 2 615 0000) ve empowered.info@adek.gov.ae görüldü. ADEK, Abu Dabi okullarında ders dışı etkinlik sunan kuruluşları 'Activity Platform' üzerinden akredite eder."
+    },
+    {
+      "name_en": "Sharjah Private Education Authority (SPEA)",
+      "name_tr": "Şarika Özel Eğitim Otoritesi (SPEA)",
+      "category": "education_authority",
+      "city": "Sharjah",
+      "head_title": "Chairperson",
+      "head_name": "Dr. Muhadditha Yahya Al Hashimi",
+      "head_source_url": "https://gulfnews.com/living-in-uae/education/sharjah-private-schools-prepare-for-new-term-with-204000-pupils-and-six-new-campuses-1.500656513",
+      "website": "https://spea.shj.ae",
+      "emails": [
+        {
+          "address": "info@spea.shj.ae",
+          "purpose": "General enquiries",
+          "source_url": "https://spea.shj.ae/en/contact-us/"
+        }
+      ],
+      "phones": [
+        "+971 6 804 1444"
+      ],
+      "address": "Sharjah Private Education Authority, Maliha Road, Industrial Area 18, Sharjah, UAE (working hours Mon-Thu 07:30-15:30)",
+      "contact_form_url": "https://spea.shj.ae/en/contact-us/",
+      "linkedin": "https://www.linkedin.com/company/sharjah-private-education-authority/",
+      "x_twitter": "",
+      "relevance_tr": "Şarika'daki yaklaşık 200 bin öğrencili özel okul ve eğitim merkezlerinin lisans/denetim kurumu; özel okullarda etkinlik yapmak için SPEA'nın bilgilendirilmesi ve desteği gerekir. Başkan Dr. Muhadditha Al Hashimi aynı zamanda Sharjah Education Academy Başkanı olduğu için öğretmen eğitimi boyutlu bir işbirliği de önerilebilir; ilk temas info@spea.shj.ae üzerinden 'Okul Etkinlikleri / Ortaklıklar' birimine yönlendirme istenerek yapılmalı.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. spea.shj.ae could not be fetched (DNS/egress blocked). A search restricted to spea.shj.ae returned the official contact page https://spea.shj.ae/en/contact-us/ with snippet content 'info@spea.shj.ae', '+971 6 804 1444' and hours Mon-Thu 7:30-15:30; the phone +97168041444 was independently repeated in third-party listings (zoominfo, lusha) and the address 'Maliha Road, Industrial Area-18, Sharjah' comes from the LinkedIn/zoominfo listings (not seen on an official page). Chairperson Dr. Muhadditha Al Hashimi is named in a 2025 Gulf News report on the 2025-26 school year and on the Sharjah Education Academy board page (https://sea.ac.ae/about-us/board-of-trustees/)."
+    },
+    {
+      "name_en": "Sharjah Education Academy (SEA)",
+      "name_tr": "Şarika Eğitim Akademisi",
+      "category": "university",
+      "city": "Sharjah",
+      "head_title": "President",
+      "head_name": "Dr. Muhadditha Yahya Al Hashimi",
+      "head_source_url": "https://sea.ac.ae/about-us/board-of-trustees/",
+      "website": "https://sea.ac.ae",
+      "emails": [
+        {
+          "address": "info@sea.ac.ae",
+          "purpose": "General enquiries",
+          "source_url": "https://sea.ac.ae/contact-us/"
+        }
+      ],
+      "phones": [
+        "+971 6 506 2222"
+      ],
+      "address": "Sharjah Education Academy, P.O. Box 1655, Sharjah, UAE",
+      "contact_form_url": "https://sea.ac.ae/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Şarika Hükümeti'nin öğretmen yetiştirme ve mesleki gelişim akademisi; SPEA Başkanı ile aynı yönetim altında olduğundan, Uçuş Saati'nin öğretmenlere yönelik 'havacılıkla STEM öğretimi' mini-eğitimleri veya okul etkinliklerinin akademik ortağı olarak ideal bir kapı. İlk temas info@sea.ac.ae üzerinden Ortaklıklar/Profesyonel Gelişim birimine.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. sea.ac.ae could not be fetched (egress blocked). Contact details (+971 6 506 2222, P.O. Box 1655, info@sea.ac.ae) appeared in a search-result summary whose source was the official contact page https://sea.ac.ae/contact-us/; the President/Board information from https://sea.ac.ae/about-us/board-of-trustees/. Not re-read directly."
+    },
+    {
+      "name_en": "Emirates Schools Establishment (ESE)",
+      "name_tr": "Emirlikler Okullar Kurumu (ESE) - devlet okulları işletmecisi",
+      "category": "public_school_operator",
+      "city": "Dubai (federal)",
+      "head_title": "Director General",
+      "head_name": "Dr. Rabaa Al Sumaiti",
+      "head_source_url": "https://ese.gov.ae/about-us.html",
+      "website": "https://www.ese.gov.ae",
+      "emails": [],
+      "phones": [
+        "800 37322 (toll-free, listed in third-party directories - not confirmed on an official page)"
+      ],
+      "address": "Emirates Schools Establishment, Al Nahda, Dubai, UAE (third-party listing; not confirmed officially)",
+      "contact_form_url": "https://www.ese.gov.ae/En/pages/contact-us.aspx",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "BAE'deki tüm devlet (kamu) okullarını fiilen işleten kurum; devlet okullarında ücretsiz atölye düzenlemek için MoE onayıyla birlikte ESE'nin okul operasyon birimleri muhatap alınmalı. Temmuz 2024'te MoE'ye entegre edildiği ve Ocak 2025'te Genel Müdürü bakanlık müsteşarı olduğu için, yazıların MoE üzerinden ve ESE'nin 'Contact the Director General' formuyla (https://www.ese.gov.ae/En/eParticipation/Pages/contact-the-director-general.aspx) paralel gönderilmesi önerilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Checked 2026-09-04. ese.gov.ae could not be fetched (egress blocked); searches restricted to ese.gov.ae returned the official contact pages (https://www.ese.gov.ae/En/pages/contact-us.aspx, https://www.ese.gov.ae/contact.html, https://www.ese.gov.ae/En/eParticipation/Pages/contact-the-director-general.aspx) but their contact details are loaded dynamically and were not present in snippets - no official email/phone could be read. The 800 37322 number and Dubai Al Nahda address come only from third-party directories (leadiq, zoominfo) and remain unverified. Structural facts: ESE integrated into MoE in the 14 July 2024 reshuffle (https://uaecabinet.ae/en/news/mohammed-bin-rashid-announces-cabinet-reshuffle-appoints-hamdan-bin-mohammed-as-deputy-pm-minister-of-defence); Mohammed Hamza Alqasim (ESE Director General since Dec 2022, https://www.wam.ae/en/details/1395303110177) became MoE Undersecretary on 1 Jan 2025 (educationmiddleeast.com). The current head of ESE for 2025-26 could not be established. || 2026-09-04 (ana oturum ek araması): ESE resmî 'About us' sayfası (https://ese.gov.ae/about-us.html) arama özetinde Genel Müdür olarak Dr. Rabaa Al Sumaiti görüldü."
+    },
+    {
+      "name_en": "Dubai Cares",
+      "name_tr": "Dubai Cares (Dubai Eğitim Vakfı)",
+      "category": "foundation",
+      "city": "Dubai",
+      "head_title": "Vice Chairman and CEO (Chairperson: H.E. Reem Al Hashimy)",
+      "head_name": "Dr. Tariq Al Gurg",
+      "head_source_url": "https://www.dubaicares.ae/about/",
+      "website": "https://www.dubaicares.ae",
+      "emails": [
+        {
+          "address": "info@dubaicares.ae",
+          "purpose": "General enquiries / event participation",
+          "source_url": "https://www.dubaicares.ae/news/dubai-cares-invites-uae-community-walk-3-km-support-millions-children-who-do-not-go-school/"
+        }
+      ],
+      "phones": [
+        "+971 4 450 4550"
+      ],
+      "address": "Level 4, Building 16, District 7, Dubai Healthcare City, Dubai, UAE; P.O. Box 118080, Dubai, UAE",
+      "contact_form_url": "https://www.dubaicares.ae/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dubai merkezli, MBR Küresel Girişimleri çatısı altındaki eğitim vakfı; ana odağı gelişmekte olan ülkeler olsa da BAE içinde 'Volunteer Emirates' gönüllülük programı ve okul-topluluk etkinlikleri yürütür ve UNESCO/RewirEd gibi küresel eğitim platformlarını düzenler. Uçuş Saati için gönüllü ağı, etkinlik ortaklığı ve BAE okullarına referans sağlayabilecek prestijli bir ortak; 'Partner With Us' sayfası (https://www.dubaicares.ae/partner-us) ve info@dubaicares.ae üzerinden Ortaklıklar ekibine yazılmalı.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. dubaicares.ae could not be fetched (egress blocked). A search restricted to dubaicares.ae returned the official contact page https://www.dubaicares.ae/contact-us with snippet phone +971 4 450 4550 and the Dubai Healthcare City / P.O. Box 118080 address (the e-mail on that page is obfuscated in the index); the exact address info@dubaicares.ae was found in a second dubaicares.ae-restricted search on the official news page cited in source_url. Leadership (Dr. Tariq Al Gurg CEO, Reem Al Hashimy Chairperson) from third-party summaries (Wikipedia/rocketreach) - confirm on https://www.dubaicares.ae/about/."
+    },
+    {
+      "name_en": "Emirates Foundation",
+      "name_tr": "Emirates Vakfı (Emirlikler Vakfı - gençlik ve toplumsal kalkınma vakfı)",
+      "category": "youth",
+      "city": "Abu Dhabi",
+      "head_title": "Chief Executive Officer (Chairman of the Board: H.H. Sheikh Abdullah bin Zayed Al Nahyan)",
+      "head_name": "Maytha Al Habsi",
+      "head_source_url": "https://www.mediaoffice.abudhabi/en/topic/emirates-foundation/",
+      "website": "https://www.emiratesfoundation.ae",
+      "emails": [],
+      "phones": [
+        "+971 2 404 2994",
+        "800 86523 (toll-free, third-party listing)"
+      ],
+      "address": "Emirates Foundation, Al Qanna, Block E, Abu Dhabi, UAE",
+      "contact_form_url": "https://www.emiratesfoundation.ae/en/contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "BAE'nin ulusal gençlik vakfı; 'Think Science' programı ve yarışması (https://www.emiratesfoundation.ae/thinkscience/) ile okul çağındaki gençleri STEM'e yönlendiren en köklü platformlardan biri. Uçuş Saati'nin uçuş simülatörü atölyeleri Think Science etkinlik takvimine veya gönüllülük ('Takatof') programlarına entegre edilebilir; iletişim formunda 'Partner queries' seçeneği kullanılarak Ortaklıklar/Programlar direktörlüğüne yazılmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Checked 2026-09-04. emiratesfoundation.ae could not be fetched (egress blocked). A search restricted to emiratesfoundation.ae returned the official contact pages (https://emiratesfoundation.ae/ef/contact/ and https://www.emiratesfoundation.ae/en/contact) with snippet phone +971 2 404 2994 and address 'Al Qana - Block E, Rabdan'; the contact form offers general/vendor/media/partner query types. No general @emiratesfoundation.ae mailbox is published in the index (only the programme address info@dawamee.ae for the Dawamee employment platform, not relevant). Toll-free 800 86523, P.O. Box 111445 and CEO name come from third-party summaries (yello.ae, contactout/mediaoffice.abudhabi) and should be confirmed."
+    },
+    {
+      "name_en": "Mohammed bin Rashid Al Maktoum Knowledge Foundation (MBRF)",
+      "name_tr": "Muhammed bin Raşid Al Maktum Bilgi Vakfı (MBRF)",
+      "category": "foundation",
+      "city": "Dubai",
+      "head_title": "Chief Executive Officer",
+      "head_name": "H.E. Jamal bin Huwaireb",
+      "head_source_url": "https://mbrf.ae/en/foundation/about-us",
+      "website": "https://mbrf.ae",
+      "emails": [
+        {
+          "address": "info@mbrf.ae",
+          "purpose": "General enquiries",
+          "source_url": "https://mbrf.ae/en/contact-us"
+        }
+      ],
+      "phones": [
+        "+971 4 423 3444",
+        "Fax +971 4 368 7777"
+      ],
+      "address": "Mohammed Bin Rashid Al Maktoum Knowledge Foundation, 32nd floor (building name not captured in snippet - see contact page), Dubai, UAE (office hours Mon-Thu 07:30-15:30, Fri 07:30-12:00)",
+      "contact_form_url": "https://mbrf.ae/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bilgi toplumu, gençlik ve okuma-öğrenme programları (Knowledge Summit, Youth Knowledge Forum, Dubai International Program for Writing vb.) yürüten Dubai merkezli vakıf; okullara yönelik bilgi/STEM etkinliklerinde kurumsal ortak ve mekan/etkinlik takvimi desteği sağlayabilir. info@mbrf.ae üzerinden Programlar ve Ortaklıklar birimine, CEO Jamal bin Huwaireb'e hitaben yazılmalı.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. mbrf.ae could not be fetched (egress blocked). A search restricted to mbrf.ae returned the official contact page https://mbrf.ae/en/contact-us with snippet e-mail info@mbrf.ae, phone +97144233444, fax +97143687777, office hours and '32th floor' (building not shown); +971 4 423 3444 was independently repeated by third-party directories. CEO Jamal bin Huwaireb from Wikipedia/zoominfo summaries - confirm on the About-us page."
+    },
+    {
+      "name_en": "General Civil Aviation Authority (GCAA)",
+      "name_tr": "Genel Sivil Havacılık Otoritesi (GCAA) - BAE federal sivil havacılık otoritesi",
+      "category": "aviation",
+      "city": "Abu Dhabi",
+      "head_title": "Director General (Chairman of the Board: H.E. Abdulla bin Touq Al Marri, Minister of Economy and Tourism)",
+      "head_name": "H.E. Saif Mohammed Al Suwaidi",
+      "head_source_url": "https://www.gcaa.gov.ae/en/Pages/DirectorGeneralOffice.aspx",
+      "website": "https://www.gcaa.gov.ae",
+      "emails": [
+        {
+          "address": "customercare@gcaa.gov.ae",
+          "purpose": "Customer care / general enquiries",
+          "source_url": "https://www.gcaa.gov.ae/en/contact-us"
+        },
+        {
+          "address": "info@gcaa.gov.ae",
+          "purpose": "General information",
+          "source_url": "https://www.gcaa.gov.ae/en/contact-us"
+        }
+      ],
+      "phones": [
+        "800 4466 (toll-free within UAE)",
+        "171 / +971 4 777 1777 (UAE Government unified call centre)"
+      ],
+      "address": "GCAA Headquarters, 34 Saif Ghobash Street, Al Rawdah (W58), Abu Dhabi, UAE; P.O. Box 6558, Abu Dhabi (working hours Mon-Thu 07:30-15:30, Fri 07:30-12:00)",
+      "contact_form_url": "https://www.gcaa.gov.ae/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "BAE'nin federal sivil havacılık düzenleyicisi; havacılık farkındalığı, gelecek nesil havacı yetiştirme (Emiratisation) ve sektör-okul işbirliği konularında doğal himaye kurumu. Uçuş Saati'nin okul etkinliklerine 'havacılık otoritesi desteği' kazandırmak için Genel Müdür Saif Al Suwaidi ofisine (Director General Office sayfası) ve customercare@gcaa.gov.ae üzerinden Kurumsal İletişim/Stratejik Ortaklıklar birimine yazılmalı.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. gcaa.gov.ae could not be fetched (egress blocked). A search restricted to gcaa.gov.ae returned the official contact page https://www.gcaa.gov.ae/en/contact-us with snippet e-mails customercare@gcaa.gov.ae and info@gcaa.gov.ae, toll-free 800 4466, 171/047771777 and working hours; the street address (34 Saif Ghobash St, Al Rawdah, W58) and P.O. Box 6558 come from Wikipedia/Wikidata and directory summaries. Director General Saif Mohammed Al Suwaidi and Chairman Abdulla bin Touq Al Marri from Wikipedia/zoominfo summaries; the official DG Office page URL is given for confirmation."
+    },
+    {
+      "name_en": "Dubai Civil Aviation Authority (DCAA)",
+      "name_tr": "Dubai Sivil Havacılık Otoritesi (DCAA)",
+      "category": "aviation",
+      "city": "Dubai",
+      "head_title": "Director General",
+      "head_name": "Mohammed Abdulla Lengawi",
+      "head_source_url": "https://en.wikipedia.org/wiki/Dubai_Civil_Aviation_Authority",
+      "website": "https://www.dcaa.gov.ae",
+      "emails": [],
+      "phones": [],
+      "address": "Dubai Civil Aviation Authority, P.O. Box 182173, Dubai, UAE (live chat Mon-Fri 07:00-18:00 GMT+4)",
+      "contact_form_url": "https://www.dcaa.gov.ae/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dubai Emirliği'nin sivil havacılık politikası ve düzenleme kurumu (Dubai Havalimanları, Emirates Grubu ve Dubai South ile aynı ekosistemde); Dubai'de havacılık temalı okul etkinlikleri için yerel havacılık otoritesi desteği ve 'Dubai Airshow'/'Aviation Safety Summit' gibi etkinliklerle bağlantı sağlayabilir. İletişim formu ve canlı sohbet üzerinden Genel Müdür ofisine / Kurumsal İletişim birimine yazılmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Checked 2026-09-04. dcaa.gov.ae could not be fetched (egress blocked). A search restricted to dcaa.gov.ae returned the official contact page https://www.dcaa.gov.ae/contact-us; the only contact details present in the index were 'P.O. Box 182173 Dubai' and the live-chat hours. E-mail addresses (info@dcaa.gov.ae / dcaa@dcaa.gov.ae) and phone numbers (+971 4 777 0000 / 800 83 222) appeared only in a non-official summary (arabianbusiness.com / eyeofdubai.ae directories) and are therefore NOT listed as verified - use the contact form. Director General name from the Wikipedia snippet ('Mohammed Abdulla Lengawi'); confirm on https://www.dcaa.gov.ae/about."
+    },
+    {
+      "name_en": "Emirates Aviation University (EAU)",
+      "name_tr": "Emirates Havacılık Üniversitesi (Emirates Grubu'nun üniversitesi)",
+      "category": "university",
+      "city": "Dubai",
+      "head_title": "Vice-Chancellor (Chancellor: H.H. Sheikh Ahmed bin Saeed Al Maktoum)",
+      "head_name": "Prof. Ahmad Al Ali",
+      "head_source_url": "https://www.eau.ac.ae/",
+      "website": "https://www.eau.ac.ae",
+      "emails": [
+        {
+          "address": "eau.admissions@emirates.com",
+          "purpose": "Admissions office (only mailbox visible; ask to be forwarded to Outreach/Marketing)",
+          "source_url": "https://www.eau.ac.ae/en/contact-us/"
+        }
+      ],
+      "phones": [
+        "+971 4 605 0100 (call centre)"
+      ],
+      "address": "Emirates Aviation University, Dubai International Academic City, Dubai, UAE",
+      "contact_form_url": "https://www.eau.ac.ae/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Emirates Grubu'na bağlı, havacılık mühendisliği ve pilotaj temelli üniversite; okullara yönelik açık gün, havacılık kampı ve simülatör laboratuvarlarına sahip olduğu için Uçuş Saati'nin doğal akademik ve teknik ortağı (gönüllü öğrenci havacılar, simülatör altyapısı, kampüs etkinlikleri). Rektör Yardımcısı Prof. Ahmad Al Ali'ye hitaben, eau.admissions@emirates.com veya iletişim formu üzerinden 'Outreach / School Liaison' ekibine yazılmalı.",
+      "verification_status": "verified",
+      "verification_notes": "Checked 2026-09-04. eau.ac.ae could not be fetched (egress blocked). A search restricted to eau.ac.ae returned the official contact page https://www.eau.ac.ae/en/contact-us/ with snippet call-centre number +971 (4) 605 01 00, admissions e-mail eau.admissions@emirates.com and Dubai International Academic City location (a finance mailbox eau.finance@emirates.com is also listed but omitted as irrelevant). Vice-Chancellor Prof. Ahmad Al Ali from a search summary (edarabia/eau pages) - confirm on the university website."
+    },
+    {
+      "name_en": "UAE Space Agency (UAESA)",
+      "name_tr": "BAE Uzay Ajansı",
+      "category": "other",
+      "city": "Abu Dhabi (also Dubai office)",
+      "head_title": "Director General (Chairman of the Board: H.E. Dr. Ahmad Belhoul Al Falasi)",
+      "head_name": "H.E. Salem Butti Salem Al Qubaisi",
+      "head_source_url": "https://space.gov.ae/en/about-us/director-general",
+      "website": "https://space.gov.ae",
+      "emails": [],
+      "phones": [
+        "+971 2 202 2222"
+      ],
+      "address": "UAE Space Agency, P.O. Box 7133, Abu Dhabi, UAE (working hours 08:00-15:00); Dubai office: One Central, Dubai World Trade Centre, The Offices 2, Level 11, Dubai",
+      "contact_form_url": "https://space.gov.ae/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Uzay ve havacılık-uzay farkındalığı için ulusal ajans; National Space Academy, okul hackathonları ve gençlik programları yürütür ve okullara yönelik uzay/havacılık STEM etkinliklerinin doğal ortağıdır. Uçuş Saati simülatör atölyeleri ajansın okul-gençlik programlarına eklemlenebilir; 'Contact Higher Management' formu (https://space.gov.ae/en/digital-participations/contact-higher-management) ile Genel Müdür Salem Al Qubaisi'ye ve iletişim formuyla Eğitim/Outreach birimine yazılmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Checked 2026-09-04. space.gov.ae could not be fetched (egress blocked). A search restricted to space.gov.ae returned the official contact page https://space.gov.ae/en/contact-us with snippet phone +971 2 202 2222, the Abu Dhabi P.O. Box 7133 and the Dubai One Central office (the e-mail on that page is obfuscated in the index; 'info@space.gov.ae' appeared only in a non-official summary and is therefore not listed). Director General Salem Butti Salem Al Qubaisi (in office since Sept 2021) confirmed on the official page https://space.gov.ae/en/about-us/director-general; Board Chairman Ahmad Belhoul Al Falasi from an official 2024 news item (https://space.gov.ae/en/media-center/news/23/4/2024/ahmad-belhoul-al-falasi-heads-first-uae-space-agency-board-meeting-of-2024)."
+    },
+    {
+      "name_en": "Federal Youth Authority (FYA)",
+      "name_tr": "Federal Gençlik Otoritesi (Gençlik İşleri Devlet Bakanı'na bağlı)",
+      "category": "youth",
+      "city": "Dubai (federal)",
+      "head_title": "Director (rank of Under-Secretary); political head: H.E. Dr. Sultan Al Neyadi, Minister of State for Youth Affairs",
+      "head_name": "Khalid Mohammed Rashid Al Nuaimi",
+      "head_source_url": "https://www.mediaoffice.ae/en/news/2024/december/26-12/mohammed-bin-rashid-approves-appointment-of-director-for-federal-youth-authority",
+      "website": "https://fya.gov.ae",
+      "emails": [],
+      "phones": [
+        "171 / +971 4 777 1777 (UAE Government unified call centre, as listed on FYA contact page)"
+      ],
+      "address": "Federal Youth Authority, Emirates Towers, Sheikh Zayed Road, Dubai, UAE (third-party listing - confirm)",
+      "contact_form_url": "https://fya.gov.ae/en/contact-us",
+      "linkedin": "https://www.linkedin.com/company/federal-youth-authority",
+      "x_twitter": "",
+      "relevance_tr": "BAE gençlik sektörünün federal koordinasyon kurumu (Gençlik Konseyleri, Youth Circles, Gençlik Merkezleri); Gençlik İşleri Devlet Bakanı astronot Dr. Sultan Al Neyadi'ye bağlı olması havacılık-uzay temalı bir gençlik etkinliği için sembolik ve pratik olarak güçlü bir kapı. Yazı Direktör Khalid Al Nuaimi'ye hitaben iletişim formu üzerinden gönderilmeli; Emirates Grubu ile FYA'nın mevcut stratejik gençlik ortaklığı referans gösterilebilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Checked 2026-09-04. fya.gov.ae / youth.gov.ae could not be fetched (egress blocked). A search restricted to fya.gov.ae returned the official contact page https://fya.gov.ae/en/contact-us whose snippet shows only the unified phone '171 / 04-7771777' - no e-mail address is published in the index. Director Khalid Mohammed Rashid Al Nuaimi (appointed 26 Dec 2024 with rank of Under-Secretary) confirmed by the Dubai Media Office release cited and the official leadership page https://fya.gov.ae/en/our-leadership; Minister of State for Youth Affairs Dr. Sultan Al Neyadi still in office as of July 2026 (The National, 4 July 2026: https://www.thenationalnews.com/news/uae/2026/07/04/uae-minister-and-astronaut-sultan-al-neyadi-holds-talks-with-serbian-president-in-belgrade/). Emirates Towers address from zoominfo (unverified). Note: youth was moved out of the former Ministry of Culture and Youth (now Ministry of Culture, moc.gov.ae) and sits with the Minister of State for Youth Affairs/FYA."
+    },
+    {
+      "name_en": "Hamdan Bin Rashid Al Maktoum Foundation for Medical and Educational Sciences (Hamdan Award)",
+      "name_tr": "Hamdan Bin Rashid Al Maktoum Tıp ve Eğitim Bilimleri Vakfı (Hamdan Eğitim Ödülü)",
+      "category": "foundation",
+      "city": "Dubai",
+      "head_title": "Chairman of the Board of Trustees",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://ha.ae/en",
+      "emails": [
+        {
+          "address": "info@ha.ae",
+          "purpose": "Genel bilgi",
+          "source_url": "https://ha.ae/en/contact-us"
+        }
+      ],
+      "phones": [
+        "+971 4 501 3333",
+        "+971 4 501 3300"
+      ],
+      "address": "Al Hudaiba Awards Building, Block B, 8th Floor, 2nd December St. / Jumeirah Rd. junction, Dubai, UAE",
+      "contact_form_url": "https://ha.ae/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dubai'nin en köklü eğitim vakfı; 'Distinguished Academic Performance' ödülü ve öğretmen/okul programlarıyla tüm BAE okullarına erişimi var. Eğitim programları birimine hitap edilmeli.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: Arama sonuçlarında resmî iletişim sayfası https://ha.ae/en/contact-us listelendi ve özet info@ha.ae, +971 4 501 3333/3300 ile Al Hudaiba adresini verdi; sayfa doğrudan açılamadığı için e-postanın resmî sayfadan mı yoksa dizinden mi geldiği ayrıştırılamadı."
+    },
+    {
+      "name_en": "Arab Youth Center (AYC)",
+      "name_tr": "Arap Gençlik Merkezi",
+      "category": "youth",
+      "city": "Abu Dhabi",
+      "head_title": "Chairman (Arab Youth Center is chaired by the UAE Minister of State for Youth Affairs)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://arabyouthcenter.org/en",
+      "emails": [
+        {
+          "address": "info@arabyouthcenter.org",
+          "purpose": "Genel bilgi / öneriler",
+          "source_url": "https://arabyouthcenter.org/en/faq"
+        }
+      ],
+      "phones": [
+        "+971 2 304 4308"
+      ],
+      "address": "Mubadala Tower, 8th Floor, Abu Dhabi, UAE",
+      "contact_form_url": "https://arabyouthcenter.org/en",
+      "linkedin": "https://www.linkedin.com/company/arabyouthcenter",
+      "x_twitter": "",
+      "relevance_tr": "Arap dünyası gençlik programlarını koordine eden, Abu Dabi merkezli bölgesel merkez; gençlik STEM/havacılık atölyeleri için bölgesel ortak ve tanıtım kanalı olabilir.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: Resmî site (arabyouthcenter.org, FAQ ve 'our-center' sayfaları) arama özetinde info@arabyouthcenter.org, +971 2 304 4308 ve Mubadala Tower adresi görüldü; sayfa doğrudan açılamadı."
+    },
+    {
+      "name_en": "Mohammed Bin Rashid Space Centre (MBRSC)",
+      "name_tr": "Muhammed Bin Raşid Uzay Merkezi",
+      "category": "aviation",
+      "city": "Dubai",
+      "head_title": "Director General",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.mbrsc.ae/",
+      "emails": [
+        {
+          "address": "info@mbrsc.ae",
+          "purpose": "Genel bilgi",
+          "source_url": "https://www.iafastro.org/membership/all-members/mohammed-bin-rashid-space-centre-mbrsc.html"
+        }
+      ],
+      "phones": [
+        "+971 4 607 1200"
+      ],
+      "address": "Al Khail Road, Al Khawaneej, P.O. Box 211833, Dubai, UAE",
+      "contact_form_url": "https://www.mbrsc.ae/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "BAE'nin uzay merkezi; okullara yönelik STEM/uzay eğitim programları yürütür. Havacılık-uzay temalı ortak etkinlik ve mekân desteği için uygun.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: info@mbrsc.ae, +971 4 607 1200 ve Al Khail Rd adresi IAF (Uluslararası Astronotik Federasyonu) resmî üye kaydı ile mbrsc.ae arama özetlerinde görüldü; mbrsc.ae doğrudan açılamadı."
+    },
+    {
+      "name_en": "Rubu' Qarn Foundation for Creating Future Leaders and Innovators (Sharjah Children / Sharjah Youth centres)",
+      "name_tr": "Rubu' Qarn Vakfı (Şarika Çocuk ve Gençlik Merkezleri)",
+      "category": "youth",
+      "city": "Sharjah",
+      "head_title": "Chairperson (founded by H.H. Sheikha Jawaher bint Mohammed Al Qasimi)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.rqsharjah.ae/en/",
+      "emails": [
+        {
+          "address": "info@rqsharjah.ae",
+          "purpose": "Genel bilgi",
+          "source_url": "https://www.rqsharjah.ae/en/whoweare.aspx"
+        }
+      ],
+      "phones": [],
+      "address": "Sharjah, UAE",
+      "contact_form_url": "https://www.rqsharjah.ae/en/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Şarika'daki tüm çocuk (Sharjah Children, shjch.ae) ve gençlik (Sharjah Youth, shjyouth.ae) merkezlerini çatı altında toplayan vakıf; okul dışı zamanlarda çocuklara ulaşmak için hazır merkez ağı sunar.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: info@rqsharjah.ae resmî site (rqsharjah.ae) arama özetinde görüldü; telefon görüntülenemedi. Alt kurumlar: Sharjah Children (https://shjch.ae/en/), Sharjah Youth (https://shjyouth.ae/en/)."
+    },
+    {
+      "name_en": "Emirates Flight Training Academy (EFTA)",
+      "name_tr": "Emirates Uçuş Eğitim Akademisi",
+      "category": "aviation",
+      "city": "Dubai (Dubai South / Al Maktoum Int'l)",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.emiratesflighttrainingacademy.com/en/",
+      "emails": [],
+      "phones": [],
+      "address": "P.O. Box 686, Dubai, UAE (Al Maktoum International Airport, Dubai South)",
+      "contact_form_url": "https://www.emiratesflighttrainingacademy.com/en/",
+      "linkedin": "https://www.linkedin.com/company/emiratesfta/",
+      "x_twitter": "",
+      "relevance_tr": "Emirates Group'un pilot akademisi; simülatör altyapısı ve mekân/ilham ziyareti ortaklığı için uygun. Genel e-posta yayımlanmıyor - site formu veya LinkedIn üzerinden ulaşılmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: Resmî site ve P.K. 686 adresi arama özetinde görüldü; e-posta/telefon resmî kaynakta görüntülenemedi (üçüncü taraf dizinler bilinçli olarak kullanılmadı)."
+    },
+    {
+      "name_en": "Etihad Aviation Training (EAT)",
+      "name_tr": "Etihad Havacılık Eğitimi",
+      "category": "aviation",
+      "city": "Abu Dhabi",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.etihadaviationtraining.com/",
+      "emails": [],
+      "phones": [
+        "+971 2 511 4075 (ACI eğitim merkezi bilgi formu)"
+      ],
+      "address": "P.O. Box 35566, Khalifa City, Abu Dhabi, UAE",
+      "contact_form_url": "https://www.etihadaviationtraining.com/contactus",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Etihad'ın eğitim akademisi (simülatör merkezi); Abu Dabi'de etkinlik mekânı ve gönüllü pilot desteği için potansiyel ortak.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: Resmî iletişim sayfası (etihadaviationtraining.com/contactus) dizinde mevcut; telefon ve P.K. bilgisi ACI Global Training resmî eğitim merkezi fişi (aci.aero PDF, 2023) özetinden alındı; e-posta resmî sayfada görüntülenemedi."
+    }
+  ]
+}

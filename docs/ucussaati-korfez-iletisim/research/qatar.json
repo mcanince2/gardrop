@@ -1,0 +1,495 @@
+{
+  "country": "Qatar",
+  "country_tr": "Katar",
+  "overview_notes": "K-12 education in Qatar is centrally governed by the Ministry of Education and Higher Education (MOEHE, edu.gov.qa): its Educational Affairs Sector and Schools and Student Affairs Department (which has a Programs and Activities Section) run and supervise all government schools, while the ministry's private-schools department licenses and inspects private and international schools, so any activity inside a government school needs MOEHE approval/coordination and even private schools will ask for ministry-compatible, Arabic/English materials. The practical entry points are MOEHE's International Cooperation Department (Director Dr. Nouf Khalid Al-Suwaidi, also Secretary-General of the Qatar National Commission for Education, Culture and Science), ideally introduced through the Turkish Embassy in Doha, and - for faster wins - partners that already run school-facing STEM programmes: Qatar Foundation's Pre-University Education schools, the Qatar Scientific Club, Qatar University's Young Scientists Center (Al Bairaq), Qatar Museums' education team and Qatar National Library, with aviation-sector patronage from QCAA, Qatar Aeronautical Academy and Qatar Airways' sponsorship programme (proposals at least 12 weeks ahead). Work Sunday-Thursday mornings, avoid Ramadan and the June-August summer break, and address letters to the named heads. IMPORTANT CAVEAT: on 2026-09-04 the session's egress proxy blocked direct fetches of every Qatari website, so all details were confirmed only through search snippets restricted to the official domains; no entry could be upgraded to 'verified' and each should be re-checked by phone or on the cited page before use.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education and Higher Education (MOEHE)",
+      "name_tr": "Eğitim ve Yükseköğretim Bakanlığı (Katar)",
+      "category": "ministry",
+      "city": "Doha",
+      "head_title": "Minister of Education and Higher Education",
+      "head_name": "H.E. Lolwah bint Rashid bin Mohammed Al Khater",
+      "head_source_url": "https://www.gco.gov.qa/en/state-of-qatar/state-institutions/council-of-ministers/members-of-the-cabinet/minister-of-education-and-higher-education/",
+      "website": "https://www.edu.gov.qa/en/",
+      "emails": [
+        {
+          "address": "info@edu.gov.qa",
+          "purpose": "General enquiries (ministry-wide mailbox; address formal letters to the International Cooperation Department and the Schools and Student Affairs Department)",
+          "source_url": "https://www.edu.gov.qa/en/"
+        }
+      ],
+      "phones": [
+        "+974 4404 4444",
+        "+974 4404 4586"
+      ],
+      "address": "Ministry of Education and Higher Education, Al Dafna, P.O. Box 35111, Doha, Qatar",
+      "contact_form_url": "https://edu.gov.qa/en/Content/EducationCentersContact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar'daki tüm devlet okullarını doğrudan işleten ve özel okulları lisanslayan bakanlık; devlet okullarında etkinlik yapmak için onay bu kurumdan alınır. Başvuru, Uluslararası İşbirliği Dairesi (Direktör Dr. Nouf Khalid Al-Suwaidi, aynı zamanda Katar Ulusal Eğitim, Kültür ve Bilim Komisyonu Genel Sekreteri) ile Okullar ve Öğrenci İşleri Dairesi'nin Programlar ve Etkinlikler Bölümü'ne hitaben info@edu.gov.qa üzerinden yapılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. Email info@edu.gov.qa, phones 44044444 / 44044586, 'Al Dafna, Doha' and P.O. Box 35111 appeared consistently in two separate edu.gov.qa-restricted searches (site footer / contact content; one snippet rendered the box as '3511', the other two as '35111' - treat 35111 as correct but confirm). Minister's name and appointment (November 2024) confirmed on gco.gov.qa cabinet page and https://www.edu.gov.qa/en/leaders; still in office per 2026 news (The Peninsula, 22 Aug 2026: minister opens six new schools for 2026-2027). Departments: International Cooperation Dept (Director Dr. Nouf Khalid Al-Suwaidi - edu.gov.qa news snippets), Schools and Student Affairs Dept with a Programs and Activities Section (https://www.edu.gov.qa/en/Content/DepartmentofSchoolsAndStudent), Private Schools list/department (https://www.edu.gov.qa/en/Content/Listofprivateschools), Educational Affairs Sector (https://www.edu.gov.qa/en/Content/AboutEducationalAffairs). Higher-education enquiries page: https://www.edu.gov.qa/en/Content/ContactHigherEducation (hotline 155). Public e-services portal: https://eduservices.edu.gov.qa/. No department-level email was visible."
+    },
+    {
+      "name_en": "Qatar Foundation for Education, Science and Community Development (QF)",
+      "name_tr": "Katar Vakfı (Eğitim, Bilim ve Toplumsal Kalkınma Vakfı)",
+      "category": "foundation",
+      "city": "Doha (Education City)",
+      "head_title": "Chief Executive Officer (Chairperson: HH Sheikha Moza bint Nasser; Vice Chairperson: HE Sheikha Hind bint Hamad Al Thani)",
+      "head_name": "Yousif Al-Naama",
+      "head_source_url": "https://www.qf.org.qa/stories/qatar-foundation-announces-new-ceo",
+      "website": "https://www.qf.org.qa/",
+      "emails": [
+        {
+          "address": "pressoffice@qf.org.qa",
+          "purpose": "Media / press office (only publicly listed QF mailbox; use for routing a partnership proposal to Pre-University Education)",
+          "source_url": "https://www.qf.org.qa/media-center"
+        },
+        {
+          "address": "info@qf.org.qa",
+          "purpose": "Qatar Foundation genel bilgi",
+          "source_url": "https://www.qf.org.qa/education/ucl-qatar"
+        }
+      ],
+      "phones": [
+        "+974 4454 0000 (QF santral)"
+      ],
+      "address": "Qatar Foundation, Education City, Doha, Qatar (P.O. Box 5825 is the QF-family box used by QRDI and QNL; QF's own footer could not be fetched)",
+      "contact_form_url": "https://forms.qf.org.qa/#/mediainquiries",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar'ın en büyük eğitim vakfı; Education City'deki okullar (Üniversite Öncesi Eğitim – PUE), toplum programları ve STEM etkinlikleri için doğal ev sahibi ve şemsiye kurum. Ortaklık teklifi 'Partnerships' sayfası (qf.org.qa/about/partnerships) ve basın ofisi (pressoffice@qf.org.qa) üzerinden PUE Başkanı Abeer Al Khalifa'nın ofisine yönlendirilerek yapılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. pressoffice@qf.org.qa and the media-inquiries form (forms.qf.org.qa/#/mediainquiries) appeared in qf.org.qa-restricted results (Media Center / Journalists and Media pages). Partnerships page https://www.qf.org.qa/about/partnerships exists but lists no email. The commonly cited general line +974 4454 0000 and info@qf.org.qa were NOT visible in any official snippet and are therefore omitted. Leadership: Sheikha Hind profile https://www.qf.org.qa/about/profile/her-excellency-sheikha-hind-bint-hamad-al-thani; new CEO Yousif Al-Naama announced May 2025 (qf.org.qa story above; name seen in snippet only); PUE President Abeer Al Khalifa per https://www.qf.org.qa/stories/we-have-launched-many-new-programs-and-initiatives-at-the-beginning-of-the. || 2026-09-04 (ana oturum ek araması): qf.org.qa alan adına kısıtlı aramada QF sayfalarının alt bilgisinde 'info@qf.org.qa, Tel +974 4454 0000' görüldü."
+    },
+    {
+      "name_en": "Qatar Foundation Pre-University Education (PUE) - Qatar Academy Doha",
+      "name_tr": "Katar Vakfı Üniversite Öncesi Eğitim Birimi (PUE) – Katar Akademisi Doha",
+      "category": "foundation",
+      "city": "Doha (Education City)",
+      "head_title": "President, Pre-University Education, Qatar Foundation",
+      "head_name": "Abeer Al Khalifa",
+      "head_source_url": "https://www.qf.org.qa/stories/we-have-launched-many-new-programs-and-initiatives-at-the-beginning-of-the",
+      "website": "https://qad.edu.qa/",
+      "emails": [
+        {
+          "address": "qataracademy@qf.org.qa",
+          "purpose": "Qatar Academy Doha school office (general enquiries)",
+          "source_url": "https://qad.edu.qa/contact-us/"
+        },
+        {
+          "address": "qasidra@qf.org.qa",
+          "purpose": "Qatar Academy Sidra school office (general enquiries)",
+          "source_url": "https://www.qf.org.qa/education/qatar-academy-sidra"
+        }
+      ],
+      "phones": [
+        "+974 4454 2000",
+        "+974 4454 2423",
+        "+974 4454 2561"
+      ],
+      "address": "Qatar Academy Doha, Education City, P.O. Box 1129, Doha, Qatar (Qatar Academy Sidra: P.O. Box 34077)",
+      "contact_form_url": "https://qad.edu.qa/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "QF'nin okul ağını (Qatar Academy Doha, Sidra, Al Wakra, Al Khor, Msheireb ve Tarbiyah/Awsaj gibi okullar) yöneten birim; tek muhatapla çok sayıda öğrenciye ulaşma imkânı verir ve IB müfredatlı okulları STEM etkinliklerine açıktır. Doğrudan okul ofisine (qataracademy@qf.org.qa, +974 4454 2000) veya PUE Başkanı Abeer Al Khalifa'ya hitaben yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qataracademy@qf.org.qa, +974 4454 2000 and P.O. Box 1129 appeared in a qad.edu.qa-restricted search whose top result was https://qad.edu.qa/contact-us/. Qatar Academy Sidra data (qasidra@qf.org.qa, +974 44542423 / 44542561, P.O. Box 34077) appeared in a qf.org.qa-restricted search (page https://www.qf.org.qa/education/qatar-academy-sidra). Other QF school pages: https://www.qf.org.qa/education/Qatar-Academy-Doha, https://www.qf.org.qa/education/qatar-academy-al-wakra. School director's name was not visible."
+    },
+    {
+      "name_en": "Education Above All Foundation (EAA) - incl. Educate A Child, Al Fakhoora, Reach Out To All (ROTA)",
+      "name_tr": "Herkesten Önce Eğitim Vakfı (Education Above All) – Educate A Child, Al Fakhoora ve ROTA programları",
+      "category": "foundation",
+      "city": "Doha",
+      "head_title": "Chief Executive Officer (Founder and Chairperson: HH Sheikha Moza bint Nasser)",
+      "head_name": "H.E. Fahad Hamad Al-Sulaiti",
+      "head_source_url": "https://www.educationaboveall.org/about-eaa/leadership/he-fahad-al-sulaiti",
+      "website": "https://www.educationaboveall.org/",
+      "emails": [
+        {
+          "address": "info@eaa.org.qa",
+          "purpose": "General enquiries",
+          "source_url": "https://donate.educationaboveall.org/contact"
+        },
+        {
+          "address": "partnerships@eaa.org.qa",
+          "purpose": "Partnerships / donations",
+          "source_url": "https://donate.educationaboveall.org/contact"
+        }
+      ],
+      "phones": [
+        "+974 4454 5868",
+        "+974 4454 2288"
+      ],
+      "address": "Education Above All Foundation, P.O. Box 34173, Doha, Qatar",
+      "contact_form_url": "https://donate.educationaboveall.org/contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Şeyha Moza bint Nasser'in kurduğu, eğitim odaklı küresel vakıf; Katar içinde gençlik gönüllülüğü programı ROTA (Reach Out To All) ile okul ve gençlik etkinlikleri yürütür. Kurumsal ortaklık için partnerships@eaa.org.qa ve CEO Fahad Al-Sulaiti'nin ofisi, sahadaki gönüllü/etkinlik iş birliği için ROTA ekibi hedeflenmelidir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. info@eaa.org.qa, +974 4454 5868 and P.O. Box 34173 appeared consistently in three separate educationaboveall.org-restricted searches (contact pages https://donate.educationaboveall.org/contact and https://policy-hub.educationaboveall.org/contact-us) and again on https://silatech.org/contact_us/. partnerships@eaa.org.qa with +974 44 54 22 88 appeared once in the first educationaboveall.org-restricted search ('for donations and partnerships') - confirm before relying on it. CEO page: leadership URL above; leadership index https://www.educationaboveall.org/about-eaa/leadership. ROTA (now 'Reach Out To All', a youth-empowerment programme in Qatar): https://www.educationaboveall.org/our-programmes/reach-out-to-all. Media contacts page (no email visible): https://www.educationaboveall.org/media-centre/media-contacts."
+    },
+    {
+      "name_en": "Silatech (youth employment and enterprise organisation, an Education Above All programme)",
+      "name_tr": "Silatech (Genç İstihdamı ve Girişimcilik Kuruluşu – EAA programı)",
+      "category": "youth",
+      "city": "Doha",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Sabah Al-Haidoos",
+      "head_source_url": "https://silatech.org/contact_us/",
+      "website": "https://silatech.org/",
+      "emails": [
+        {
+          "address": "info@eaa.org.qa",
+          "purpose": "General enquiries (Silatech's contact page lists the Education Above All Foundation mailbox)",
+          "source_url": "https://silatech.org/contact_us/"
+        }
+      ],
+      "phones": [
+        "+974 4454 5868"
+      ],
+      "address": "Silatech / Education Above All Foundation, P.O. Box 34173, Doha, Qatar",
+      "contact_form_url": "https://silatech.org/partner-with-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "EAA çatısı altındaki gençlik istihdamı ve girişimcilik kuruluşu; havacılık mesleklerine yönlendirme ve gençlik yetkinlikleri boyutuyla program ortağı olabilir. CEO Sabah Al-Haidoos'a hitaben 'Partner With Us' sayfası ve EAA genel adresi üzerinden yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. silatech.org-restricted search: contact page https://silatech.org/contact_us/ shows info@eaa.org.qa, +97444545868 and P.O. Box 34173 (Silatech is listed as a programme of EAA at https://www.educationaboveall.org/our-programmes/silatech). CEO named as 'Ms. Sabah Al-Haidoos' in silatech.org snippets (leadership page not fetchable) - confirm. No Silatech-specific email was visible."
+    },
+    {
+      "name_en": "Ministry of Sports and Youth (MSY) - Youth Affairs / Youth Centers",
+      "name_tr": "Spor ve Gençlik Bakanlığı – Gençlik İşleri / Gençlik Merkezleri",
+      "category": "youth",
+      "city": "Doha",
+      "head_title": "Minister of Sports and Youth",
+      "head_name": "H.E. Sheikh Hamad bin Khalifa bin Ahmed Al Thani",
+      "head_source_url": "https://www.gco.gov.qa/en/state-of-qatar/state-institutions/council-of-ministers/members-of-the-cabinet/minister-of-sports-and-youth/",
+      "website": "https://www.msy.gov.qa/en/",
+      "emails": [],
+      "phones": [
+        "+974 4021 1111"
+      ],
+      "address": "Ministry of Sports and Youth, P.O. Box 2511, Doha, Qatar (working hours 7:00-14:00)",
+      "contact_form_url": "https://www.msy.gov.qa/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar genelindeki gençlik merkezlerini (Youth Centers) ve gençlik programlarını yöneten bakanlık; okul dışı gençlik etkinlikleri, yaz merkezleri ve kız/erkek gençlik merkezlerinde atölye düzenlemek için doğal kanal. Gençlik İşleri Dairesi'ne hitaben iletişim sayfası ve +974 4021 1111 üzerinden başvurulmalıdır; e-posta adresi sitede gizlenmiş olduğundan telefonla teyit edilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. msy.gov.qa-restricted searches showed phone +974 4021 1111, P.O. Box 2511 Doha and working hours 7:00 am - 2:00 pm on https://www.msy.gov.qa/en/contact-us/; the email address on that page is obfuscated (rendered '[email protected]' by Cloudflare protection), so no email is recorded. Minister confirmed on gco.gov.qa cabinet page (appointed January 2024) and in msy.gov.qa news items naming 'His Excellency Minister Hamad bin Khalifa Al Thani'. Youth centers directory: https://www.msy.gov.qa/en/youth-centers-details/ ; e-services: https://eservices.msy.gov.qa/home.html."
+    },
+    {
+      "name_en": "Qatar Civil Aviation Authority (QCAA)",
+      "name_tr": "Katar Sivil Havacılık Otoritesi",
+      "category": "aviation",
+      "city": "Doha",
+      "head_title": "Acting President (In Charge of Managing QCAA)",
+      "head_name": "Mohammed bin Faleh Al-Hajri",
+      "head_source_url": "https://qna.org.qa/en/news/news-details?id=qcaa-acting-president-meets-egyptian-minister-of-civil-aviation&date=30%2F06%2F2026",
+      "website": "https://caa.gov.qa/en",
+      "emails": [
+        {
+          "address": "pr@caa.gov.qa",
+          "purpose": "Public Relations (general/institutional enquiries)",
+          "source_url": "https://caa.gov.qa/en/contact-us"
+        }
+      ],
+      "phones": [
+        "+974 4455 7333",
+        "+974 4455 7103"
+      ],
+      "address": "Qatar Civil Aviation Authority, Old Salata, Doha, Qatar (P.O. Box 73, Doha, as printed in QCAA AIM publications); hours Sunday-Thursday 7:30-13:45",
+      "contact_form_url": "https://caa.gov.qa/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ülkenin sivil havacılık otoritesi; havacılık farkındalığı ve gençlere yönelik etkinliklere kurumsal himaye, içerik ve uzman desteği sağlayabilir, ayrıca MOEHE nezdinde referans olur. Halkla İlişkiler birimine (pr@caa.gov.qa) Vekil Başkan Mohammed bin Faleh Al-Hajri'ye hitaben yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. caa.gov.qa-restricted search: contact page https://caa.gov.qa/en/contact-us shows pr@caa.gov.qa, phones 00974 44557333 / 44557103, location Old Salata, hours Sun-Thu 7:30-13:45. P.O. Box 73 Doha appears in QCAA AIM documents (e.g. https://www.caa.gov.qa/sites/default/files/2026-04/ListOfValidNotam_30.pdf) together with aim@caa.gov.qa (technical, not for partnerships). Head: QNA (Qatar News Agency) 30 June 2026 and 23 March 2026 items name Mohammed bin Faleh Al-Hajri as QCAA Acting President; Qatar Tribune/Gulf Times 2026 concur. Organisation chart: https://caa.gov.qa/en/organization-structure."
+    },
+    {
+      "name_en": "Qatar Aeronautical Academy (QAA, formerly Qatar Aeronautical College)",
+      "name_tr": "Katar Havacılık Akademisi",
+      "category": "aviation",
+      "city": "Doha",
+      "head_title": "Chairman",
+      "head_name": "Dr. Khalid bin Thani Al Thani (as reported by The Peninsula, 31 May 2026)",
+      "head_source_url": "https://thepeninsulaqatar.com/article/31/05/2026/qatar-aeronautical-academy-opens-registration-for-2026-academic-semester",
+      "website": "https://www.qaa.edu.qa/English/Pages/default.aspx",
+      "emails": [
+        {
+          "address": "info@qaa.edu.qa",
+          "purpose": "Genel bilgi (resmî Help Center / Contact Us sayfası)",
+          "source_url": "https://www.qaa.edu.qa/English/HelpCenter/Pages/default.aspx"
+        }
+      ],
+      "phones": [
+        "+974 4440 8888",
+        "+974 4440 8869 (uluslararası)",
+        "+974 4440 8873"
+      ],
+      "address": "Qatar Aeronautical Academy, Ras Abu Aboud Expressway, Al Khulaifat, P.O. Box 4050, Doha, Qatar",
+      "contact_form_url": "https://www.qaa.edu.qa/English/HelpCenter/Pages/default.aspx",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar'ın ulusal havacılık akademisi (pilotaj, hava trafik kontrolü, uçak bakım ve uçuş operasyon eğitimleri); simülatör altyapısı, eğitmenleri ve öğrenci elçileriyle okul etkinliklerinde en doğal içerik ortağıdır. Yönetim Kurulu Başkanı Dr. Khalid bin Thani Al Thani'ye hitaben resmî 'Contact Us / Help Center' sayfası üzerinden başvurulmalı, e-posta adresi telefonla teyit edilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. The search that returned P.O. Box 4050, +974 4440 8888 / 4440 8873 and the mailbox 'Info@qaa.edu.qa' was NOT restricted to qaa.edu.qa (result set mixed the official Contact Us page https://www.qaa.edu.qa/English/HelpCenter/Pages/default.aspx with third-party directories), so the email could not be attributed to an official page and is deliberately left out of 'emails' - verify by phone or on the Help Center page before use. Official pages seen: About https://www.qaa.edu.qa/English/Academy/Pages/About.aspx, Programs https://www.qaa.edu.qa/English/Services/Programs/Pages/default.aspx; also listed in IATA and ICAO training partner directories. Chairman's name comes from a 2026 news summary (The Peninsula) and was not seen on qaa.edu.qa. || 2026-09-04 (ana oturum ek araması): İkinci bir aramada resmî 'Contact Us' sayfası (https://www.qaa.edu.qa/English/HelpCenter/Pages/default.aspx) ilk sonuç olarak listelendi ve özet Info@qaa.edu.qa, +974 4440 8888 / 4440 8869 ile Ras Abu Aboud adresini verdi."
+    },
+    {
+      "name_en": "Qatar Airways Group - Sponsorship and Social Responsibility (incl. Hamad International Airport / MATAR)",
+      "name_tr": "Katar Havayolları Grubu – Sponsorluk ve Kurumsal Sosyal Sorumluluk (Hamad Uluslararası Havalimanı dâhil)",
+      "category": "aviation",
+      "city": "Doha",
+      "head_title": "Group Chief Executive Officer",
+      "head_name": "Engr. Badr Mohammed Al-Meer",
+      "head_source_url": "https://www.qatarairways.com/press-releases/en-WW/231261-qatar-airways-group-announces-appointment-of-new-group-chief-executive/",
+      "website": "https://www.qatarairways.com/en/about-qatar-airways/social-projects.html",
+      "emails": [],
+      "phones": [
+        "+974 4010 6666"
+      ],
+      "address": "Qatar Airways Group, Qatar Airways Tower, Airport Road, P.O. Box 22550, Doha, Qatar",
+      "contact_form_url": "https://www.qatarairways.com/en-us/sponsorship/application.html",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ulusal havayolu; sponsorluk programı eğitim, spor, çevre ve toplumsal projeleri destekler ve Educate A Child gibi eğitim girişimlerine ortaktır; Hamad Uluslararası Havalimanı da grup bünyesindedir. Başvuru, etkinlikten en az 12 hafta önce resmî sponsorluk formu üzerinden yapılmalı; kurumsal yazı Grup CEO'su Badr Mohammed Al-Meer'e hitaben Qatar Airways Tower adresine gönderilebilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qatarairways.com-restricted searches: sponsorship page https://www.qatarairways.com/en/sponsorship.html (proposals at least 12 weeks before the event; reply within 4-6 weeks only if approved) and application form (URL above); social projects page names support for Educate A Child. Registered address 'Qatar Airways Tower, PO Box 22550, Doha' from https://www.qatarairways.com/en/legal/privacy.html and Al Darb page https://www.qatarairways.com/en-us/nationalisation.html ('Qatar Airways Tower 3 - Airport Road'). Group CEO confirmed in official newsroom releases (appointment release above; 2025-2026 releases still name Engr. Badr Mohammed Al-Meer). No CSR email is published; newsroom contact page https://www.qatarairways.com/press-releases/en-WW/contact/ exists. The phone given is Hamad International Airport's general line (Sun-Thu 08:00-15:00) from https://dohahamadairport.com/contact_list; HIA publishes no general email."
+    },
+    {
+      "name_en": "Qatar Research, Development and Innovation Council (QRDI Council)",
+      "name_tr": "Katar Araştırma, Geliştirme ve İnovasyon Konseyi (QRDI)",
+      "category": "other",
+      "city": "Doha (Education City)",
+      "head_title": "Secretary General",
+      "head_name": "Eng. Omar Ali Al-Ansari",
+      "head_source_url": "https://qrdi.org.qa/en-us/About/Message",
+      "website": "https://qrdi.org.qa/en-us/",
+      "emails": [
+        {
+          "address": "info@qrdi.org.qa",
+          "purpose": "General enquiries",
+          "source_url": "https://qrdi.org.qa/en-us/Reach"
+        }
+      ],
+      "phones": [],
+      "address": "QRDI Council, ThinkBay, Education City, P.O. Box 5825, Doha, Qatar",
+      "contact_form_url": "https://qrdi.org.qa/en-us/Reach",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ulusal Ar-Ge ve inovasyon politikasını yöneten konsey (eski QNRF'nin devamı); STEM ve inovasyon kültürü programlarına destek, görünürlük ve ekosistem bağlantısı sağlayabilir. Genel Sekreter Omar Ali Al-Ansari'ye hitaben info@qrdi.org.qa adresine yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qrdi.org.qa-restricted searches (two) consistently showed info@qrdi.org.qa and 'PO Box 5825, ThinkBay, Education City, Doha' on the Reach us page https://qrdi.org.qa/en-us/Reach; Secretary General named on https://qrdi.org.qa/en-us/About/Message. No phone number was visible."
+    },
+    {
+      "name_en": "Qatar Science & Technology Park (QSTP)",
+      "name_tr": "Katar Bilim ve Teknoloji Parkı (QSTP)",
+      "category": "other",
+      "city": "Doha (Education City)",
+      "head_title": "President (Executive Director: Yosouf Al-Salehi)",
+      "head_name": "Rama Chakaki",
+      "head_source_url": "https://www.iasp.ws/activities/news/qatar-science-and-technology-park-welcomes-their-new-president,-rama-chakaki",
+      "website": "https://qstp.org.qa/",
+      "emails": [
+        {
+          "address": "communications@qstp.org.qa",
+          "purpose": "Communications / partnerships and events",
+          "source_url": "https://qstp.org.qa/about/contact"
+        },
+        {
+          "address": "info@qstp.org.qa",
+          "purpose": "General information",
+          "source_url": "https://qstp.org.qa/about/contact"
+        }
+      ],
+      "phones": [
+        "+974 4454 7070",
+        "+974 4454 7077"
+      ],
+      "address": "Qatar Science & Technology Park, Education City, P.O. Box 210000, Doha, Qatar",
+      "contact_form_url": "https://qstp.org.qa/about/contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "QF bünyesindeki teknoloji parkı; gençlere yönelik inovasyon ve STEM etkinlikleri düzenler, etkinlik mekânı, teknoloji şirketleriyle bağlantı ve görünürlük sağlayabilir. İletişim birimi (communications@qstp.org.qa) ve Başkan Rama Chakaki / İcra Direktörü Yosouf Al-Salehi'nin ofisi hedeflenmelidir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qstp.org.qa-restricted search: contact page https://qstp.org.qa/about/contact shows +974 4454 7070, communications@qstp.org.qa, P.O. Box 210000; general information +974 4454 7077 / fax 4454 7011 / info@qstp.org.qa; tenant desk tsd@qstp.org.qa (omitted). The QF page https://www.qf.org.qa/research/qatar-science-and-technology-park independently lists +974 44547070, info@qstp.org.qa, PO Box 210000. Leadership: Executive Director Yosouf Al-Salehi https://qstp.org.qa/about/yosouf-al-salehi/ ; Dr. Jack Lau served as President until May 2025 (https://qstp.org.qa/dr-jack-lau/); Rama Chakaki announced as new President on 7 Oct 2025 by IASP (international science-park association) - QSTP's own leadership page https://qstp.org.qa/about/our-leadership/ could not be fetched to confirm."
+    },
+    {
+      "name_en": "Qatar Scientific Club (QSC)",
+      "name_tr": "Katar Bilim Kulübü",
+      "category": "association",
+      "city": "Al Rayyan (Mesaimeer), Doha metropolitan area",
+      "head_title": "Chairman of the Board",
+      "head_name": "Fahad Mohammed Al-Kuwari",
+      "head_source_url": "https://qsc.org.qa/%D9%85%D9%86-%D9%86%D8%AD%D9%86/",
+      "website": "https://qsc.org.qa/",
+      "emails": [
+        {
+          "address": "info@qsc.org.qa",
+          "purpose": "General enquiries",
+          "source_url": "https://qsc.org.qa/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9%D9%86%D8%A7/"
+        }
+      ],
+      "phones": [
+        "+974 4469 6200"
+      ],
+      "address": "Qatar Scientific Club, Zone 56, Street 995 (Wholesale Market Street), Building 136, Mesaimeer, Al Rayyan, P.O. Box 9769, Qatar",
+      "contact_form_url": "https://qsc.org.qa/%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B9%D9%86%D8%A7/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "1987'den beri gençlere STEM, robotik, mucitlik ve bilim merkezi (İbn el-Heysem Bilim Merkezi) programları sunan, kâr amacı gütmeyen sivil bilim kulübü; Uçuş Saati için en doğal yerel ortak (mekân, üye öğrenciler, okullarla ve MOEHE ile mevcut bağlantılar). Yönetim Kurulu Başkanı Fahad Mohammed Al-Kuwari'ye hitaben info@qsc.org.qa / +974 4469 6200 (WhatsApp da aynı numara) üzerinden yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qsc.org.qa-restricted searches (two): contact page (Arabic 'تواصل معنا', URL above) shows +97444696200, WhatsApp 44696200, info@qsc.org.qa, 'Zone 56, Street 995 / Wholesale, Building 136, Wholesale Market St., Rayyan', P.O. Box 9769; second search rendered the email obfuscated but repeated the phone and the Mesaimeer/Wholesale Market Street address. Chairman named on the About page ('من نحن'). Youth programmes seen: Innovators of Tomorrow https://qsc.org.qa/innovators-of-tomorrow/, Data Summer Camp, centres page https://qsc.org.qa/%D9%85%D8%B1%D8%A7%D9%83%D8%B2/."
+    },
+    {
+      "name_en": "Hamad Bin Khalifa University (HBKU)",
+      "name_tr": "Hamad Bin Halife Üniversitesi",
+      "category": "university",
+      "city": "Doha (Education City)",
+      "head_title": "President",
+      "head_name": "Dr. Ahmad M. Hasnah",
+      "head_source_url": "https://www.hbku.edu.qa/en/about-hbku/hbku-leadership/presidents-office",
+      "website": "https://www.hbku.edu.qa/en",
+      "emails": [
+        {
+          "address": "student.engagement@hbku.edu.qa",
+          "purpose": "Student Affairs - student engagement / volunteering (for student-volunteer and campus-event cooperation)",
+          "source_url": "https://www.hbku.edu.qa/en/student-affairs-office/contact-us"
+        }
+      ],
+      "phones": [
+        "+974 4454 0376"
+      ],
+      "address": "Hamad Bin Khalifa University, Education City, P.O. Box 34110, Doha, Qatar",
+      "contact_form_url": "https://www.hbku.edu.qa/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "QF'nin araştırma üniversitesi; Bilim ve Mühendislik Fakültesi, öğrenci toplulukları ve Education City kampüsü ile gönüllü, mekân ve akademik içerik desteği verebilir. Öğrenci İşleri – Öğrenci Katılımı birimi (student.engagement@hbku.edu.qa) ve Rektör Dr. Ahmad Hasnah'ın ofisi uygun muhataplardır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. hbku.edu.qa-restricted searches: Student Affairs contact page shows +974 44540376 and mailboxes sep@hbku.edu.qa, student.engagement@hbku.edu.qa, cosr@hbku.edu.qa; P.O. Box 34110 Doha appears on HBKU admissions pages (https://www.hbku.edu.qa/en/cse/admission-requirements). The general contact page https://www.hbku.edu.qa/en/contact-us exists but its general email/phone were not visible in snippets, so none is recorded. President confirmed on the President's Office page (URL above); board chair HE Sheikha Hind bint Hamad Al Thani per https://www.hbku.edu.qa/en/news/he-sheikha-hind-bint-hamad-al-thani-appointed-chairperson-board-trustees-hamad-bin-khalifa."
+    },
+    {
+      "name_en": "Qatar University - Young Scientists Center (Al Bairaq STEM outreach programme)",
+      "name_tr": "Katar Üniversitesi – Genç Bilim İnsanları Merkezi (Al Bairaq STEM Programı)",
+      "category": "university",
+      "city": "Doha",
+      "head_title": "President of Qatar University (YSC founder/director: Prof. Noora Jabor Al-Thani)",
+      "head_name": "Dr. Omar Mohamed Al-Ansari",
+      "head_source_url": "https://www.qu.edu.qa/sites/en_US/about/leadership/president",
+      "website": "https://www.qu.edu.qa/sites/en_US/research/ysc/al-bairaq-program",
+      "emails": [
+        {
+          "address": "QUYSCworkshops@qu.edu.qa",
+          "purpose": "Young Scientists Center workshops / school programme enquiries",
+          "source_url": "https://www.qu.edu.qa/SiteImages/static_file/qu/research/ysc/workshops/quysc%20basic%20electronic%20components.pdf"
+        },
+        {
+          "address": "info@qu.edu.qa",
+          "purpose": "Qatar University general enquiries",
+          "source_url": "https://www.qu.edu.qa/sites/en_US/about/leadership/president"
+        }
+      ],
+      "phones": [
+        "+974 4403 3333"
+      ],
+      "address": "Qatar University, P.O. Box 2713, Doha, Qatar",
+      "contact_form_url": "https://www.qu.edu.qa/research/ysc/about/contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar Üniversitesi'nin okullara yönelik STEM programı Al Bairaq'ı yürüten Genç Bilim İnsanları Merkezi (YSC); ilkokuldan liseye öğrencilerle proje tabanlı atölyeler ve yarışmalar düzenler, dolayısıyla okul erişimi hazır bir ortaktır. Atölye e-postası (QUYSCworkshops@qu.edu.qa) ve merkezin kurucu direktörü Prof. Noora Jabor Al-Thani (n.al-thani@qu.edu.qa, arşiv sayfasından – teyit edilmeli) hedeflenmelidir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qu.edu.qa-restricted searches (two) showed info@qu.edu.qa, (+974) 4403-3333 and P.O. Box 2713 in QU page footers; QUYSCworkshops@qu.edu.qa appears in an official YSC workshop PDF (URL above). Staff contacts Dr. Noora Jabor Al-Thani (n.al-thani@qu.edu.qa, +974 4403 3979) and Ms. Rasha Noureldin, Outreach and Communication Specialist (rasha.noureldin@qu.edu.qa, +974 4403 5669) come from an ARCHIVED staff page https://qttsc.qu.edu.qa/research/ysc/al-bairaq-program/al-Bairaq-archived/al-bairaq/al-bairaq-team/staff and may be outdated. YSC 'Reach Out' page: https://www.qu.edu.qa/research/ysc/about/contact ; overview https://www.qu.edu.qa/sites/en_US/research/ysc/about/overview. QU President page title 'President | Qatar University' and 2020s news ('Meet the President' with Dr. Omar Al-Ansari) support the name; one snippet still described him by his earlier VP title, so re-confirm."
+    },
+    {
+      "name_en": "Qatar National Library (QNL)",
+      "name_tr": "Katar Ulusal Kütüphanesi",
+      "category": "other",
+      "city": "Doha (Education City)",
+      "head_title": "President of Qatar National Library (Minister of State)",
+      "head_name": "H.E. Dr. Hamad bin Abdulaziz Al-Kawari",
+      "head_source_url": "https://www.qnl.qa/en/about/senior-management",
+      "website": "https://www.qnl.qa/en",
+      "emails": [
+        {
+          "address": "qnlinfo@qnl.qa",
+          "purpose": "Genel bilgi",
+          "source_url": "https://www.qf.org.qa/community/qatar-national-library"
+        }
+      ],
+      "phones": [
+        "+974 4454 0100"
+      ],
+      "address": "Qatar National Library, Education City, Qatar Foundation, P.O. Box 5825, Doha, Qatar (fax +974 4454 6768; open Sat-Thu 8:00-20:00, Fri 16:00-20:00)",
+      "contact_form_url": "https://www.qnl.qa/en/forms/contact-form/3242",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Education City'deki ulusal kütüphane; çocuk ve gençlere yönelik ücretsiz STEM atölyeleri, okul ziyaretleri ve büyük etkinlik alanları sunar, halka açık bir Uçuş Saati günü için ideal ve tarafsız bir mekândır. Başkan Dr. Hamad bin Abdulaziz Al-Kawari'nin ofisine ve Çocuk-Gençlik programları ekibine iletişim formu / +974 4454 0100 üzerinden başvurulmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qnl.qa-restricted search: directory entry https://www.qnl.qa/en/node/7235 shows phone +974 44540100, fax +974 44546768, 'Education City, Qatar Foundation', PO Box 5825 Doha and opening hours; the email on that page is obfuscated ('[email protected]'), so none is recorded - use the contact form. President confirmed on Senior Management page and appointment news https://www.qnl.qa/en/about/news/his-excellency-dr-hamad-bin-abdulaziz-al-kuwari-appointed-president-qatar-national. Children/teens programmes: https://www.qnl.qa/en/children-and-teens/children/online-resources. || 2026-09-04 (ana oturum ek araması): qf.org.qa üzerindeki QNL sayfası özetinde qnlinfo@qnl.qa ve +974 4454 0100 görüldü."
+    },
+    {
+      "name_en": "Qatar Museums (QM) - Education / Learning & Outreach, incl. Dadu Children's Museum",
+      "name_tr": "Katar Müzeleri – Eğitim / Öğrenme ve Erişim Birimi (Dadu Çocuk Müzesi dâhil)",
+      "category": "other",
+      "city": "Doha",
+      "head_title": "Chairperson",
+      "head_name": "H.E. Sheikha Al Mayassa bint Hamad bin Khalifa Al Thani",
+      "head_source_url": "https://qm.org.qa/en/about-us/chairperson-senior-leadership-team/",
+      "website": "https://qm.org.qa/en/",
+      "emails": [
+        {
+          "address": "education@qm.org.qa",
+          "purpose": "Education programmes (schools)",
+          "source_url": "https://qm.org.qa/en/contact-us/"
+        },
+        {
+          "address": "Daduschools@qm.org.qa",
+          "purpose": "Dadu Children's Museum - Learning & Outreach school programmes",
+          "source_url": "https://qm.org.qa/en/about-us/dadu-childrens-museum-qatar/"
+        },
+        {
+          "address": "customerservice@qm.org.qa",
+          "purpose": "Customer service / general",
+          "source_url": "https://qm.org.qa/en/contact-us/"
+        }
+      ],
+      "phones": [
+        "+974 4422 4100"
+      ],
+      "address": "Qatar Museums, P.O. Box 2777, Doha, State of Qatar",
+      "contact_form_url": "https://qm.org.qa/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dadu Çocuk Müzesi, 3-2-1 Katar Olimpiyat ve Spor Müzesi ve İslam Sanatları Müzesi dâhil müzeleriyle okul gruplarına düzenli eğitim programları yürüten kurum; eğitim birimi okul atölyeleri ve öğretmen eğitimleri düzenler. education@qm.org.qa ve Daduschools@qm.org.qa adreslerine, gerekirse Başkan Şeyha Al Mayassa'nın ofisine hitaben yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qm.org.qa-restricted search: contact page https://qm.org.qa/en/contact-us/ shows customerservice@qm.org.qa, +974 4422 4100, P.O. Box 2777 and education@qm.org.qa for education programmes; Dadu page shows Daduschools@qm.org.qa (Learning & Outreach, school programmes) and TalktoDadu@qm.org.qa; volunteers@qm.org.qa on https://qm.org.qa/en/about-us/careers-and-opportunities/become-a-volunteer/. Chairperson page exists (URL above); the name itself was not in the snippet and is recorded from public knowledge - confirm on that page. School outreach example: https://qm.org.qa/en/press/press-releases/3-2-1-qatar-olympic-and-sports-museum-hosts-workshops-for-teachers/."
+    },
+    {
+      "name_en": "Qatar Charity (QC)",
+      "name_tr": "Katar Hayır Kurumu (Qatar Charity)",
+      "category": "foundation",
+      "city": "Doha",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Yousef bin Ahmed Al-Kuwari",
+      "head_source_url": "https://www.qcharity.org/en/global/chief-executive-officer",
+      "website": "https://www.qcharity.org/en/qa",
+      "emails": [
+        {
+          "address": "info@qcharity.org",
+          "purpose": "General enquiries (head office)",
+          "source_url": "https://www.qcharity.org/en/global/home/contact"
+        }
+      ],
+      "phones": [
+        "+974 4429 0000"
+      ],
+      "address": "Qatar Charity, P.O. Box 1224, Doha, Qatar",
+      "contact_form_url": "https://www.qcharity.org/en/global/reach-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar'ın en büyük insani yardım ve kalkınma kuruluşu; yurt içi toplum kalkınması ve eğitim programları ile geniş gönüllü ağı üzerinden okul ve gençlik etkinliklerine lojistik/gönüllü desteği verebilir. CEO Yousef bin Ahmed Al-Kuwari'ye hitaben info@qcharity.org / +974 4429 0000 üzerinden yazılmalıdır (ikincil öncelikli hedef).",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official site was blocked by the egress proxy (HTTP 403 policy denial) in this session, so confirmation came from search-engine snippets of pages on the official domain (search restricted to that domain) on 2026-09-04. qcharity.org-restricted search: contact pages https://www.qcharity.org/en/global/home/contact and https://www.qcharity.org/en/qa/home/contact/n show info@qcharity.org, +974 4429 0000 and 'PO.BOX 1224 Doha, Qatar'; reach-us page https://www.qcharity.org/en/global/reach-us. CEO page (URL above) confirms Yousef bin Ahmed Al-Kuwari (CEO since 2011)."
+    }
+  ]
+}

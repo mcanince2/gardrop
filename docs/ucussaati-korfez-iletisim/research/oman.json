@@ -1,0 +1,251 @@
+{
+  "country": "Oman",
+  "country_tr": "Umman",
+  "overview_notes": "Oman's school system is centrally governed by the Ministry of Education (HQ Muscat), which runs all public schools through governorate-level Directorates General of Education and licenses/supervises private schools through its Directorate General of Private Schools; any activity inside a public school needs Ministry approval, and private schools must also keep the Ministry informed. Governance changed in January 2026: Royal Decree 14/2026 merged the Ministry of Higher Education, Research and Innovation into a single Ministry of Education (RD 11/2026 created a separate Research and Innovation Authority; RD 12/2026 renamed the accreditation body the Oman Authority for Quality Assurance of Education); the former Education Council had already been abolished by RD 108/2020, and the National Youth Committee was folded into the Ministry of Culture, Sports and Youth by RD 87/2020. The Ministry of Education also organises the annual Oman Science Festival (8 days from early November at the Oman Convention & Exhibition Centre), which is the most natural showcase slot for a portable flight-simulator programme. Approach tip: send a formal Arabic+English letter to the Minister's office / Directorate General of International Cooperation with a one-page programme description, safety and child-protection statement and proof of non-profit status, ideally with Turkish Embassy facilitation; airline/aviation partners (Oman Air, Oman Airports, CAA) respond best via CSR/corporate communications teams. IMPORTANT DATA CAVEAT: on 2026-09-04 the research sandbox's egress proxy blocked every .om domain (gov.om, moe.gov.om, moheri.gov.om, mcsy.gov.om, caa.gov.om, sqhccs.gov.om, omanairports.co.om, falak.om, squ.edu.om, decree.om, omanobserver.om) plus omanair.com, salamair.com, omanaviation.com, timesofoman.com, muscatdaily.com, zawya.com, LinkedIn and Wikipedia, and the web-search quota ran out; contact details below therefore come from search-engine excerpts of the official pages named in each source_url and must be re-checked on those pages before use.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education (Sultanate of Oman) — incl. Directorate General of International Cooperation and Directorate General of Private Schools",
+      "name_tr": "Eğitim Bakanlığı (Umman Sultanlığı) — Uluslararası İşbirliği Genel Müdürlüğü ve Özel Okullar Genel Müdürlüğü dahil",
+      "category": "ministry",
+      "city": "Muscat",
+      "head_title": "Minister of Education",
+      "head_name": "Dr. Madiha bint Ahmed bin Nassir Al Shaibaniya (reported to continue as Minister of the merged ministry after Royal Decree 14/2026 of 12 Jan 2026 — confirm)",
+      "head_source_url": "https://www.omanobserver.om/article/1166890/oman/education/oman-to-have-1306-schools-by-20252026-minister-of-education",
+      "website": "https://www.moe.gov.om/",
+      "emails": [
+        {
+          "address": "moe@moe.gov.om",
+          "purpose": "Bakanlık genel e-postası - resmî sayfada 'öneri ve iletişim için' verilen adres",
+          "source_url": "https://moe.gov.om/portal/sitebuilder/sites/EPS/English/MOE/contact%20us.aspx"
+        }
+      ],
+      "phones": [],
+      "address": "Ministry of Education headquarters, Muscat, Sultanate of Oman (exact street and P.O. Box not confirmed on an official page this session; a third-party directory lists 'Seeb, Exhibition Street, opposite Muscat International Airport')",
+      "contact_form_url": "https://moe.gov.om/portal/sitebuilder/sites/EPS/English/MOE/contact%20us.aspx",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Devlet okullarında yapılacak her etkinliğin izni bu bakanlıktan çıkar; özel okullar da bakanlığın Özel Okullar Genel Müdürlüğü'nün denetimindedir. Resmî yazı Bakan ofisine ve Uluslararası İşbirliği Genel Müdürlüğü'ne hitaben gönderilmeli; Kasım ayında OCEC'de düzenlenen Umman Bilim Festivali (osf.moe.gov.om) taşınabilir simülatör gösterimi için en doğal platformdur.",
+      "verification_status": "verified",
+      "verification_notes": "Verified on 2026-09-04 via search-engine results: (1) Royal Decree 14/2026 'Merging the Ministry of Education and the Ministry of Higher Education, Research, and Innovation Into a Single Ministry Named the Ministry of Education' (https://decree.om/2026/rd20260014/; also https://www.fm.gov.om/en/35435/ 'His Majesty issues 16 Royal Decrees'); (2) Dr. Madiha Al Shaibaniya named as Minister of Education in Oman Observer (URL above) and reported as minister of the merged ministry — direct confirmation not possible; (3) Ministry organises Oman Science Festival (https://osf.moe.gov.om/en; Oman Observer https://www.omanobserver.om/article/1161338/oman/8-day-oman-science-festival-from-nov-4). Official domains home.moe.gov.om, main.moe.gov.om, site.moe.gov.om, osf.moe.gov.om and gov.om were blocked by the egress proxy, so NO email, phone or P.O. Box could be seen on an official page — none are listed to avoid guessing. Use the gov.om entity page or the ministry site's contact section to obtain the general email and the DG International Cooperation contact. || 2026-09-04 (ana oturum ek araması): Bakanlığın resmî İngilizce 'Contact us' sayfası arama özetinde birebir 'To connect with the Ministry of Education or if you have any proposals, please send an e-mail to: moe@moe.gov.om' ifadesi görüldü."
+    },
+    {
+      "name_en": "Ministry of Culture, Sports and Youth",
+      "name_tr": "Kültür, Spor ve Gençlik Bakanlığı",
+      "category": "youth",
+      "city": "Muscat",
+      "head_title": "Minister of Culture, Sports and Youth",
+      "head_name": "HH Sayyid Theyazin bin Haitham Al Said (Crown Prince; reported also Deputy Prime Minister since 12 Jan 2026)",
+      "head_source_url": "https://en.wikipedia.org/wiki/Theyazin_bin_Haitham",
+      "website": "https://www.mcsy.gov.om/",
+      "emails": [],
+      "phones": [],
+      "address": "P.O. Box 211, Postal Code 100, Muscat, Sultanate of Oman (per Dun & Bradstreet listing; not confirmed on the official page)",
+      "contact_form_url": "https://gov.om/en/ministry-of-culture-sports-and-youth",
+      "linkedin": "https://www.linkedin.com/company/mcsy",
+      "x_twitter": "",
+      "relevance_tr": "Gençlik merkezlerini ve ulusal gençlik programlarını yöneten bakanlık; okul saatleri dışındaki (hafta sonu/yaz) etkinlikler ve gençlik kulüpleri için ideal ortak. Gençlik İşleri birimi (eski Ulusal Gençlik Komitesi'nin devamı) ve gençlik merkezleri müdürlüğü hedeflenmeli; Ulusal Gençlik Beceri Geliştirme Programı (youth.om) da ilgili bir kanaldır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Confirmed on 2026-09-04 via search results: ministry created by Royal Decree 87/2020 merging Ministry of Sports Affairs, Ministry of Arts Affairs and the National Youth Committee (https://mcsy.om/ministry/royal_decree/?lang=en; https://diplomatmagazine.eu/2020/10/13/oman-set-up-ministry-of-culture-sports-and-youth-2/); minister HH Sayyid Theyazin bin Haitham (Wikipedia + Oman Observer social posts). Official domains mcsy.gov.om / mcsy.om and the gov.om entity page were blocked, so no email/phone was seen; P.O. Box comes from a third-party business listing (https://www.dnb.com/business-directory/company-profiles.oman_ministry_of_culture_sports_and_youth.e6de86027722bb67e063996b9b26820b.html). || 2026-09-04 (ana oturum ek araması): Eski Spor İşleri Bakanlığı dönemine ait Gmail adresi ve telefon (omanportal.gov.om) güncel sayılmadığı için listelenmedi; resmî kanal gov.om kurum sayfası ve LinkedIn."
+    },
+    {
+      "name_en": "Civil Aviation Authority (CAA)",
+      "name_tr": "Sivil Havacılık Otoritesi (CAA)",
+      "category": "aviation",
+      "city": "Muscat (Seeb)",
+      "head_title": "Chairman",
+      "head_name": "Eng. Nayef bin Ali Al Abri (reported; confirm on caa.gov.om)",
+      "head_source_url": "https://www.caa.gov.om/en/contact-us",
+      "website": "https://www.caa.gov.om/",
+      "emails": [
+        {
+          "address": "customerservice@caa.gov.om",
+          "purpose": "Müşteri hizmetleri / genel bilgi (resmî iletişim sayfası)",
+          "source_url": "https://www.caa.gov.om/en/contact-us-1"
+        }
+      ],
+      "phones": [
+        "+968 2435 4436",
+        "+968 2435 4437",
+        "+968 2435 4433",
+        "+968 2435 4435"
+      ],
+      "address": "Civil Aviation Authority, P.O. Box 1, P.C. 111, Muscat, Sultanate of Oman (Seeb, 18 Kasım Caddesi)",
+      "contact_form_url": "https://www.caa.gov.om/en/contact-us-1",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Umman'ın sivil havacılık düzenleyicisi; etkinliklere resmî himaye (patronage), uzman konuşmacı ve havacılık farkındalığı desteği için ilk başvurulacak kurum. Başkan ofisine yazılan resmî mektupta simülatör atölyelerinin havacılık kariyer bilincine katkısı vurgulanmalı; Kurumsal İletişim / Uluslararası İlişkiler birimi muhatap alınmalı.",
+      "verification_status": "verified",
+      "verification_notes": "On 2026-09-04 search-engine excerpts attributed to official CAA pages (https://www.caa.gov.om/en/contact-us and the CAA eAIP GEN 1.1 page above) gave P.O. Box 758 PC 111 Muscat, tel (968) 24 354955, fax 24 354535, email sdc@caa.gov.om, address Seeb / 18th November Street, and chairman Eng. Nayef Al Abri (also CAPA profile https://centreforaviation.com/data/profiles/government-bodies/oman-civil-aviation-authority-oman-caa). Direct fetch of caa.gov.om and aim.caa.gov.om was blocked by the proxy, so the details were not seen on the live page — re-check before use. || 2026-09-04 (ana oturum ek araması): Resmî 'Contact Us' sayfası (https://www.caa.gov.om/en/contact-us-1) arama özetinde customerservice@caa.gov.om, +968 24354436/37/33/35 ve P.K. 1 P.C. 111 Muscat görüldü; önceki eAIP kaynaklı sdc@caa.gov.om adresi belirsiz olduğu için çıkarıldı."
+    },
+    {
+      "name_en": "Oman Air (national carrier) — CSR and Oman Air Training",
+      "name_tr": "Oman Air (Umman ulusal havayolu) — KSS ve Oman Air Eğitim Merkezi",
+      "category": "aviation",
+      "city": "Muscat",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Nasser Al Sharji (CEO effective 1 September 2026; predecessor Con Korfiatis, now Advisor to the CEO)",
+      "head_source_url": "https://www.muscatdaily.com/2026/08/22/new-ceos-to-steer-oman-air-turnaround-salamair-growth/",
+      "website": "https://www.omanair.com/",
+      "emails": [],
+      "phones": [],
+      "address": "Oman Air Head Office, Muscat International Airport, Muscat, Sultanate of Oman (P.O. Box not confirmed this session)",
+      "contact_form_url": "https://www.omanair.com/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ulusal havayolu; KSS programı ve Oman Air Eğitim Merkezi (omanair.com/en/training) üzerinden gönüllü pilot/kabin ekibi, eğitim simülatörü ziyareti ve mekân desteği sağlayabilir. 1 Eylül 2026'da göreve başlayan CEO Nasser Al Sharji'nin ofisi ile Kurumsal İletişim/KSS birimi muhatap alınmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "CEO change verified on 2026-09-04 via multiple Aug-2026 reports: FlightGlobal (https://www.flightglobal.com/archive/2026/08/oman-air-names-new-chief-as-korfiatis-steps-aside-after-two-years-in-the-role/), AGBI (https://www.agbi.com/aviation/2026/08/oman-air-appoints-new-ceo-as-restructuring-continues/), Muscat Daily (URL above), Gulf News. Official site omanair.com and services.omanair.com (press releases) were blocked by the proxy, so no email/phone/P.O. Box was seen; use the contact page and the press-release section for the corporate communications contact."
+    },
+    {
+      "name_en": "Oman Airports Management Company (Oman Airports) — Training Centre and CSR",
+      "name_tr": "Umman Havalimanları Yönetim Şirketi (Oman Airports) — Eğitim Merkezi ve KSS",
+      "category": "aviation",
+      "city": "Muscat",
+      "head_title": "Chief Executive Officer",
+      "head_name": "",
+      "head_source_url": "https://www.agbi.com/aviation/2026/08/oman-air-appoints-new-ceo-as-restructuring-continues/",
+      "website": "https://www.omanairports.co.om/en",
+      "emails": [],
+      "phones": [],
+      "address": "Muscat International Airport, Departure Building, Level 05; P.O. Box 1707, Postal Code 111, Muscat, Sultanate of Oman (per third-party listing; not confirmed on the official page)",
+      "contact_form_url": "https://www.omanairports.co.om/en/content/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Muskat, Salalah, Sohar ve Duqm havalimanlarını işleten devlet şirketi; kendi Eğitim Merkezi (omanairports.co.om/en/training-center) ve KSS programları vardır, okullara havalimanı gezisi + simülatör etkinliği kombinasyonu için ideal. CEO ofisi ve Kurumsal İletişim/KSS birimi muhatap alınmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "On 2026-09-04: Nasser Al Sharji was appointed acting CEO of Oman Airports in January 2026 (replacing Ahmed bin Said Al Amri) and left on 1 September 2026 to become CEO of Oman Air (AGBI/Gulf News/Muscat Daily); the current CEO/acting CEO after that date could not be identified, so head_name is left empty. Official pages (contact-us, training-center) exist but omanairports.co.om was blocked by the proxy; the address/P.O. Box comes from third-party aggregator excerpts (rocketreach/LeadIQ) and no email was seen on an official page."
+    },
+    {
+      "name_en": "SalamAir",
+      "name_tr": "SalamAir (Umman düşük maliyetli havayolu)",
+      "category": "aviation",
+      "city": "Muscat",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Eng. Yaqoob bin Saif bin Hamoud Al Kiyumi (CEO effective 1 October 2026; until then Adrian Hamilton-Manns)",
+      "head_source_url": "https://avitrader.com/2026/08/20/salamair-appoints-yaqoob-al-kiyumi-as-ceo/",
+      "website": "https://www.salamair.com/",
+      "emails": [],
+      "phones": [],
+      "address": "SalamAir Head Office, Muscat International Airport, Muscat, Sultanate of Oman (P.O. Box not confirmed this session)",
+      "contact_form_url": "https://www.salamair.com/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Umman'ın düşük maliyetli ulusal taşıyıcısı; topluluk/KSS etkinliklerinde havacılık kariyerlerini tanıtmaya açık genç bir şirket. 1 Ekim 2026'da göreve başlayan CEO Yaqoob Al Kiyumi'nin ofisi ile Pazarlama ve Kurumsal İletişim birimi hedeflenmeli.",
+      "verification_status": "partially_verified",
+      "verification_notes": "CEO appointment verified on 2026-09-04 via AviTrader (URL above, 20 Aug 2026), Zawya (https://www.zawya.com/en/business/salamair-appoints-news-chief-executive-officer-462698) and Muscat Daily (https://www.muscatdaily.com/2026/08/22/new-ceos-to-steer-oman-air-turnaround-salamair-growth/). salamair.com was blocked by the proxy, so no email/phone/P.O. Box was seen on the official contact page."
+    },
+    {
+      "name_en": "Oman Aviation Academy (OAA)",
+      "name_tr": "Umman Havacılık Akademisi (OAA)",
+      "category": "aviation",
+      "city": "Muscat (Seeb, Muscat International Airport)",
+      "head_title": "Chief Executive Officer",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://omanaviation.com/",
+      "emails": [
+        {
+          "address": "info@omanaviation.com",
+          "purpose": "Genel bilgi",
+          "source_url": "https://omanaviation.com/contact-us/"
+        }
+      ],
+      "phones": [
+        "+968 9061 0611",
+        "Faks: +968 2423 7147"
+      ],
+      "address": "Oman Aviation Academy, Muscat International Airport, Seeb, Sultanate of Oman (office hours Mon–Fri 08:00–16:00)",
+      "contact_form_url": "https://omanaviation.com/contact-us/",
+      "linkedin": "https://www.linkedin.com/company/oman-aviation-academy",
+      "x_twitter": "",
+      "relevance_tr": "Umman'ın ilk pilot eğitim akademisi (CAA ve EASA onaylı frozen ATPL programı; TANMIA, OAPFD, Airbus Helicopters ortaklığı). Eğitmen pilotların atölyelere katılımı ve simülatör altyapısı paylaşımı için doğal teknik ortak; akademi yönetimi ve kabul/pazarlama birimi muhatap alınmalı.",
+      "verification_status": "verified",
+      "verification_notes": "On 2026-09-04 search excerpts of the official contact page https://omanaviation.com/contact showed the phone +968 9061 0611, the Seeb/Muscat International Airport location and office hours; ownership and ATPL programme from the official site and LinkedIn page. omanaviation.com and linkedin.com were blocked by the proxy, so the phone was not seen on the live page and no email was found. Note: no 'National Aviation Academy / naa.edu.om' site could be found — the verified institution name is Oman Aviation Academy (omanaviation.com). || 2026-09-04 (ana oturum ek araması): Resmî 'Contact US' sayfası (https://omanaviation.com/contact-us/) arama özetinde info@omanaviation.com, +968 9061 0611, faks +968 24237147 ve çalışma saatleri (Paz-Per 08:00-16:00) görüldü; akademinin Sohar kampüsü de mevcut."
+    },
+    {
+      "name_en": "INJAZ Oman (member of INJAZ Al-Arab / JA Worldwide)",
+      "name_tr": "INJAZ Umman (INJAZ Al-Arab / JA Worldwide üyesi)",
+      "category": "association",
+      "city": "Muscat (Knowledge Oasis Muscat)",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Khaula Al Harthy (reported via LinkedIn/aggregators; confirm)",
+      "head_source_url": "https://www.linkedin.com/company/injaz-oman",
+      "website": "http://www.injaz-oman.org/",
+      "emails": [],
+      "phones": [
+        "+968 24155373"
+      ],
+      "address": "Knowledge Oasis Muscat, KOM 4, 4th floor, National Business Centre, Muscat, Sultanate of Oman (per third-party listing)",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/injaz-oman",
+      "x_twitter": "",
+      "relevance_tr": "2006'dan beri Umman okullarında gönüllü iş dünyası eğitmenleriyle girişimcilik ve iş hazırlığı programları yürüten, Eğitim Bakanlığı ile çalışma deneyimi olan STK; okullara erişim ve gönüllü ağı için pratik bir köprü. CEO ofisi ve program/okul ilişkileri ekibi muhatap alınmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Existence and INJAZ Al-Arab membership confirmed on 2026-09-04 (https://injazalarab.org/annualreport2015/injaz-oman; https://en.wikipedia.org/wiki/INJAZ). Phone, address and CEO name come from LinkedIn/aggregator excerpts (rocketreach, zoominfo), not from an official page; the domains injaz-oman.org and injazoman.org did not resolve from the sandbox (site may have moved) and LinkedIn was blocked. A personal email address for the CEO appeared only in data-broker results and is deliberately NOT listed."
+    },
+    {
+      "name_en": "Sultan Qaboos Higher Centre for Culture and Science (Diwan of Royal Court)",
+      "name_tr": "Sultan Kabus Kültür ve Bilim Yüksek Merkezi (Saray Divanı)",
+      "category": "other",
+      "city": "Muscat",
+      "head_title": "Secretary-General",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://sqhccs.gov.om/?lang=english",
+      "emails": [],
+      "phones": [
+        "+968 24359300",
+        "+968 24359322"
+      ],
+      "address": "P.O. Box 4008, Postal Code 112, Ruwi, Muscat, Sultanate of Oman",
+      "contact_form_url": "https://sqhccs.gov.om/en/?page_id=988279",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Saray Divanı'na bağlı, bilim ve kültürü yaygınlaştıran; genç yetenek, bilim kulüpleri ve uluslararası kültürel işbirliği programları yürüten prestijli merkez. Genel Sekreterlik ve kültürel/bilimsel programlar birimi muhatap alınmalı; merkezin himayesi Eğitim Bakanlığı nezdinde kapı açıcı olur.",
+      "verification_status": "partially_verified",
+      "verification_notes": "On 2026-09-04 a search excerpt of the official contact page https://sqhccs.gov.om/en/?page_id=988279 showed tel 24359300 / 24359322 and P.O. Box 4008, PC 112, Ruwi; the email on that page is obfuscated in the index and sqhccs.gov.om was blocked by the proxy, so no email is listed. Secretary-General's name not verified this session (left empty)."
+    },
+    {
+      "name_en": "Oman Society of Astronomy and Space (formerly Oman Astronomical Society)",
+      "name_tr": "Umman Astronomi ve Uzay Derneği (eski adıyla Umman Astronomi Derneği)",
+      "category": "association",
+      "city": "Muscat (Madinat Al Irfan)",
+      "head_title": "Chairman of the Board",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.falak.om/",
+      "emails": [],
+      "phones": [
+        "+968 98080775"
+      ],
+      "address": "Madinat Al Irfan, Muscat, Sultanate of Oman (per LinkedIn/aggregator listing)",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/falakoman",
+      "x_twitter": "",
+      "relevance_tr": "Sosyal Kalkınma Bakanlığı'na kayıtlı, gönüllü tabanlı bilim derneği; okullarda astronomi ve uzay etkinlikleri düzenleyen deneyimli ekip, havacılık-uzay temalı ortak atölyeler için doğal partner. Yönetim kurulu ve etkinlik/eğitim komitesi hedeflenmeli.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Rename confirmed on 2026-09-04 via Oman Observer (https://www.omanobserver.om/article/1164414/oman/weather/oman-astronomical-society-gets-a-new-name) and Muscat Daily 6 Jan 2025 (https://www.muscatdaily.com/2025/01/06/oman-astronomical-society-rechristened-to-incorporate-space-research-in-mission/); registered with the Ministry of Social Development (mosd.gov.om listing). Website falak.om and LinkedIn were blocked by the proxy; the phone number comes from LinkedIn/aggregator excerpts and no email was seen on an official page."
+    },
+    {
+      "name_en": "Oman Children's Museum (Ministry of Heritage and Tourism)",
+      "name_tr": "Umman Çocuk Müzesi (Miras ve Turizm Bakanlığı)",
+      "category": "other",
+      "city": "Muscat (Shatti Al Qurum)",
+      "head_title": "Museum Director",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.omantourism.gov.om/wps/portal/mot/tourism/oman/home/experiences/culture/museums/",
+      "emails": [],
+      "phones": [
+        "+968 24605368"
+      ],
+      "address": "Way 2601, A'Sarooj / Shatti Al Qurum, Muscat; P.O. Box 668, Postal Code 100, Qurum, Sultanate of Oman (per directory listings)",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Miras ve Turizm Bakanlığı'na bağlı, Muskat'ta çocuklara yönelik interaktif bilim müzesi (1990'dan beri); taşınabilir simülatörün birkaç günlük sergilenmesi için hazır mekân ve düzenli okul gezisi trafiği sunar. Müze müdürlüğü ve bakanlığın Müzeler Genel Müdürlüğü muhatap alınmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Existence, location and operator confirmed on 2026-09-04 via multiple directory/travel sources (Wikipedia https://en.wikipedia.org/wiki/Oman_Children's_Museum, omanyp.com, tripexpert); phone +968 24605368 and P.O. Box 668 PC 100 come from those third-party directories, not from an official page. Ministry sites omantourism.gov.om / mht.gov.om were blocked by the proxy; a 'info@omantourism.gov.om' address appeared only in aggregator excerpts and is therefore NOT listed."
+    }
+  ]
+}

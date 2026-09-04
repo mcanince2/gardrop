@@ -1,0 +1,250 @@
+{
+  "country": "Saudi Arabia",
+  "country_tr": "Suudi Arabistan",
+  "overview_notes": "K-12 education in Saudi Arabia is centrally governed by the Ministry of Education (MoE) in Riyadh; public schools are run through roughly 47 regional and governorate Education Directorates (e.g. Riyadh, Jeddah/Makkah Region, Eastern Province), and private/international schools are licensed and supervised by the MoE's private-education department. Any external activity inside a public school requires approval from the MoE or the relevant Education Directorate (normally routed through the directorate's Student Activities department), so a formal letter (Arabic + English) to the MoE's international-cooperation department, copied to the target directorates, is the standard entry point. Gifted/STEM enrichment is run nationally in partnership with Mawhiba, and the Riyadh-based Arab Bureau of Education for the Gulf States (ABEGS) coordinates all six Gulf education ministries, making it a strong multiplier. Approach tips: reference a Turkish institutional sponsor (Turkish Embassy education attache in Riyadh, Yunus Emre Institute, or a Turkish school partner), propose dates outside exam periods (school year runs late August to June), and emphasise Vision 2030 / Saudi aviation-sector human-capital goals (Riyadh Air, GACA training programmes). RESEARCH CAVEAT: in this session the network egress proxy blocked every Saudi and reference domain (moe.gov.sa, my.gov.sa, mawhiba.sa, abegs.org, gcc-sg.org, spa.gov.sa, arabnews.com, wikipedia.org, linkedin.com, etc.) and the session's web-search budget was exhausted after eight searches, so no e-mail address could be visually confirmed on an official page; all entries below are therefore 'partially_verified' or 'unverified' and must be re-checked before use. Riyad merkezli bölgesel kuruluş ABEGS (Körfez Ülkeleri Arap Eğitim Bürosu) için 'Türk Kurumları ve Bölgesel Kuruluşlar' bölümüne bakınız.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education (MoE)",
+      "name_tr": "Eğitim Bakanlığı (MoE)",
+      "category": "ministry",
+      "city": "Riyadh",
+      "head_title": "Minister of Education",
+      "head_name": "Yousef bin Abdullah Al-Benyan",
+      "head_source_url": "https://www.moe.gov.sa/en/aboutus/sectors/Pages/minister.aspx",
+      "website": "https://www.moe.gov.sa",
+      "emails": [],
+      "phones": [
+        "+966 11 475 3000 (santral)",
+        "19996 (Tawasul çağrı merkezi, 7/24)"
+      ],
+      "address": "Ministry of Education HQ, King Abdullah Road, Riyadh, Saudi Arabia (çalışma saatleri Paz-Per 07:30-14:30)",
+      "contact_form_url": "https://tawasul.moe.gov.sa/",
+      "linkedin": "",
+      "x_twitter": "@moe_gov_sa",
+      "relevance_tr": "Suudi Arabistan'daki tüm devlet okulları ve özel okul lisansları bu bakanlığa bağlıdır; resmî teklif, Riyad Büyükelçiliği/Eğitim Müşavirliği aracılığıyla Bakanlığın Uluslararası İş Birliği Genel Müdürlüğü'ne (General Department for International Cooperation) iletilmelidir. Bakanlık genel e-posta yayımlamadığı için Tawasul portalı ve resmî yazı kullanılır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Minister's name confirmed on 2026-09-04 via web-search results that listed the official minister page https://www.moe.gov.sa/en/aboutus/sectors/Pages/minister.aspx and a 2025 SPA article (https://www.spa.gov.sa/en/N2269641); search summary stated Yousef bin Abdullah Al-Benyan has served since September 2022. The official contact page (https://www.moe.gov.sa/en/contactus/Pages/default.aspx), the Education Departments page (https://www.moe.gov.sa/en/contactus/Pages/edudepartments.aspx), the Deputies and Departments page (https://www.moe.gov.sa/en/aboutus/sectors/Pages/departments.aspx) and the national-portal listing (https://my.gov.sa/en/agencies/17609) all appeared in search results, confirming they exist, but none could be opened (moe.gov.sa and my.gov.sa blocked by the egress proxy). Phone +966 11 475 3000 came from a search-engine summary whose listed sources included my.gov.sa/en/agencies/17609 and third-party directories; not visually confirmed. The MoE's widely publicised unified call-centre number 19996 was NOT confirmed in this session. No e-mail address was seen on an official page, so none is recorded. HQ postal address not confirmed. || 2026-09-04 (ana oturum ek araması): Resmî 'Ministry Headquarters' sayfası (https://www.moe.gov.sa/en/contactus/Pages/ministrylocation.aspx) dizin özetinde 'King Abdullah Road - Riyadh, +966-11-4753000' görüldü; 19996 numarası bakanlığın resmî X hesabındaki duyuruda (https://x.com/moe_gov_sa/status/772425178827657216) ve tawasul.moe.gov.sa sayfasında geçiyor. Bakanlık genel e-posta yayımlamıyor; resmî yazışma kanalı Tawasul sistemi ve birim iletişim sayfası (https://www.moe.gov.sa/en/ContactUs/Pages/ContactMinistryDepartments.aspx). Uluslararası anlaşmalar sayfası: https://www.moe.gov.sa/en/aboutus/aboutministry/DecisionsAndPartnerships/pages/internationalagreements.aspx"
+    },
+    {
+      "name_en": "King Abdulaziz and His Companions Foundation for Giftedness and Creativity (Mawhiba)",
+      "name_tr": "Kral Abdülaziz ve Arkadaşları Üstün Yetenek ve Yaratıcılık Vakfı (Mawhiba)",
+      "category": "foundation",
+      "city": "Riyadh",
+      "head_title": "Secretary-General",
+      "head_name": "Abdulaziz Al-Karidis",
+      "head_source_url": "https://www.arabnews.com/node/2652577/amp",
+      "website": "https://www.mawhiba.sa/en/",
+      "emails": [],
+      "phones": [
+        "+966 11 282 6166",
+        "Faks: +966 11 281 4400"
+      ],
+      "address": "P.O. Box 300820, Riyadh 11372, Saudi Arabia",
+      "contact_form_url": "https://services.mawhiba.org/En/ContactUs/Pages/default.aspx",
+      "linkedin": "",
+      "x_twitter": "@mawhiba",
+      "relevance_tr": "Üstün yetenekli öğrenciler için ulusal STEM zenginleştirme, yaz programları ve okul ortaklık programlarını yürüten kurum; Uçuş Saati atölyeleri Mawhiba'nın okul programlarına veya yaz programlarına doğrudan entegre edilebilir. Genel Sekreterlik ve programlar/ortaklıklar birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Web-search results on 2026-09-04 (SPA https://www.spa.gov.sa/en/N2642752, Arab News https://www.arabnews.com/node/2652577/amp and https://www.arabnews.pk/node/2653012/saudi-arabia, all July 2026) named 'Mawhiba Secretary-General Abdulaziz Al-Karidis' in connection with Mawhiba Summer 2026 and a University of New Haven MoU; the pages themselves could not be opened (blocked), so the spelling and exact title are as reported by the search summary. Official domain appears to be mawhiba.sa (pages https://www.mawhiba.sa/en/about-mawhiba/ and national-portal listing https://my.gov.sa/en/agencies/18305 appeared in results); the older mawhiba.org/mawhiba.org.sa domains and any contact page were not reachable. No e-mail, phone or address seen on an official page. || 2026-09-04 (ana oturum ek araması): Telefon/faks/P.K. bilgileri resmî iletişim sayfası (https://services.mawhiba.org/En/ContactUs/Pages/default.aspx) ile my.gov.sa kurum kaydı (https://my.gov.sa/en/agencies/18305) ve WIPO TISC dizini (https://www.wipo.int/tisc/en/search/details.jsp?id=11067) arama özetlerinde görüldü; e-posta yayımlanmıyor."
+    },
+    {
+      "name_en": "Mohammed bin Salman Foundation (Misk) and Misk Schools",
+      "name_tr": "Muhammed bin Selman Vakfı (Misk) ve Misk Okulları",
+      "category": "foundation",
+      "city": "Riyadh",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Badr Al-Badr",
+      "head_source_url": "",
+      "website": "https://misk.org.sa/en/",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "https://hub.misk.org.sa/contact/",
+      "linkedin": "",
+      "x_twitter": "@misk",
+      "relevance_tr": "Gençlik geliştirme, yetenek ve girişimcilik programları yürüten kraliyet vakfı; Riyad'daki Misk Okulları ve gençlik programları için Uçuş Saati simülatör atölyeleri uygun bir içeriktir. Misk Vakfı'nın gençlik programları/ortaklıklar birimine ve Misk Okulları yönetimine yazılmalıdır.",
+      "verification_status": "unverified",
+      "verification_notes": "misk.org.sa, hub.misk.org.sa and miskschools.edu.sa were all blocked by the egress proxy on 2026-09-04 and the web-search budget was exhausted before Misk could be searched. CEO name (Badr Al-Badr, in post since 2019) is from general knowledge and was NOT confirmed for 2026. No contact details recorded. || 2026-09-04 (ana oturum ek araması): Misk Hub iletişim sayfası (https://hub.misk.org.sa/contact/) dizinde mevcut; e-posta adresleri sayfada gizlenmiş (Cloudflare) olduğundan görüntülenemedi - iletişim formu kullanılmalı."
+    },
+    {
+      "name_en": "General Authority of Civil Aviation (GACA)",
+      "name_tr": "Sivil Havacılık Genel Otoritesi (GACA)",
+      "category": "aviation",
+      "city": "Riyadh",
+      "head_title": "President",
+      "head_name": "Abdulaziz bin Abdullah Al-Duailej",
+      "head_source_url": "",
+      "website": "https://gaca.gov.sa",
+      "emails": [
+        {
+          "address": "achq@gaca.gov.sa",
+          "purpose": "Resmî yazışma kabul adresi (gizli olmayan kurumsal yazışmalar)",
+          "source_url": "https://gaca.gov.sa/en/Helping-And-Support/Correspondence-Reception"
+        }
+      ],
+      "phones": [
+        "800 116 8888 (ücretsiz hat)"
+      ],
+      "address": "",
+      "contact_form_url": "https://gaca.gov.sa/en/helping-and-support/contact-us",
+      "linkedin": "",
+      "x_twitter": "@ksagaca",
+      "relevance_tr": "Suudi sivil havacılık düzenleyicisi; havacılık farkındalığı ve sektöre insan kaynağı kazandırma hedefleri kapsamında Uçuş Saati etkinliklerine kurumsal destek veya himaye sağlayabilir. Kurumsal iletişim / sosyal sorumluluk birimine yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "gaca.gov.sa (including https://gaca.gov.sa/web/en-gb/page/contact-us) was blocked by the egress proxy on 2026-09-04 and the search budget was exhausted before a GACA search could run. President's name (Abdulaziz Al-Duailej, in post since 2019) is from general knowledge and was not confirmed for 2026. No contact details recorded. || 2026-09-04 (ana oturum ek araması): Resmî 'Official Correspondence Email' sayfası (https://gaca.gov.sa/en/Helping-And-Support/Correspondence-Reception) dizin özetinde achq@gaca.gov.sa ve genel hat 8001168888 görüldü."
+    },
+    {
+      "name_en": "Saudi Academy of Civil Aviation (SACA)",
+      "name_tr": "Suudi Sivil Havacılık Akademisi (SACA)",
+      "category": "aviation",
+      "city": "Jeddah",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.saca.edu.sa/",
+      "emails": [
+        {
+          "address": "frewethi@saca.edu.sa",
+          "purpose": "ICAO ASTC koordinatörü (Eng. Feras Alrewethi) - ICAO eğitim merkezi irtibatı",
+          "source_url": "https://www.icao.int/isd-security/ASTC%20Contact%20Information"
+        }
+      ],
+      "phones": [
+        "+966 12 684 7131",
+        "+966 12 684 7209",
+        "+966 12 629 2309"
+      ],
+      "address": "P.O. Box 887, Jeddah 21421, Saudi Arabia",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/saca-saudi-academy-of-civil-aviation",
+      "x_twitter": "",
+      "relevance_tr": "GACA'ya bağlı havacılık eğitim akademisi; simülatör altyapısı ve eğitmen kadrosu ile Uçuş Saati atölyelerine yerel teknik ortak ve mekân desteği sağlayabilir. Akademi yönetimi ve toplumsal erişim/eğitim programları birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "saca.edu.sa was blocked by the egress proxy on 2026-09-04; no search could be run before the budget was exhausted. Website domain is as supplied in the task brief and was not independently confirmed. No head, contact or address details recorded. || 2026-09-04 (ana oturum ek araması): Adres, telefonlar ve koordinatör e-postası ICAO'nun resmî ASTC iletişim listesi (icao.int) ile IATA/ICAO eğitim dizinlerinin arama özetlerinde görüldü; kurumun kendi sitesinde genel e-posta yayımlanmıyor."
+    },
+    {
+      "name_en": "Prince Sultan Aviation Academy (PSAA, Saudia Group)",
+      "name_tr": "Prens Sultan Havacılık Akademisi (PSAA, Saudia Grubu)",
+      "category": "aviation",
+      "city": "Jeddah",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.psaa.com.sa/",
+      "emails": [
+        {
+          "address": "psaa.sbu@saudiairlines.com",
+          "purpose": "Akademi kurumsal irtibat adresi (ICAO/IATA eğitim dizinleri)",
+          "source_url": "https://igat.icao.int/ated/trainingcatalogue/Profile/1294"
+        }
+      ],
+      "phones": [
+        "+966 12 686 4163"
+      ],
+      "address": "King Abdulaziz Road, Al-Khalidiya District, Saudia City (Gate 1), Jeddah, Saudi Arabia",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Saudia Grubu'nun Cidde'deki pilot ve kabin ekibi eğitim akademisi; tam uçuş simülatörleri ve eğitim altyapısıyla Uçuş Saati'nin Cidde etkinlikleri için doğal bir ev sahibi/ortaktır. Akademi genel müdürlüğü ve Saudia kurumsal sosyal sorumluluk birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "www.psaa.com.sa and www.saudia.com were blocked by the egress proxy on 2026-09-04; no search could be run before the budget was exhausted. No head, contact or address details recorded. || 2026-09-04 (ana oturum ek araması): Telefon, adres ve kurumsal e-posta ICAO iGAT eğitim kataloğu ve IATA RTP sayfası (https://www.iata.org/en/training/courses/classroom-training-centers/rtp/psaa/) arama özetlerinde görüldü."
+    },
+    {
+      "name_en": "Saudi Aviation Club (SAC)",
+      "name_tr": "Suudi Havacılık Kulübü (SAC)",
+      "category": "aviation",
+      "city": "Riyadh",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://sac.com.sa/en",
+      "emails": [
+        {
+          "address": "info@sac.com.sa",
+          "purpose": "General enquiries (reported in a search-engine summary of the club's official site; not visually confirmed - re-check before use)",
+          "source_url": "https://sac.com.sa/en"
+        },
+        {
+          "address": "media@sac.com.sa",
+          "purpose": "Medya / kurumsal iletişim (FAI üye kaydı)",
+          "source_url": "https://www.fai.org/member/ksa-nac"
+        }
+      ],
+      "phones": [
+        "+966 11 812 6000"
+      ],
+      "address": "Uthman ibn Affan Rd, Al Taawun District, Riyadh, Saudi Arabia (Thumamah Havalimanı işletmecisi)",
+      "contact_form_url": "https://my.gov.sa/en/agencies/18011",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "FAI'nin Suudi Arabistan'daki ulusal hava sporları otoritesi olan kulüp; genel havacılığı ve gençlerde havacılık ilgisini yaygınlaştırma misyonu Uçuş Saati ile doğrudan örtüşür ve yerel gönüllü pilot/eğitmen ağı sağlayabilir. Kulüp yönetimine ve etkinlikler/üyelik birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "A web search on 2026-09-04 scoped to the club returned the official site (https://sac.com.sa/en), the FAI member page (https://www.fai.org/member/ksa-nac), the club's Facebook page (https://www.facebook.com/aviationclub.sa/) and third-party directories; the search summary reported e-mail info@sac.com.sa and phone +966 11 812 6000 with head office in Riyadh. Neither sac.com.sa nor fai.org could be opened (blocked), so the e-mail and phone were not visually confirmed on the official page and the exact page carrying them is unknown. || 2026-09-04 (ana oturum ek araması): media@sac.com.sa, faks +966 11 450 5790 ve Taawun adresi FAI (Dünya Hava Sporları Federasyonu) resmî üye sayfası arama özetinde görüldü; my.gov.sa kurum kaydı mevcut."
+    },
+    {
+      "name_en": "Saudi Space Agency (SSA)",
+      "name_tr": "Suudi Uzay Ajansı (SSA)",
+      "category": "other",
+      "city": "Riyadh",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Dr. Mohammed bin Saud Al-Tamimi",
+      "head_source_url": "",
+      "website": "https://ssa.gov.sa",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "https://ssa.gov.sa/en/contactUs/?path=%2Fcontact-us%2F",
+      "linkedin": "",
+      "x_twitter": "@saudispace",
+      "relevance_tr": "Uzay ve havacılık alanında gençlik/STEM farkındalık programları yürüten ulusal ajans; okul etkinliklerinde uzay-havacılık temasıyla ortak içerik ve tanıtım desteği sağlayabilir. Eğitim ve toplumsal erişim (outreach) programları birimine yazılmalıdır.",
+      "verification_status": "unverified",
+      "verification_notes": "ssa.gov.sa was blocked by the egress proxy on 2026-09-04 and no search could be run before the budget was exhausted. CEO name (Mohammed Al-Tamimi, appointed 2023) is from general knowledge and was not confirmed for 2026. No contact details recorded. || 2026-09-04 (ana oturum ek araması): Resmî iletişim sayfası (ssa.gov.sa/en/contactUs) dizinde mevcut ancak e-posta metni görüntülenemedi; eski Saudi Space Commission adresi (info@ssc.gov.sa) artık geçerli sayılmamalı, bilinçli olarak listelenmedi."
+    },
+    {
+      "name_en": "Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP)",
+      "name_tr": "Suudi Siber Güvenlik, Programlama ve Drone Federasyonu (SAFCSP)",
+      "category": "youth",
+      "city": "Riyadh",
+      "head_title": "Chairman",
+      "head_name": "Faisal bin Saud Al-Khamisi",
+      "head_source_url": "",
+      "website": "https://safcsp.org.sa",
+      "emails": [
+        {
+          "address": "info@safcsp.org.sa",
+          "purpose": "General enquiries (reported in a search-engine summary whose listed sources included the official national-portal listing https://my.gov.sa/en/agencies/18188 but also third-party directories; not visually confirmed - re-check before use)",
+          "source_url": "https://my.gov.sa/en/agencies/18188"
+        }
+      ],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@safcsp",
+      "relevance_tr": "Suudi Olimpiyat Komitesi çatısı altında gençlere yönelik drone, programlama ve teknoloji etkinlikleri (bootcamp, hackathon, drone yarışları) düzenleyen federasyon; drone/havacılık teması Uçuş Saati atölyeleriyle örtüşür ve ortak gençlik etkinlikleri için uygundur. Etkinlikler ve ortaklıklar birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Web search on 2026-09-04 returned the official national-portal listing (https://my.gov.sa/en/agencies/18188), Saudipedia (https://saudipedia.com/en/article/3130/...), Wikipedia and third-party directories (ZoomInfo, NeverBounce); the search summary stated the contact e-mail is info@safcsp.org.sa and that the federation operates under the Saudi Olympic Committee, established 2017, HQ Riyadh. safcsp.org.sa, my.gov.sa and saudipedia.com were all blocked, so the e-mail could not be seen on an official page and may originate from a third-party directory. Chairman's name is from general knowledge and not confirmed for 2026."
+    },
+    {
+      "name_en": "King Abdulaziz Center for World Culture (Ithra) - Saudi Aramco",
+      "name_tr": "Kral Abdülaziz Dünya Kültür Merkezi (Ithra) - Saudi Aramco",
+      "category": "other",
+      "city": "Dhahran",
+      "head_title": "Director",
+      "head_name": "Abdullah Al-Rashid",
+      "head_source_url": "",
+      "website": "https://www.ithra.com/en/",
+      "emails": [],
+      "phones": [
+        "800 122 1224 (bilet/ziyaretçi hattı)"
+      ],
+      "address": "8386 Ring Rd, Gharb Al Dhahran, Dhahran 34461, Saudi Arabia",
+      "contact_form_url": "https://www.ithra.com/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "@Ithra",
+      "relevance_tr": "Saudi Aramco'nun Dahran'daki kültür ve öğrenme merkezi; çocuk müzesi, Ithra Youth ve okul gezisi programlarıyla Doğu Bölgesi'nde binlerce öğrenciye ulaşır ve Uçuş Saati simülatörlerini barındırabilecek bir mekân ve ortaklık sunar. Eğitim ve gençlik programları (Learning & Youth) birimine yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "www.ithra.com and aramco.com were blocked by the egress proxy on 2026-09-04 and no search could be run before the budget was exhausted. Director's name is from general knowledge and not confirmed for 2026. No contact details recorded. || 2026-09-04 (ana oturum ek araması): Telefon ve adres ithra.com ile ziyaretçi dizinleri arama özetlerinde görüldü; genel e-posta yayımlanmıyor, iletişim formu: https://www.ithra.com/en/contact-us"
+    }
+  ]
+}

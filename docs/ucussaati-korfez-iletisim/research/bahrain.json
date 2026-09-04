@@ -1,0 +1,406 @@
+{
+  "country": "Bahrain",
+  "country_tr": "Bahreyn",
+  "overview_notes": "Bahrain's K-12 system is run centrally by the Ministry of Education (HQ: Education Area, Isa Town). All government schools are administered directly by the Ministry (since Royal Decree 100/2024 through a Director-General of School Affairs, whose Assistant Undersecretary for Educational Services oversees the Directorate of Student Activities), and private schools are licensed and supervised by the Ministry's Directorate of Private Schools Licensing and Follow-Up; therefore any in-school activity in a public school needs MoE clearance, and in a private school it needs MoE awareness plus the school owner's consent. The Education and Training Quality Authority (BQA) only inspects and reports and has no approval role, while out-of-school youth programming (Model Youth Centres, the Bahrain Science Center for SDGs, registered youth societies such as INJAZ Bahrain) sits under the Ministry of Youth Affairs; NGOs in general are registered with the Ministry of Social Development. Practical tips: open with the Ministry of Education Customer Service Center / Minister's office for an official no-objection letter, pilot the simulator workshops through a partner that already has school access (INJAZ Bahrain or the Bahrain Science Center for SDGs in Isa Town), and time a showcase with the biennial Bahrain International Airshow (18-20 November 2026), which has a family/public area and is organised under the Ministry of Transportation and Telecommunications. IMPORTANT DATA CAVEAT: on 2026-09-04 the research environment's egress proxy blocked direct access to every Bahraini official website (moe.gov.bh, mya.gov.bh, bqa.gov.bh, tamkeen.bh, injazbh.org, mtt.gov.bh, gulfair.com, gaa.aero, bahrainairport.bh, polytechnic.bh, uob.edu.bh, bse.bh, bna.bh, etc.), so details below were taken from search-engine snippets restricted to each institution's official domain and could not be re-opened on the live page; re-confirm before sending formal letters.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education (Kingdom of Bahrain)",
+      "name_tr": "Eğitim Bakanlığı (Bahreyn Krallığı)",
+      "category": "ministry",
+      "city": "Isa Town",
+      "head_title": "Minister of Education (also Chairman of the Boards of Trustees of the University of Bahrain, Bahrain Polytechnic and the Higher Education Council)",
+      "head_name": "Dr. Mohammed bin Mubarak Juma",
+      "head_source_url": "https://moe.gov.bh/en/message-from-his-excellency-the-minister-of-education",
+      "website": "https://moe.gov.bh/en/",
+      "emails": [
+        {
+          "address": "customerservices@moe.gov.bh",
+          "purpose": "Customer Service Center - general enquiries and first point of contact for official requests",
+          "source_url": "https://moe.gov.bh/en/contact-us"
+        },
+        {
+          "address": "moe@moe.gov.bh",
+          "purpose": "General / website enquiries (shown on the Ministry's contact pages)",
+          "source_url": "https://www.moe.gov.bh/contactus.aspx?lan=en"
+        }
+      ],
+      "phones": [
+        "+973 17873333",
+        "+973 17873372"
+      ],
+      "address": "Ministry of Education, Education Area, Isa Town, P.O. Box 43, Manama, Kingdom of Bahrain",
+      "contact_form_url": "https://moe.gov.bh/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bahreyn'deki tüm devlet okulları doğrudan bu bakanlığa bağlıdır ve özel okullar da bakanlığın Özel Okullar Lisanslama ve Takip Müdürlüğü'nce denetlenir; okullarda ücretsiz simülatör atölyesi yapmak için resmi izin/uygunluk yazısı buradan alınmalıdır. Yazışma Bakan ofisine (Dr. Mohammed bin Mubarak Juma) ve Okul İşleri Genel Müdürlüğü altındaki Öğrenci Etkinlikleri Müdürlüğü'ne (Directorate of Student Activities) hitaben, Müşteri Hizmetleri Merkezi e-postası üzerinden gönderilmelidir.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: Direct fetch of moe.gov.bh / www.moe.gov.bh was blocked by the egress proxy (EGRESS_BLOCKED). Details were read from search-engine snippets restricted to the moe.gov.bh domain: contact-us page (https://moe.gov.bh/en/contact-us) shows address 'Ministry of Education, Education Area, Isa Town, P.O. Box 43 Manama', phone +973 17873372 (also WhatsApp), email customerservices@moe.gov.bh; the Customer Service Center page (https://moe.gov.bh/en/customer-service-center) gives contact number +973 17873333 and working hours Sun-Thu 07:30-14:00 (phone 07:00-14:00, live chat 08:00-14:00); a fax +973 17273656 is listed for the Information Systems Directorate (website matters). moe@moe.gov.bh appeared in the snippet of the Ministry's legacy contact page. Minister's name confirmed from moe.gov.bh pages including https://moe.gov.bh/en/appointmentuob (July 2026) and https://moe.gov.bh/en/message-from-his-excellency-the-minister-of-education. Organisational structure (Directorate of Student Activities under the Assistant Undersecretary for Educational Services / Director-General of School Affairs) from https://moe.gov.bh/en/hm-king-issues-decree-100-of-2024. A dedicated Public/International/Cultural Relations directorate email could NOT be confirmed; no official X/LinkedIn handle was verified. The bahrain.bh entity listing (entityID=9) also reports phone 17873333 and fax 17684493, but that page could not be opened."
+    },
+    {
+      "name_en": "Education and Training Quality Authority (BQA)",
+      "name_tr": "Eğitim ve Öğretim Kalite Kurumu (BQA)",
+      "category": "education_authority",
+      "city": "Seef District, Manama",
+      "head_title": "Chief Executive",
+      "head_name": "Dr. Maryam Hasan Mustafa (as extracted from bqa.gov.bh news snippets - unconfirmed)",
+      "head_source_url": "https://www.bqa.gov.bh/the-education-and-training-quality-authoritys-board-of-directors-holds-its-first-meeting-for-2026/",
+      "website": "https://www.bqa.gov.bh/",
+      "emails": [
+        {
+          "address": "info@bqa.gov.bh",
+          "purpose": "General enquiries",
+          "source_url": "https://www.bqa.gov.bh/contact-us/"
+        }
+      ],
+      "phones": [
+        "+973 17562333"
+      ],
+      "address": "Doha Plaza, Building 2334, Road 2830, Block 428, Seef District; P.O. Box 30347, Manama, Kingdom of Bahrain (Fax +973 17562398)",
+      "contact_form_url": "https://www.bqa.gov.bh/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Okulları ve eğitim kurumlarını denetleyen bağımsız kalite kurumu; etkinlik izni vermez, fakat yayımladığı okul performans raporları hedef okulları seçmekte işe yarar ve STEM/kariyer farkındalığı çalışmalarına kurumsal görünürlük sağlayabilir. Düşük öncelik; Genel Müdür (Chief Executive) ofisine bilgilendirme amaçlı yazılabilir.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.bqa.gov.bh blocked by egress proxy. Contact details taken from the search snippet of the official contact page https://www.bqa.gov.bh/contact-us/ (Tel +973 17 562333, Fax +973 17 562398, info@bqa.gov.bh, P.O. Box 30347 Manama, Doha Plaza Building 2334 Road 2830 Block 428 Seef District). The Chief Executive's name was produced by the search engine from bqa.gov.bh board-meeting news pages (2025-2026) but the page itself could not be opened - treat the name as unconfirmed and verify before use."
+    },
+    {
+      "name_en": "Tamkeen (Labour Fund)",
+      "name_tr": "Tamkeen (Bahreyn İşgücü Fonu)",
+      "category": "foundation",
+      "city": "Manama (HQ street address not captured)",
+      "head_title": "Chief Executive (Board of Directors chaired by HH Shaikh Isa bin Salman bin Hamad Al Khalifa)",
+      "head_name": "Maha Abdulhameed Mofeez",
+      "head_source_url": "https://www.tamkeen.bh/ce-message",
+      "website": "https://www.tamkeen.bh/en/",
+      "emails": [
+        {
+          "address": "support@tamkeen.bh",
+          "purpose": "General / portal support enquiries",
+          "source_url": "https://www.tamkeen.bh/en/contact-us/"
+        }
+      ],
+      "phones": [
+        "+973 17383333"
+      ],
+      "address": "",
+      "contact_form_url": "https://www.tamkeen.bh/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bahreynlilerin beceri gelişimini finanse eden yarı-kamu fonu; doğrudan okul etkinliği düzenlemez ama Bahreynli gönüllü eğitmenlerin yetiştirilmesi veya havacılık farkındalık programlarının ortak finansmanı için potansiyel destekçidir. 'Business Sector Contacts' (https://www.tamkeen.bh/en/business-contacts/) üzerinden kurumsal ortaklık ekibine ulaşılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.tamkeen.bh blocked by egress proxy. Phone 17383333 and support@tamkeen.bh taken from the search snippet of the official contact page https://www.tamkeen.bh/en/contact-us/. Chief Executive Maha Mofeez per https://www.tamkeen.bh/ce-message and https://www.tamkeen.bh/en/management/ snippets; chairman per https://www.tamkeen.bh/en/board-q4/. Street address not visible in snippets, so left empty."
+    },
+    {
+      "name_en": "Ministry of Youth Affairs",
+      "name_tr": "Gençlik İşleri Bakanlığı",
+      "category": "ministry",
+      "city": "Seef District, Manama",
+      "head_title": "Minister of Youth Affairs",
+      "head_name": "Rawan bint Najeeb Tawfeeqi",
+      "head_source_url": "https://www.mya.gov.bh/en/youth-minister-receives-creative-pioneers-team-from-muharraq-model-youth-centre",
+      "website": "https://www.mya.gov.bh/en/",
+      "emails": [
+        {
+          "address": "info@mya.gov.bh",
+          "purpose": "General enquiries (Ministry headquarters)",
+          "source_url": "https://www.mya.gov.bh/en/ContactUs"
+        },
+        {
+          "address": "htmyc@ycc.bh",
+          "purpose": "Hamad Town Model Youth Center (example of a Ministry-run youth centre that hosts workshops)",
+          "source_url": "https://www.mya.gov.bh/en/ContactUs"
+        }
+      ],
+      "phones": [
+        "+973 17114000",
+        "+973 17428520"
+      ],
+      "address": "Ministry of Youth Affairs, Seef District, Manama, P.O. Box 5498, Kingdom of Bahrain (Fax +973 17114422)",
+      "contact_form_url": "https://www.mya.gov.bh/en/ContactUs",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Okul dışı gençlik merkezleri (Model Youth Centres), Bahrain Science Center for SDGs ve kayıtlı gençlik dernekleri (INJAZ dahil) bu bakanlığa bağlıdır; okul saatleri dışında ve hafta sonu düzenlenecek simülatör atölyeleri ile 'Youth Initiator/Get Involved' programı için ana kamu muhatabıdır. Bakan ofisine ve Gençlik Merkezleri birimine info@mya.gov.bh üzerinden yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.mya.gov.bh blocked by egress proxy. Details from the search snippet of the official contact page https://www.mya.gov.bh/en/ContactUs: HQ phone +973 1711 4000, fax +973 1711 4422, Manama - Seef District, P.O. Box 5498, info@mya.gov.bh; the same page lists Hamad Town Model Youth Center (+973 1742 8520, htmyc@ycc.bh) and Bahrain Science Center for SDGs (+973 1768 6466, bsc@mya.gov.bh). Minister's name confirmed by multiple mya.gov.bh news pages naming 'Minister of Youth Affairs Rawan bint Najeeb Tawfeeqi' (in office since 21 Nov 2022 per Wikipedia, which could not be opened). Youth centre directory: https://www.mya.gov.bh/en/Youth-Center-Directory; get-involved page: https://www.mya.gov.bh/en/get-involved."
+    },
+    {
+      "name_en": "Bahrain Science Center for Sustainable Development Goals (Bahrain Science Centre)",
+      "name_tr": "Bahreyn Sürdürülebilir Kalkınma Hedefleri Bilim Merkezi (Bahreyn Bilim Merkezi)",
+      "category": "youth",
+      "city": "Isa Town",
+      "head_title": "Director (not identified)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.mya.gov.bh/en/bscsgds",
+      "emails": [
+        {
+          "address": "bsc@mya.gov.bh",
+          "purpose": "General enquiries / school and group visits",
+          "source_url": "https://www.mya.gov.bh/en/ContactUs"
+        }
+      ],
+      "phones": [
+        "+973 17686466"
+      ],
+      "address": "Building 334, Road 109, Block 801, Isa Town, Kingdom of Bahrain",
+      "contact_form_url": "https://www.mya.gov.bh/en/ContactUs",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Gençlik İşleri Bakanlığı'na bağlı, 2018'de açılan ve okul gruplarına bilim/STEM atölyeleri düzenleyen tek ulusal bilim merkezi; Uçuş Saati'nin taşınabilir simülatörlerini sergileyip okul ziyaretleriyle çocuklara ulaşabileceği en doğal fiziksel mekân ve pilot etkinlik ortağıdır. Merkez yönetimine bsc@mya.gov.bh üzerinden yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: Official page https://www.mya.gov.bh/en/bscsgds (snippet) gives 'Building 334, Road 109, Block 801, Isa Town' and phone 17686466 and states the centre was inaugurated in August 2018 under the supervision of the Ministry of Youth Affairs; the email bsc@mya.gov.bh appears on the Ministry's contact page https://www.mya.gov.bh/en/ContactUs (snippet). BNA articles (bna.bh, blocked) also cover the centre. WARNING: the old domain bahrainsciencecentre.com is no longer an official site - search results show it now hosts unrelated spam blog posts (e.g. 'Part 135 online aviation training'), so do not use it or any address on it. Director's name not found."
+    },
+    {
+      "name_en": "INJAZ Bahrain",
+      "name_tr": "INJAZ Bahreyn (Junior Achievement Bahreyn)",
+      "category": "association",
+      "city": "Manama",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Hana Sarwani (reported by third-party sources; not confirmed on injazbh.org)",
+      "head_source_url": "https://www.linkedin.com/in/injaz-bahrain-075a1424/",
+      "website": "https://injazbh.org/",
+      "emails": [
+        {
+          "address": "websmaster@injazbh.org",
+          "purpose": "Address displayed on the official contact page (appears to be the webmaster/technical contact; spelled 'websmaster' in the snippet) - use alongside the phone line",
+          "source_url": "https://injazbh.org/contact-us"
+        }
+      ],
+      "phones": [
+        "+973 17225050"
+      ],
+      "address": "Manama Center, Entrance 3, 4th Floor, Office 45, Government Road 316, Manama, Kingdom of Bahrain (Fax +973 17225052)",
+      "contact_form_url": "https://injazbh.org/contact-us",
+      "linkedin": "https://www.linkedin.com/in/injaz-bahrain-075a1424/",
+      "x_twitter": "",
+      "relevance_tr": "2005'ten beri gönüllü eğitmenlerle devlet ve özel okullarda ders veren, JA Worldwide/INJAZ Al-Arab üyesi ve Gençlik İşleri Bakanlığı'nca tanınan STK; Uçuş Saati için okullara giriş kapısı, gönüllü modeli ve Eğitim Bakanlığı protokolü açısından en hızlı ve doğal ortaktır. CEO ofisi ve Programlar ekibine yazılmalı, ayrıca telefonla teyit edilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: injazbh.org blocked by egress proxy. Address, telephone +973 17225050, fax +973 17225052 and the email string 'websmaster@injazbh.org' come from the search snippet of the official contact page https://injazbh.org/contact-us; the odd spelling is reproduced exactly as shown in the snippet - confirm on the live page. The Junior Achievement USA office directory (https://jausa.ja.org/office/514300, blocked) additionally lists injaz@batelco.com.bh, but as that is not INJAZ Bahrain's own page it is not recorded as a verified email. INJAZ Bahrain is listed by the Ministry of Youth Affairs at https://www.mya.gov.bh/en/injaz-bahrain (established 2005; JA Worldwide / INJAZ Al-Arab member). CEO name (Hana Sarwani) is from general search results (LinkedIn/GDN/Datanyze), not from an official page - verify."
+    },
+    {
+      "name_en": "Civil Aviation Affairs (CAA) - Ministry of Transportation and Telecommunications",
+      "name_tr": "Sivil Havacılık İşleri (CAA) - Ulaştırma ve Telekomünikasyon Bakanlığı",
+      "category": "aviation",
+      "city": "Muharraq (Bahrain International Airport area)",
+      "head_title": "Undersecretary for Civil Aviation Affairs",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.mtt.gov.bh/civil-aviation",
+      "emails": [],
+      "phones": [
+        "+973 17321100",
+        "+973 17321011"
+      ],
+      "address": "Undersecretary for Civil Aviation, P.O. Box 586, Kingdom of Bahrain (Fax +973 17339066 / +973 17321194)",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bahreyn'in sivil havacılık düzenleyicisi ve Bahrain International Airshow'un bağlı olduğu bakanlık birimi; simülatör tabanlı havacılık farkındalık atölyelerine resmi himaye/destek mektubu ve havacılık sektörüyle köprü için başvurulmalıdır. Sivil Havacılık İşleri Müsteşarlığı'na ve bakanlığın Halkla İlişkiler birimine hitaben yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: www.mtt.gov.bh and aim.mtt.gov.bh blocked by egress proxy. Phone/fax/PO Box come from the search snippet of Bahrain's official electronic AIP, section GEN 1.1 'Designated authorities' (https://aim.mtt.gov.bh/eAIP/2024-10-31-AIRAC/html/eAIP/OB-GEN-1.1-en-BH.html): 'Undersecretary for Civil Aviation, P.O. Box 586, Kingdom of Bahrain, Tel +973 17321100, Fax +973 17339066, AFS OBBIYAYX', with an alternative line Tel +973 17321011 / Fax +973 17321194. No email address was visible on any official snippet, so none is recorded. The name of the current Undersecretary for Civil Aviation Affairs could not be verified in this session (the former undersecretary, Mohammed bin Thamer Al Kaabi, became Minister of Transportation and Telecommunications in 2022), so it is left blank. Overview page: https://www.mtt.gov.bh/civil-aviation-overview."
+    },
+    {
+      "name_en": "Gulf Air (national carrier) - CSR & Sponsorship Committee",
+      "name_tr": "Gulf Air (ulusal havayolu) - Kurumsal Sosyal Sorumluluk ve Sponsorluk Komitesi",
+      "category": "aviation",
+      "city": "Muharraq",
+      "head_title": "Gulf Air Group Chief Executive Officer",
+      "head_name": "",
+      "head_source_url": "https://www.gulfair.com/about-gulf-air/executive-management",
+      "website": "https://www.gulfair.com/",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "https://www.gulfair.com/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bahreyn'in ulusal taşıyıcısı; 2014'ten beri tüm toplumsal destek faaliyetlerini yöneten bir CSR & Sponsorluk Komitesi bulunmaktadır. Pilot/kabin ekibi gönüllüleri, öğrenci ziyaretleri ve simülatör etkinliklerine sponsorluk için bu komiteye (Corporate Communications / CSR & Sponsorship) resmi başvuru yapılmalıdır.",
+      "verification_status": "unverified",
+      "verification_notes": "2026-09-04: www.gulfair.com blocked by egress proxy; corporate.gulfair.com did not resolve. Search snippets restricted to gulfair.com confirm the existence of the contact page (https://www.gulfair.com/contact-us, 'call numbers and address information for all global offices'), the CSR page (https://www.gulfair.com/about-gulf-air/csr-and-sponsorship - 'In 2014, Gulf Air officially established a dedicated CSR & Sponsorship Committee') and the executive-management page, but no specific phone number, email or the CEO's name was visible in any snippet, so none is recorded (do not guess an address such as csr@)."
+    },
+    {
+      "name_en": "Gulf Aviation Academy (GAA)",
+      "name_tr": "Körfez Havacılık Akademisi (GAA)",
+      "category": "aviation",
+      "city": "Muharraq",
+      "head_title": "Chief Executive Officer",
+      "head_name": "Captain Dhaffer Al Abbasi",
+      "head_source_url": "https://www.gaa.aero/en/about-gaa-gulf-aviation-academy-bahrain-details/",
+      "website": "https://www.gaa.aero/en/",
+      "emails": [
+        {
+          "address": "info@gaa.aero",
+          "purpose": "General enquiries",
+          "source_url": "https://www.gaa.aero/en/contact-us/"
+        },
+        {
+          "address": "ammar.alraees@gaa.aero",
+          "purpose": "Corporate Communications (Ammar Al Raees) - media/partnership enquiries",
+          "source_url": "https://www.gaa.aero/en/gulf-aviation-academy-gaa-partners-with-export-facilitators-to-bring-state-of-the-art-boeing-b737ng-simulator-to-bahrain/"
+        }
+      ],
+      "phones": [
+        "+973 17357777",
+        "+973 17357788"
+      ],
+      "address": "Gulf Aviation Academy, P.O. Box 23773, Muharraq, Kingdom of Bahrain (Fax +973 17357888)",
+      "contact_form_url": "https://www.gaa.aero/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Gulf Air Grubu'nun, tam uçuş simülatörleri (B737NG, A320 vb.) ve eğitmen pilotlara sahip havacılık eğitim akademisi; Uçuş Saati atölyeleri için teknik/gönüllü eğitmen ortağı ve okul gruplarına simülatör merkezi ziyareti için ev sahibi olabilir. Kurumsal İletişim (Ammar Al Raees) ve CEO ofisine yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.gaa.aero blocked by egress proxy. info@gaa.aero, +973 17357777, Tel +973 1735 7788, Fax +973 1735 7888 and 'P.O. Box 23773, Muharraq' come from search snippets of the official contact page https://www.gaa.aero/en/contact-us/; the Corporate Communications contact (Ammar Al Raees, ammar.alraees@gaa.aero) appears in the media-contact block of GAA press-release pages on gaa.aero. CEO Captain Dhaffer Al Abbasi per gaa.aero pages (date of the page not visible - confirm he is still in post in 2026)."
+    },
+    {
+      "name_en": "Bahrain Airport Company (BAC)",
+      "name_tr": "Bahreyn Havalimanı Şirketi (BAC)",
+      "category": "aviation",
+      "city": "Muharraq",
+      "head_title": "Chief Executive Officer",
+      "head_name": "",
+      "head_source_url": "http://corporate.bahrainairport.bh/en/about-us/executive-management.html",
+      "website": "https://www.bahrainairport.bh/corporate/bahrain-airport-company",
+      "emails": [
+        {
+          "address": "feedback@bac.bh",
+          "purpose": "Feedback / general enquiries (corporate contact page)",
+          "source_url": "https://www.bahrainairport.bh/corporate/contact-us"
+        }
+      ],
+      "phones": [
+        "+973 17353333"
+      ],
+      "address": "Airport Road, Building 124, Block 224, Muharraq, Kingdom of Bahrain",
+      "contact_form_url": "https://www.bahrainairport.bh/corporate/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Bahreyn Uluslararası Havalimanı'nın işletmecisi; terminalde/kurumsal alanlarda okul ziyaretleri ve simülatör sergisi için mekân ile kurumsal sosyal sorumluluk desteği sağlayabilir. Kurumsal İletişim / CSR birimine feedback@bac.bh üzerinden ve telefonla ulaşılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.bahrainairport.bh blocked by egress proxy. Phone +973 17353333, email feedback@bac.bh and address 'Airport Road, Building 124, Block 224, Muharraq' come from the search snippet of the official corporate contact page https://www.bahrainairport.bh/corporate/contact-us. The CEO's name was not visible in snippets (the executive-management page exists but could not be opened), so it is left blank - verify."
+    },
+    {
+      "name_en": "Bahrain International Airshow (BIAS) 2026",
+      "name_tr": "Bahreyn Uluslararası Havacılık Fuarı (BIAS) 2026",
+      "category": "aviation",
+      "city": "Sakhir (event venue: Sakhir Air Base - venue per prior editions, not confirmed in this session)",
+      "head_title": "Organiser (Ministry of Transportation and Telecommunications; event delivered with Farnborough International in previous editions)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.bahraininternationalairshow.com/",
+      "emails": [],
+      "phones": [],
+      "address": "Bahrain International Airshow, c/o Ministry of Transportation and Telecommunications, P.O. Box 586, Kingdom of Bahrain",
+      "contact_form_url": "http://www.bahraininternationalairshow.com/trade/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "İki yılda bir düzenlenen ulusal havacılık fuarı (sıradaki: 18-20 Kasım 2026); halka açık 'Family Area' bölümü sayesinde Uçuş Saati simülatörlerini tek etkinlikte binlerce çocuğa ulaştırmak için en görünür sahnedir. Organizatör ekibine (MTT/BIAS ofisi) katılım ve eğitim alanı talebiyle iletişim formundan yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: www.bahraininternationalairshow.com blocked by egress proxy. Search snippets restricted to the official site confirm the 2026 edition dates (18-20 November 2026) and that the contact page shows the mailing address 'Ministry of Transportation and Telecommunications, P.O. Box 586, Kingdom of Bahrain'; a 'Family Area' attractions page exists (https://bahraininternationalairshow.com/public/Content/Attractions/10). No email address or phone number was visible in any snippet, so none is recorded. A dedicated youth/education programme could not be confirmed."
+    },
+    {
+      "name_en": "Bahrain Polytechnic",
+      "name_tr": "Bahreyn Politeknik Üniversitesi",
+      "category": "university",
+      "city": "Isa Town",
+      "head_title": "Chief Executive Officer (Board of Trustees chaired by the Minister of Education)",
+      "head_name": "Prof. Ciarán Ó Catháin",
+      "head_source_url": "https://www.polytechnic.bh/about-us/executive-management/",
+      "website": "https://www.polytechnic.bh/",
+      "emails": [
+        {
+          "address": "ceo.office@polytechnic.bh",
+          "purpose": "Office of the Chief Executive Officer - partnerships / institutional requests",
+          "source_url": "https://www.polytechnic.bh/about-us/executive-management/"
+        },
+        {
+          "address": "Admissions@polytechnic.bh",
+          "purpose": "Admissions office (general public-facing contact)",
+          "source_url": "https://www.polytechnic.bh/admission/admission-contactus/"
+        }
+      ],
+      "phones": [
+        "+973 17897361",
+        "+973 17897083"
+      ],
+      "address": "Bahrain Polytechnic, Isa Town, Kingdom of Bahrain (Fax +973 17897009); new branch campus in Dilmunia opened 2026",
+      "contact_form_url": "https://www.polytechnic.bh/admission/admission-contactus/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Uygulamalı eğitim odaklı devlet üniversitesi (mühendislik, ICT, tasarım); mühendislik öğrencileri gönüllü havuzu oluşturabilir ve kampüs, çevre okullardan gelen gruplar için simülatör etkinliğine ev sahipliği yapabilir. CEO Ofisi (ceo.office@polytechnic.bh) üzerinden yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.polytechnic.bh and learn.polytechnic.bh blocked by egress proxy. Search snippets restricted to polytechnic.bh show CEO Prof. Ciarán Ó Catháin (executive-management page), 'CEO Office Phone: 1789 7361, Email: ceo.office@polytechnic.bh', and on the admissions contact page '+97317897083, Fax +973 1789 7009, Admissions@polytechnic.bh'. The Minister of Education's inauguration of the new Dilmunia branch is reported at https://moe.gov.bh/en/minister-of-education-inaugurates-the-new-branch-of-bahrain-polytechnic-in-dilmunia. Confirm the CEO is still in post in 2026; PO Box not captured."
+    },
+    {
+      "name_en": "University of Bahrain (UoB)",
+      "name_tr": "Bahreyn Üniversitesi (UoB)",
+      "category": "university",
+      "city": "Sakhir",
+      "head_title": "President (Board of Trustees chaired by the Minister of Education)",
+      "head_name": "",
+      "head_source_url": "https://moe.gov.bh/en/appointmentuob",
+      "website": "https://www.uob.edu.bh/",
+      "emails": [
+        {
+          "address": "halkhalifa@uob.edu.bh",
+          "purpose": "Dean, College of Engineering (Dr. Haifa Ebrahim Al-Khalifa) - engineering/STEM outreach",
+          "source_url": "https://engineering.uob.edu.bh/contact/"
+        },
+        {
+          "address": "abinthani@uob.edu.bh",
+          "purpose": "Dean, College of Science (Dr. Ali Salman Ali Bin Thani) - science outreach",
+          "source_url": "https://science.uob.edu.bh/contact/"
+        }
+      ],
+      "phones": [
+        "+973 17876646",
+        "+973 17437555"
+      ],
+      "address": "University of Bahrain, P.O. Box 32038, Sakhir, Kingdom of Bahrain (1017 Road 5418, Zallaq 1054)",
+      "contact_form_url": "https://www.uob.edu.bh/contact/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ülkenin ana devlet üniversitesi; Mühendislik ve Fen fakültelerinin öğrenci kulüpleri gönüllü kaynağı, kampüs ise bölgesel okul etkinlikleri için mekân olabilir. Orta-düşük öncelik; Mühendislik Fakültesi Dekanlığı'na hitaben yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: www.uob.edu.bh blocked by egress proxy. Address from the snippet of https://www.uob.edu.bh/contact/; dean contacts (name, phone, email) from the college contact pages https://engineering.uob.edu.bh/contact/ and https://science.uob.edu.bh/contact/ (snippets). The President's name was not visible in snippets and is left blank (note: moe.gov.bh reported new UoB appointments approved by the Minister in July 2026 - https://moe.gov.bh/en/appointmentuob - so check for a change). Dean names/emails may rotate; confirm before writing."
+    },
+    {
+      "name_en": "Bahrain Society of Engineers (BSE)",
+      "name_tr": "Bahreyn Mühendisler Derneği (BSE)",
+      "category": "association",
+      "city": "Manama",
+      "head_title": "President (Board of Directors)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://bse.bh/en/",
+      "emails": [
+        {
+          "address": "mohandis@bse.bh",
+          "purpose": "General enquiries",
+          "source_url": "https://bse.bh/en/contact-us/"
+        },
+        {
+          "address": "conferences@bse.bh",
+          "purpose": "Conferences & events",
+          "source_url": "https://bse.bh/en/contact-us/"
+        },
+        {
+          "address": "training.officer@bse.bh",
+          "purpose": "Training centre",
+          "source_url": "https://bse.bh/en/contact-us/"
+        }
+      ],
+      "phones": [
+        "+973 17727100",
+        "+973 17729819",
+        "+973 17810733"
+      ],
+      "address": "Bahrain Society of Engineers, P.O. Box 835, Manama, Kingdom of Bahrain",
+      "contact_form_url": "https://bse.bh/en/contact-us/",
+      "linkedin": "",
+      "x_twitter": "@BSEmohandis",
+      "relevance_tr": "1972'de kurulmuş, Bahreyn'in en köklü meslek derneği; kendi eğitim ve etkinlik merkezi vardır ve STEM/mühendislik farkındalığı programlarında yerel gönüllü mühendis havuzu ile ortak olabilir. Genel Sekreterlik (mohandis@bse.bh) ve Etkinlik Merkezi'ne (conferences@bse.bh) yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "2026-09-04: bse.bh and beta.bse.bh blocked by egress proxy. All details come from the search snippet of the official contact page https://bse.bh/en/contact-us/: P.O. Box 835 Manama; main +973 1772 7100 and +973 1772 9819; conferences 17810733; training officer 17810725 / 17810731; emails mohandis@bse.bh, conferences@bse.bh, training.officer@bse.bh; social handles Twitter @BSEmohandis, Instagram @bsemohandis, Facebook @BSEMohandis, YouTube BSEMohandis. President's name not captured."
+    }
+  ]
+}

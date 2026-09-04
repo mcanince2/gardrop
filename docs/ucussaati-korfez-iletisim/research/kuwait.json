@@ -1,0 +1,341 @@
+{
+  "country": "Kuwait",
+  "country_tr": "Kuveyt",
+  "overview_notes": "K-12 education in Kuwait is centrally governed by the Ministry of Education (MoE): public schools are run through six Educational Districts (Capital, Hawalli, Farwaniya, Ahmadi, Jahra, Mubarak Al-Kabeer) that report to the Assistant Undersecretary for Educational Affairs (who also oversees the General Department of School Activities), while private and international schools are licensed and supervised by the MoE's Private Education sector. Any external activity inside a school therefore needs MoE clearance (School Activities / the relevant Educational District for public schools; the Private Education department or the school's own management for private schools), and cultural/foreign partnerships are normally routed through an official channel such as the Turkish Embassy in Kuwait. Practical tip: enter through an established Kuwaiti host with existing MoE relationships (KFAS and its centres, the Kuwait Science Club, LOYAC, INJAZ Kuwait, or the Sheikh Abdullah Al-Salem Cultural Centre) and let them co-sign the request to the MoE; correspond in Arabic with English attached. IMPORTANT DATA CAVEAT (2026-09-04): the research environment's egress proxy blocked every Kuwaiti (.kw) domain plus KUNA, Kuwait Times, Arab Times, Wikipedia, the Wayback Machine and social networks, and the web-search quota was exhausted, so no contact page could be opened directly; all details below come from search-engine snippets of official pages/profiles or reputable 2025-2026 news and must be re-confirmed before use.",
+  "institutions": [
+    {
+      "name_en": "Ministry of Education (State of Kuwait)",
+      "name_tr": "Kuveyt Eğitim Bakanlığı",
+      "category": "ministry",
+      "city": "Kuwait City (Ministries Complex, South Surra)",
+      "head_title": "Minister of Education",
+      "head_name": "Sayed Jalal Al-Tabtabaei",
+      "head_source_url": "https://kuwaittimes.com/article/46082/kuwait/other-news/amir-directs-education-overhaul/",
+      "website": "https://www.moe.edu.kw",
+      "emails": [],
+      "phones": [
+        "1803888 (Bakanlık çağrı merkezi - Tawasul)"
+      ],
+      "address": "Ministry of Education, Ministries Zone, South Surra, Kuwait (çalışma saatleri Paz-Per 07:30-14:00)",
+      "contact_form_url": "https://www.moe.edu.kw/pages/Contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Kuveyt'teki tüm devlet ve özel okullarda yapılacak her dış etkinlik Eğitim Bakanlığı'nın onayına bağlıdır. Devlet okulları için Eğitim İşleri Müsteşar Yardımcılığı'na (vekaleten Müh. Hamad Al-Hamad) bağlı Okul Etkinlikleri Genel Müdürlüğü ve ilgili Eğitim Bölgesi Müdürlüğü; özel okullar için Özel Eğitim Genel Müdürlüğü muhatap alınmalı, resmi yazı Türkiye Büyükelçiliği üzerinden iletilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: moe.edu.kw (www and bare host) and the e.gov.kw MoE e-services page were blocked by the egress proxy, so no email/phone could be seen on an official page; third-party directory data (including a personal-looking mailbox and a mobile number) was deliberately excluded. Minister's name appears in Kuwait Times/KUNA coverage dated April-July 2026 (e.g. https://kuwaittimes.com/article/46082/... and https://kuwaittimes.com/article/41966/...), seen only via search snippets. Acting Assistant Undersecretary for Educational Affairs Eng. Hamad Al-Hamad and the eight general departments he supervises (incl. School Activities and Educational Districts) are reported by Kuwait Times 2026 (https://kuwaittimes.com/article/43520/...). Official Facebook page surfaced as https://www.facebook.com/moekuwait/ (not opened). The six educational districts publish no contacts that could be retrieved. || 2026-09-04 (ana oturum ek araması): Bakanlığın resmî haberi 'وزارة التربية تعتمد خدمة (تواصل)' (newsitedev.moe.edu.kw) ve resmî 'اتصل بنا' sayfası dizinde mevcut; 1803888 numarası ve Güney Surra adresi arama özetinde (resmî site + yerel rehber) görüldü. Genel e-posta resmî sayfada gizlenmiş olduğundan listelenmedi."
+    },
+    {
+      "name_en": "Ministry of Higher Education and Scientific Research",
+      "name_tr": "Kuveyt Yükseköğretim ve Bilimsel Araştırma Bakanlığı",
+      "category": "ministry",
+      "city": "Kuwait City (new ministry building in Kaifan)",
+      "head_title": "Minister of Higher Education and Scientific Research",
+      "head_name": "Dr. Nader Al-Jalal",
+      "head_source_url": "https://kuwaittimes.com/article/47577/kuwait/other-news/higher-education-minister-inspects-new-building/",
+      "website": "https://www.mohe.edu.kw",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "https://www.mohe.edu.kw/site/en/ContactUs?PageID=6",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Üniversiteler, PAAET ve yurt dışı kültürel ilişkiler bu bakanlığa bağlıdır; Kuveyt tarafında akademik ortak (öğretmen adayları, mühendislik öğrencileri) bulmak ve Türkiye-Kuveyt eğitim iş birliği çerçevesine girmek için Burslar, Denklik ve Kültürel İlişkiler Müsteşar Yardımcılığı muhatap alınmalıdır.",
+      "verification_status": "unverified",
+      "verification_notes": "2026-09-04: mohe.edu.kw blocked by the egress proxy; the Contact Us URL above was surfaced by search but could not be opened, so no email/phone is recorded. Minister's name from Kuwait Times, Aug 2026 (search snippet). The Assistant Undersecretary for Scholarships, Equivalency and Cultural Relations was named as Mrs. Fatima Al-Sinan on the Kuwait Cultural Office London site (https://www.kcouk.org/ksims/mohe.htm) - date of that page unknown, treat as possibly outdated."
+    },
+    {
+      "name_en": "Public Authority for Applied Education and Training (PAAET)",
+      "name_tr": "Uygulamalı Eğitim ve Öğretim Genel Kurumu (PAAET)",
+      "category": "education_authority",
+      "city": "Kuwait City",
+      "head_title": "Director General",
+      "head_name": "Dr. Hassan Al-Fajjam",
+      "head_source_url": "https://kuwaittimes.com/article/47456/kuwait/other-news/paaet-launches-admissions-campaign-to-guide-students/",
+      "website": "https://www.paaet.edu.kw",
+      "emails": [],
+      "phones": [
+        "1808811 (santral)"
+      ],
+      "address": "PAAET, Adailiya / Shuwaikh campuses, Kuwait",
+      "contact_form_url": "https://www.paaet.edu.kw/en/contact",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "PAAET'in Teknoloji Araştırmaları Koleji (College of Technological Studies) ve Temel Eğitim Koleji (öğretmen yetiştirme) hem teknik gönüllü/eğitmen kaynağı hem de simülatör etkinlikleri için mekân sağlayabilir; Genel Müdürlük Halkla İlişkiler ve Uluslararası İlişkiler ofisi üzerinden iletişime geçilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: paaet.edu.kw (www and bare host) blocked by the egress proxy; no contact details could be read from an official page. Director General's name reported in Kuwait Times (2026) and Times Kuwait (https://timeskuwait.com/strategic-academic-leap-seen-as-paaet-joins-prestigious-the-arab-rankings-for-first-time/) - seen via search snippets only. || 2026-09-04 (ana oturum ek araması): Resmî 'Contact US' sayfası (https://www.paaet.edu.kw/en/contact) arama özetinde santral 1808811 görüldü (sayfadaki tek e-posta BT yardım masasına ait olduğu için listelenmedi)."
+    },
+    {
+      "name_en": "Kuwait Foundation for the Advancement of Sciences (KFAS)",
+      "name_tr": "Kuveyt Bilimsel İlerleme Vakfı (KFAS)",
+      "category": "foundation",
+      "city": "Kuwait City",
+      "head_title": "Director General",
+      "head_name": "Ameenah Rajab Farhan",
+      "head_source_url": "https://www.ictp.it/news/2025/7/ictp-and-kfas",
+      "website": "https://www.kfas.org",
+      "emails": [],
+      "phones": [],
+      "address": "P.O. Box 25263, Safat 13113, Kuwait",
+      "contact_form_url": "https://www.kfas.org/",
+      "linkedin": "https://www.linkedin.com/company/kuwait-foundation-for-the-advancement-of-sciences",
+      "x_twitter": "",
+      "relevance_tr": "Kuveyt'in STEM ve bilim kültürü alanındaki ana finansör ve şemsiye kuruluşu; Bilim Merkezi (TSCK) ve Sabah Al-Ahmad Üstün Yetenek Merkezi (SACGC) KFAS'a bağlıdır. Bilim Kültürü (Science Culture) / Toplumsal Bilim Programları direktörlüğü muhatap alınarak Uçuş Saati Kuveyt turu için hibe ve ev sahibi merkez desteği istenebilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: kfas.org, research.kfas.org.kw and the ISC member page (council.science) were all blocked by the egress proxy, so no email/phone/address was seen on an official page (no address is guessed). Director General name from ICTP news, July 2025 (search snippet; ICTP page itself blocked). The KFAS Board of Directors is traditionally chaired by HH the Amir of Kuwait (general knowledge, not re-verified). Earlier DG Dr. Khaled Al-Fadhel (2021-2023) is outdated. || 2026-09-04 (ana oturum ek araması): P.K. 25263 Safat adresi ISC (Uluslararası Bilim Konseyi) üye kaydı ve KFAS alt siteleri arama özetlerinde görüldü; telefon/e-posta resmî kaynakta görüntülenemedi."
+    },
+    {
+      "name_en": "The Scientific Center of Kuwait (TSCK)",
+      "name_tr": "Kuveyt Bilim Merkezi (TSCK)",
+      "category": "foundation",
+      "city": "Salmiya (Hawalli Governorate)",
+      "head_title": "Director General",
+      "head_name": "Musaed Al-Yassin",
+      "head_source_url": "https://kuwaittimes.com/article/48452/kuwait/other-news/scientific-center-summer-programs-inspire-youth/",
+      "website": "https://www.tsck.org.kw",
+      "emails": [
+        {
+          "address": "info@tsck.org.kw",
+          "purpose": "Genel bilgi",
+          "source_url": "https://www.tsck.org.kw/ar/contact/how-to-reach-us/"
+        }
+      ],
+      "phones": [
+        "+965 1848 888",
+        "Faks: +965 2571 0298"
+      ],
+      "address": "Gulf Road, Ras Al-Ardh, Salmiya; P.O. Box 3504, Ras Salmiya 22036, Kuwait",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/tsck",
+      "x_twitter": "",
+      "relevance_tr": "KFAS'a bağlı bilim merkezi; okul ziyaretleri, yaz kampları ve Discovery Place gibi etkileşimli eğitim programları yürütür. Eğitim Programları (Education) departmanı muhatap alınarak taşınabilir uçuş simülatörü atölyeleri merkezde veya merkez aracılığıyla okullarda düzenlenebilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: tsck.org.kw blocked by the egress proxy. Hotline 1848888 and the Ras Salmiya P.O. Box appeared in search snippets (official site + directories) but were not read on the official page; directories also list info@tsck.org.kw, which is NOT included because it was not seen on an official source. Director General's name from Kuwait Times summer-2026 coverage (search snippet); an older source names Rana Al-Nibari as Managing Director - confirm before addressing. Official YouTube surfaced as https://www.youtube.com/@SciCenterKw. || 2026-09-04 (ana oturum ek araması): Resmî 'How to reach us' sayfası (https://www.tsck.org.kw/ar/contact/how-to-reach-us/) arama sonuçlarında listelendi ve özet info@tsck.org.kw, +965 1848888, faks 25710298, P.K. 3504 Ras Salmiya 22036 verdi."
+    },
+    {
+      "name_en": "Sabah Al-Ahmad Center for Giftedness and Creativity (SACGC)",
+      "name_tr": "Sabah Al-Ahmad Üstün Yetenek ve Yaratıcılık Merkezi (SACGC)",
+      "category": "foundation",
+      "city": "Shuwaikh, Kuwait City",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.sacgc.org",
+      "emails": [],
+      "phones": [
+        "+965 2299 1100"
+      ],
+      "address": "Shuwaikh, Block 6, Street 61 (Eissa Al-Abduljader St.), opposite Sheikha Al-Marzouq Hall, Kuwait City",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/sacgc",
+      "x_twitter": "",
+      "relevance_tr": "KFAS'a bağlı, üstün yetenekli öğrenciler ve mucitler için atölye ve yarışmalar düzenleyen merkez; mühendislik/robotik eğitmenleri bulunur. Eğitim Programları ve Ortaklıklar birimi muhatap alınarak havacılık temalı üstün yetenek atölyeleri birlikte yapılabilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: sacgc.org blocked by the egress proxy. Phone and street address come only from third-party business directories surfaced by search (ZoomInfo/Lusha/ContactOut), not from an official page; no email is recorded (directories only show a name-pattern format, which is not acceptable). Head not identified."
+    },
+    {
+      "name_en": "Kuwait Science Club (Al-Nadi Al-Ilmi Al-Kuwaiti)",
+      "name_tr": "Kuveyt Bilim Kulübü (Al-Nadi Al-Ilmi)",
+      "category": "association",
+      "city": "Al-Zahra (Hawalli Governorate)",
+      "head_title": "Chairman of the Board of Directors",
+      "head_name": "Talal Jassem Al-Kharafi",
+      "head_source_url": "https://www.kuna.net.kw/ArticleDetails.aspx?id=3273494&Language=en",
+      "website": "https://www.ksclub.org",
+      "emails": [
+        {
+          "address": "irefaei@ksclub.org",
+          "purpose": "FAI (Dünya Hava Sporları Federasyonu) üye kaydındaki kulüp irtibat adresi",
+          "source_url": "https://www.fai.org/member/kuw-nac"
+        }
+      ],
+      "phones": [
+        "+965 2224 7572"
+      ],
+      "address": "Al-Zahra, Block 7, Kuwait; posta: P.O. Box 23259, Safat 13093, Kuwait",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@kwtscienceclub",
+      "relevance_tr": "1974'te kurulan, gençlere yönelik bilim, buluş ve tarihsel olarak havacılık/model uçak faaliyetleri yürüten yarı resmi kulüp; Orta Doğu Buluşlar Fuarı'nı düzenler. Uçuş Saati için en doğal yerel ortak: Yönetim Kurulu Başkanı Talal Al-Kharafi'ye ve Gençlik Programları/Etkinlikler birimine hitap edilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: ksclub.org blocked by the egress proxy. Website, phone 22247572, location 'Al-Zahra, Block 7' and founding date come from the club's official Instagram bio (https://www.instagram.com/kwtscienceclub/) as rendered in search snippets; official X account @kwtscienceclub, Facebook https://www.facebook.com/ksclub/, Telegram https://t.me/KSC_DCPS. No email seen on an official source. Chairman named in KUNA 5 Feb 2026 and Kuwait Times May 2026 (search snippets). || 2026-09-04 (ana oturum ek araması): FAI resmî üye sayfası (https://www.fai.org/member/kuw-nac) özetinde P.K. 23259 Safat 13093 ve irtibat e-postası görüldü; FAI kaydındaki 7 haneli telefonlar eski format olduğundan alınmadı. Kulüp FAI üyesi olarak havacılık sporları ve model uçak faaliyetleri yürütür."
+    },
+    {
+      "name_en": "LOYAC",
+      "name_tr": "LOYAC (Kuveyt Gençlik Gelişim Kuruluşu)",
+      "category": "youth",
+      "city": "Kuwait City (Shuwaikh)",
+      "head_title": "Founder and Chairperson",
+      "head_name": "Fareah Al-Saqqaf",
+      "head_source_url": "",
+      "website": "https://loyac.org",
+      "emails": [
+        {
+          "address": "contact@loyac.org",
+          "purpose": "General enquiries",
+          "source_url": "https://loyac.org/index-en.html"
+        },
+        {
+          "address": "HR@loyac.org",
+          "purpose": "Recruitment / volunteering HR",
+          "source_url": "https://loyac.org/index-en.html"
+        }
+      ],
+      "phones": [
+        "+965 2242 1200"
+      ],
+      "address": "P.O. Box 64058, Al-Shuwaikh 70451, Kuwait",
+      "contact_form_url": "https://apply.loyac.org/en/",
+      "linkedin": "https://www.linkedin.com/company/loyac",
+      "x_twitter": "",
+      "relevance_tr": "Kuveyt'in en tanınmış gençlik STK'sı; gönüllülük, yaz programları ve okul dışı eğitim etkinlikleri düzenler, MoE ve özel okullarla ilişkileri güçlüdür. Programlar Direktörlüğü muhatap alınarak Uçuş Saati atölyeleri LOYAC'ın gençlik programlarına eklenebilir ve yerel gönüllü sağlanabilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: loyac.org blocked by the egress proxy. Emails, phone (+965 224 21 200), fax and P.O. Box were shown in search snippets whose top result was the official English homepage https://loyac.org/index-en.html; they were not read on the page itself. Founder/chairperson name is from prior knowledge and was NOT re-verified in this session."
+    },
+    {
+      "name_en": "INJAZ Kuwait",
+      "name_tr": "INJAZ Kuveyt",
+      "category": "youth",
+      "city": "Shuwaikh, Kuwait",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://injaz-kuwait.org",
+      "emails": [
+        {
+          "address": "info@injaz-kuwait.org",
+          "purpose": "General enquiries",
+          "source_url": "https://injaz-kuwait.org/"
+        }
+      ],
+      "phones": [
+        "+965 2496 2195"
+      ],
+      "address": "Shuwaikh Industrial 1, Street 7, Plot 74 (next to Alghanim Service Centre), Shuwaikh, Kuwait",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/injaz-kuwait",
+      "x_twitter": "",
+      "relevance_tr": "JA Worldwide/INJAZ Al-Arab ağının Kuveyt üyesi; MoE onaylı olarak devlet ve özel okullarda gönüllü iş dünyası eğitmenleriyle programlar yürütür, dolayısıyla okullara giriş kanalı hazırdır. Programlar/Okul İlişkileri Müdürlüğü muhatap alınarak havacılık kariyer atölyeleri ortak yapılabilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: injaz-kuwait.org blocked by the egress proxy (www host does not resolve). Email, phone and address appeared in search snippets drawn from the official site / official Facebook (https://www.facebook.com/InjazKuwait/) and Linktree (https://linktr.ee/injazkuwait); none could be opened. Head not identified."
+    },
+    {
+      "name_en": "Directorate General of Civil Aviation (DGCA)",
+      "name_tr": "Sivil Havacılık Genel Müdürlüğü (DGCA)",
+      "category": "aviation",
+      "city": "Kuwait International Airport, Al-Farwaniya Governorate",
+      "head_title": "President of Civil Aviation",
+      "head_name": "Sheikh Abdullah Al-Ali Al-Abdullah Al-Salem Al-Sabah",
+      "head_source_url": "https://www.dgca.gov.kw/Management?menuid=9",
+      "website": "https://www.dgca.gov.kw",
+      "emails": [
+        {
+          "address": "aip@dgca.gov.kw",
+          "purpose": "Havacılık Bilgi Hizmetleri (AIS) birimi - genel yazışma için değil, yönlendirme amaçlı",
+          "source_url": "https://www.dgca.gov.kw/ContactUs?menuid=9"
+        }
+      ],
+      "phones": [
+        "+965 2431 9829"
+      ],
+      "address": "Kuwait International Airport, Farwaniya; P.O. Box 17, Safat 13001, Kuwait",
+      "contact_form_url": "https://www.dgca.gov.kw/ContactUs?menuid=9",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Kuveyt'in sivil havacılık otoritesi; havaalanı ve hava trafik kontrol ziyaretleri, resmi himaye (patronage) ve DGCA'nın gençlere yönelik eğitim programlarıyla iş birliği için kilit kurum. Halkla İlişkiler ve Medya Dairesi ile Eğitim/İnsan Kaynakları Geliştirme birimi muhatap alınmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: dgca.gov.kw (www and bare host) blocked by the egress proxy; no email/phone seen. Leadership names (President of Civil Aviation as above; Director General Eng. Yousef Sulaiman Al-Fouzan) come from a search-engine summary that cited the official Management page - the page itself could not be opened and the President's name could not be cross-checked against 2026 news, so confirm before addressing. DGCA news item 'Civil Aviation Launches the First Program' (https://dgca.gov.kw/NewsDetails/Index/215) suggests existing outreach/training initiatives. || 2026-09-04 (ana oturum ek araması): Resmî 'Contact Us' sayfası (dgca.gov.kw/ContactUs?menuid=9) dizinde mevcut; telefon +965 24 319 829, P.K. 17 Safat 13001 ve aip@dgca.gov.kw arama özetinde (resmî site + AIC belgesi) görüldü."
+    },
+    {
+      "name_en": "Public Authority for Youth (PAY)",
+      "name_tr": "Gençlik Genel Kurumu (Kuveyt)",
+      "category": "youth",
+      "city": "Kuwait City",
+      "head_title": "Director General (Acting)",
+      "head_name": "Nasser Al-Sheikh",
+      "head_source_url": "https://e.gov.kw/sites/kgoenglish/Pages/ApplicationPages/NewsDetail.aspx?nid=34675018",
+      "website": "https://www.youth.gov.kw",
+      "emails": [],
+      "phones": [
+        "+965 1880003"
+      ],
+      "address": "",
+      "contact_form_url": "https://e.gov.kw/sites/kgoenglish/Pages/eServices/Youth/EServiceYouthAffairs.aspx",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Gençlik politikası ve gençlik merkezlerinden sorumlu devlet kurumu (2021'de Gençlik İşleri Devlet Bakanlığı ile birleşti); Gençlik ve Spor Devlet Bakanı Tariq Al-Jalahma'ya bağlıdır. Gençlik merkezlerinde simülatör etkinlikleri ve resmi himaye için Gençlik Programları ve Girişimler sektörü muhatap alınmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: youth.gov.kw and e.gov.kw blocked by the egress proxy. Hotline 1880003 surfaced in search snippets tied to the official site/e-gov listing (not opened). Acting DG Nasser Al-Sheikh per Kuwait Government Online news (Sept 2025) and KUNA 12 Aug 2025 (https://www.kuna.net.kw/ArticleDetails.aspx?id=3244240&Language=en). Minister of State for Youth and Sports Tariq Al-Jalahma per the 1 Feb 2026 cabinet reshuffle reported by Anadolu Agency (https://www.aa.com.tr/en/middle-east/kuwait-emir-reshuffles-cabinet-replacing-7-ministers/3817117). No email seen on an official source."
+    },
+    {
+      "name_en": "Kuwait Airways Corporation",
+      "name_tr": "Kuveyt Havayolları",
+      "category": "aviation",
+      "city": "Kuwait International Airport, Al-Farwaniya",
+      "head_title": "Chairman of the Board",
+      "head_name": "Abdulmohsen Salem Al-Fagaan (CEO: Abdul Wahab Al-Shatti)",
+      "head_source_url": "https://www.arabtimesonline.com/news/kuwait-airways-names-abdul-wahab-al-shatti-as-new-ceo/",
+      "website": "https://www.kuwaitairways.com",
+      "emails": [],
+      "phones": [
+        "+965 2434 5555"
+      ],
+      "address": "Kuwait Airways Corporation Head Office, Airport Road, Al-Farwaniya; P.O. Box 394, Safat 13004, Kuwait",
+      "contact_form_url": "https://kuwaitairways.com/en/contact/kac-offices",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Ulusal havayolu; Toplum (Community/CSR) programı eğitim kurumlarını destekler (Kuveyt Üniversitesi'nde Kuwait Airways Salonu) ve CAE ile kadet pilot programı yürütür. Kurumsal İletişim ve CSR birimi muhatap alınarak pilot gönüllüler, hangar/uçuş simülatörü ziyaretleri ve sponsorluk istenebilir; toplum sayfası: https://kuwaitairways.com/en/about/community.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: kuwaitairways.com blocked by the egress proxy. HQ address and switchboard +965 2434 5555 appeared consistently across search snippets (official contact page plus directories) but were not read on the official page; directories also cite customer-relations@kuwaitairways.com, which is NOT included because it was not seen on an official page and is a customer-service mailbox. Chairman/CEO names from Arab Times (search snippet; article not fetched) - confirm on https://www.kuwaitairways.com/en/about/board-of-directors."
+    },
+    {
+      "name_en": "Sheikh Abdullah Al-Salem Cultural Centre (ASCC)",
+      "name_tr": "Şeyh Abdullah Al-Salem Kültür Merkezi (ASCC)",
+      "category": "other",
+      "city": "Al-Shaab / Salmiya, Hawalli Governorate",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.ascckw.com",
+      "emails": [
+        {
+          "address": "info@ascckw.com",
+          "purpose": "General enquiries",
+          "source_url": "https://www.linkedin.com/company/sheikh-abdullah-al-salem-cultural-centre"
+        }
+      ],
+      "phones": [
+        "+965 2553 3555"
+      ],
+      "address": "Arabian Gulf Street, Al-Shaab, Hawalli Governorate, Kuwait",
+      "contact_form_url": "",
+      "linkedin": "https://www.linkedin.com/company/sheikh-abdullah-al-salem-cultural-centre",
+      "x_twitter": "",
+      "relevance_tr": "Emirlik Divanı'na (Amiri Diwan) ait dev müze kompleksi; Uzay Müzesi ile Bilim ve Teknoloji Müzesi ve okul gruplarına yönelik eğitim programları barındırır. Eğitim Programları ve Okul Ziyaretleri birimi muhatap alınarak taşınabilir simülatörler müze içinde okul gruplarına sunulabilir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: ascckw.com blocked by the egress proxy. Email info@ascckw.com, phone +965 2553 3555 and the Arabian Gulf Street address appeared in search snippets attributed to the centre's official LinkedIn company page and website; neither could be opened. Official Facebook https://www.facebook.com/ASCC.kw/. Head not identified."
+    },
+    {
+      "name_en": "Kuwait Teachers Society",
+      "name_tr": "Kuveyt Öğretmenler Derneği",
+      "category": "association",
+      "city": "Dasma, Kuwait City",
+      "head_title": "",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.moalem.org",
+      "emails": [],
+      "phones": [
+        "+965 1820000",
+        "+965 2252 6015",
+        "+965 2257 0860"
+      ],
+      "address": "Salem Al-Jumaah Street, Dasma, Kuwait",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@kts_org_kw",
+      "relevance_tr": "1962'de kurulan, Kuveyt'teki öğretmenlerin meslek örgütü; öğretmenlere doğrudan ulaşmak, öğretmen eğitimi atölyeleri düzenlemek ve okul yönetimlerine tavsiye mektubu almak için Kültürel ve Sosyal Komite muhatap alınmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "2026-09-04: moalem.org blocked by the egress proxy. Website, phones (1820000, 22526015, 22570860), Dasma location and opening hours come from the society's official Instagram bio (https://www.instagram.com/kts_club/) and X profile (https://x.com/kts_org_kw) as rendered in search snippets; Telegram https://t.me/kts_org_kw. No email seen on an official source; head not identified."
+    }
+  ]
+}

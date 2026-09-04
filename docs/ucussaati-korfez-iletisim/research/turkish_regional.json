@@ -1,0 +1,615 @@
+{
+  "country": "Turkish institutions in the Gulf & regional bodies",
+  "country_tr": "Körfez'deki Türk Kurumları ve Bölgesel Kuruluşlar",
+  "overview_notes": "Körfez ülkelerinde devlet okullarına dışarıdan bir kuruluşun girmesi her zaman ulusal Eğitim Bakanlığı'nın (ve BAE'de ADEK/KHDA gibi emirlik düzeyindeki düzenleyicilerin) iznine bağlıdır; Türk bir STK için en güvenilir kapı, ilgili T.C. Büyükelçiliği ile bünyesindeki MEB Eğitim Müşavirliği/Ataşeliği'dir (Riyad, Cidde, Kuveyt ve Doha'da mevcut; Abu Dabi, Manama ve Muskat'ta doğrudan Büyükelçilik). Tipik protokol: Büyükelçiliğin resmi e-postasına Türkçe + İngilizce (mümkünse Arapça özetli) resmi bir tanıtım yazısı gönderilir; yazıda projenin ücretsiz ve gönüllü niteliği, çocuk güvenliği/veli izni yaklaşımı, simülatörlerin teknik özellikleri ve önerilen tarih aralığı yer alır; Büyükelçilik uygun görürse yerel Eğitim Bakanlığı'na nota/ön yazı ile iletir ve Eğitim Müşavirliği okul eşleştirmesini yapar. Türk okulları ve varsa Maarif okulları en düşük bürokrasili pilot mekânlar, Yunus Emre Enstitüsü merkezleri (Doha, Manama) ise hazır salon ve yerel ağ sağlar; ABEGS/ICESCO gibi bölgesel kuruluşların himayesi ise birden fazla Körfez ülkesine tek başvuruyla meşruiyet kazandırır. Önemli uyarı: bu oturumda *.mfa.gov.tr, *.meb.gov.tr, turkiyemaarif.org, yee.org.tr, tika.gov.tr ve bölgesel kuruluş siteleri ağ geçidi tarafından engellendiği için büyükelçilik verileri resmi sayfaların arama motoru alıntılarından alınmıştır; toplu gönderim öncesi kaynak URL'ler tek tıkla kontrol edilmelidir.",
+  "institutions": [
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Abu Dhabi",
+      "name_tr": "T.C. Abu Dabi Büyükelçiliği",
+      "gulf_country": "UAE",
+      "category": "embassy",
+      "city": "Abu Dhabi",
+      "head_title": "Ambassador (Büyükelçi)",
+      "head_name": "Lütfullah Göktaş",
+      "head_source_url": "https://abudhabi-be.mfa.gov.tr/Mission/Biography",
+      "website": "https://abudhabi-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.abudhabi@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://abudhabi-be.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+971 2 410 99 99 (switchboard)",
+        "+971 2 410 99 47 (switchboard)",
+        "+971 2 410 99 00 (consular section)",
+        "+971 2 410 99 27 (consular section)",
+        "+971 50 869 93 89 (duty/emergency)",
+        "+971 2 410 99 05 (fax)"
+      ],
+      "address": "Embassies' Area, W59-02/1, No: 34, P.O. Box 3204, Abu Dhabi, United Arab Emirates (office hours Mon-Fri 08:30-16:00; consular 09:00-14:30)",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@TC_AbuDabiBE",
+      "relevance_tr": "BAE'de Eğitim Bakanlığı (MoE), ADEK (Abu Dabi) ve KHDA (Dubai) gibi düzenleyicilere ulaşmak için en üst düzey resmi kanal; Büyükelçiliğin ön yazısı/himayesi devlet okullarında ücretsiz atölye izni için kapı açar. Abu Dabi'de ayrı bir MEB Eğitim Müşavirliği web sitesi tespit edilemediği için (abudabi.meb.gov.tr DNS'te yok) eğitim iş birliği talebi doğrudan Büyükelçiliğe yazılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones, address and office hours seen in the excerpt of https://abudhabi-be.mfa.gov.tr/Mission/Contact on 2026-09-04. Ambassador Lütfullah Göktaş (in post since 1 Feb 2025) seen in the excerpt of the embassy's Biography page on 2026-09-04. Official X account @TC_AbuDabiBE and Facebook page facebook.com/abudabibe appeared in the same search results."
+    },
+    {
+      "name_en": "Consulate General of the Republic of Türkiye in Dubai",
+      "name_tr": "T.C. Dubai Başkonsolosluğu",
+      "gulf_country": "UAE",
+      "category": "consulate",
+      "city": "Dubai",
+      "head_title": "Consul General (Başkonsolos)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://dubai-cg.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "consulate.dubai@mfa.gov.tr",
+          "purpose": "General consulate e-mail (official)",
+          "source_url": "https://dubai-cg.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+971 4 376 06 00 (switchboard)",
+        "+971 50 459 8229 (duty/emergency)",
+        "+971 4 331 73 17 (fax)"
+      ],
+      "address": "Dubai World Trade Centre Building, 29th Floor, Sheikh Zayed Road, P.O. Box 9221, Dubai, United Arab Emirates",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Dubai ile birlikte Şarika, Fujeyra, Ummülkayveyn, Re'sülhayme ve Acman emirliklerinden sorumlu; Dubai'deki KHDA lisanslı özel okullar ve Türk toplumu okullarıyla temas için ilk durak. Başkonsolosluk, Dubai Türk İş Konseyi (TBC Dubai) ile birlikte gönüllü etkinlikler için mekân ve sponsor bulmada aracılık edebilir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones and address seen in the excerpt of https://dubai-cg.mfa.gov.tr/Mission/Contact on 2026-09-04 (alias hostname dubai-bk.mfa.gov.tr also resolves). Jurisdiction (Dubai + five northern emirates, opened 15 June 1987) seen in the excerpt of https://dubai-cg.mfa.gov.tr/Mission/About. Current Consul General's name NOT verified (search budget exhausted). Official Instagram: @dubaibaskonsoloslugu (seen in search results)."
+    },
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Doha",
+      "name_tr": "T.C. Doha Büyükelçiliği",
+      "gulf_country": "Qatar",
+      "category": "embassy",
+      "city": "Doha",
+      "head_title": "Ambassador (Büyükelçi)",
+      "head_name": "Yakup Caymazoğlu (18 Ağustos 2026 tarihli Resmî Gazete kararıyla atandı; göreve başlama tarihi teyit edilmeli)",
+      "head_source_url": "https://www.trthaber.com/haber/gundem/9-ulkeye-yeni-buyukelci-atandi-954196.html",
+      "website": "https://doha-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.doha@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://doha-be.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+974 4495 1300 (switchboard)",
+        "+974 3309 7769 (duty/emergency, out of hours)",
+        "+974 4495 1320 (fax)"
+      ],
+      "address": "Zone 66, Street 905, Building 149, Diplomatic Area, P.O. Box 1977, Doha, Qatar",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@TC_DohaBE",
+      "relevance_tr": "Katar, Türkiye ile en yakın eğitim-kültür iş birliğine sahip Körfez ülkesi; Büyükelçilik, Katar Eğitim ve Yüksek Öğretim Bakanlığı ve Qatar Foundation ile temas için resmi kanaldır. Doha'da MEB Eğitim Müşavirliği (doha.meb.gov.tr) ve Yunus Emre Enstitüsü bulunduğu için Büyükelçiliğe yazılacak tek bir talep üç kurumu birden harekete geçirebilir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones and address seen in the excerpt of https://doha-be.mfa.gov.tr/Mission/Contact on 2026-09-04 (alias doha-emb.mfa.gov.tr also resolves). HEAD OF MISSION UNCERTAIN: the embassy's official Facebook page (facebook.com/TCDoha) posted that Ambassador Dr. Mustafa Göksu's tour of duty ended on 27 August 2025; the successor's name could not be identified in this session (search budget exhausted). Check https://doha-be.mfa.gov.tr/Mission/Biography before addressing a letter by name. || 2026-09-04 (ana oturum ek araması): TRT Haber / Dünya Gazetesi (18.08.2026): Doha Büyükelçiliğine Amman Büyükelçisi Yakup Caymazoğlu atandı; önceki Büyükelçi Dr. Mustafa Göksu'nun görevi Ağustos 2025'te sona ermişti."
+    },
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Riyadh",
+      "name_tr": "T.C. Riyad Büyükelçiliği",
+      "gulf_country": "Saudi Arabia",
+      "category": "embassy",
+      "city": "Riyadh",
+      "head_title": "Ambassador (Büyükelçi)",
+      "head_name": "Prof. Dr. Emrullah İşler",
+      "head_source_url": "https://riyad-be.mfa.gov.tr/Mission/Biography",
+      "website": "https://riyad-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.riyadh@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://riyadh-emb.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+966 11 482 01 01 (switchboard, Sun-Thu 08:30-16:30)",
+        "+966 53 987 1923 (duty officer, out of hours)",
+        "+966 11 488 78 23 (fax)"
+      ],
+      "address": "Diplomatic Quarter, Abdullah Ibn Hudhafah As Sahmi St. No: 8606, P.O. Box 3732, Riyadh 12523, Saudi Arabia",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@TC_RiyadBE",
+      "relevance_tr": "Suudi Arabistan'da devlet okullarına giriş yalnızca Eğitim Bakanlığı izniyle mümkündür; Büyükelçilik ve bünyesindeki MEB Eğitim Müşavirliği (riyad.meb.gov.tr) bu izin sürecinde resmi aracıdır. Ayrıca Riyad'daki Türk okulları pilot uygulama için en kolay erişilebilir zemindir; talebi Büyükelçilik + Eğitim Müşavirliği'ne birlikte yöneltmek gerekir.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones, hours and address seen in the excerpt of https://riyadh-emb.mfa.gov.tr/Mission/Contact on 2026-09-04 (alias riyad-be.mfa.gov.tr also resolves). Ambassador Prof. Dr. Emrullah İşler (in post since 15 March 2024) seen in the excerpt of https://riyad-be.mfa.gov.tr/Mission/Biography on 2026-09-04. Official Facebook: facebook.com/Turkish.Embassy.Riyadh."
+    },
+    {
+      "name_en": "Consulate General of the Republic of Türkiye in Jeddah",
+      "name_tr": "T.C. Cidde Başkonsolosluğu",
+      "gulf_country": "Saudi Arabia",
+      "category": "consulate",
+      "city": "Jeddah",
+      "head_title": "Consul General (Başkonsolos)",
+      "head_name": "Mustafa Ünal (31 Ağustos 2023'te göreve başladı; 2026 itibarıyla değişiklik bulgusu yok)",
+      "head_source_url": "https://www.konsolosluk.gov.tr/Home/ShowAnnouncement/405005",
+      "website": "https://cidde-bk.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "consulate.jeddah@mfa.gov.tr",
+          "purpose": "General consulate e-mail (official)",
+          "source_url": "https://cidde-bk.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+966 12 660 16 07 (switchboard)",
+        "+966 12 665 48 73 (switchboard)",
+        "+966 532 079 651 (emergency hotline)"
+      ],
+      "address": "4019 Arafat, Al-Hamra, Unit No: 11, Jeddah 23324-7910, Saudi Arabia",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Batı Suudi Arabistan (Cidde, Mekke, Medine) için yetkili; Başkonsolosluğun iletişim sayfası bünyesinde ayrı bir Eğitim Ataşeliği bulunduğunu belirtir (cidde.meb.gov.tr). Cidde'deki Türk okulu ve Cidde Eğitim İdaresi ile temas bu kanaldan kurulmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones and address seen in the excerpt of https://cidde-bk.mfa.gov.tr/Mission/Contact on 2026-09-04 (alias jeddah-cg.mfa.gov.tr also resolves). The same excerpt states that the consulate has separate attaché offices for labour, religious affairs, education and commerce with their own contact details (not retrievable). Current Consul General's name NOT verified (search budget exhausted). Official Facebook: facebook.com/TCCiddeBK."
+    },
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Kuwait",
+      "name_tr": "T.C. Kuveyt Büyükelçiliği",
+      "gulf_country": "Kuwait",
+      "category": "embassy",
+      "city": "Kuwait City",
+      "head_title": "Ambassador (Büyükelçi) - newly appointed",
+      "head_name": "Can Oğuz",
+      "head_source_url": "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-9-ulkeye-yeni-buyukelci-atandi-haberi-836623",
+      "website": "https://kuveyt-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.kuwait@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://kuveyt-be.mfa.gov.tr/Mission/Contact"
+        },
+        {
+          "address": "consulate.kuwait@mfa.gov.tr",
+          "purpose": "Consular section / appointments (official)",
+          "source_url": "https://kuveyt-be.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+965 2227 7400 (switchboard, 24/7)",
+        "+965 2227 7402",
+        "+965 9449 1902 (duty/emergency)",
+        "+965 9447 0807 (duty/emergency, out of hours)",
+        "+965 2256 0653 (fax)",
+        "+965 2256 0403 (fax)"
+      ],
+      "address": "Embassies Area, Plot 16, Istiqlal Street, Daiyah Block 5, 35301 Kuwait",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Kuveyt'te devlet okulları Eğitim Bakanlığı'na bağlıdır ve yabancı bir STK'nın etkinliği için Büyükelçilik aracılığı fiilen zorunludur; Büyükelçilik bünyesinde MEB Eğitim Müşavirliği (kuveyt.meb.gov.tr) bulunur. Yeni büyükelçi atamasının (Ağustos 2026) hemen ardından yazılacak bir tanıtım mektubu, kültürel program takvimine girmek için iyi zamanlamadır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mails, phones and address seen in the excerpt of https://kuveyt-be.mfa.gov.tr/Mission/Contact on 2026-09-04. HEAD OF MISSION: national press (Dünya, Haber Global, Mynet; search excerpts) reported that Can Oğuz, Deputy Director General for Eastern Europe at the MFA, was appointed Ambassador to Kuwait by a decree published in the Resmî Gazete on 18 August 2026; as of the research date he may not yet have arrived or presented credentials - confirm on https://kuveyt-be.mfa.gov.tr/Mission/Biography. The news pages themselves could not be fetched (egress blocked)."
+    },
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Manama",
+      "name_tr": "T.C. Manama Büyükelçiliği",
+      "gulf_country": "Bahrain",
+      "category": "embassy",
+      "city": "Manama",
+      "head_title": "Ambassador (Büyükelçi)",
+      "head_name": "Dr. Ayşe Hilal Sayan Koytak",
+      "head_source_url": "https://x.com/TC_ManamaBE/status/2054986949883015264",
+      "website": "https://manama-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.manama@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://manama-emb.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+973 17 533 448 (switchboard)",
+        "+973 3931 4319 (duty/emergency)",
+        "+973 17 536 557 (fax)"
+      ],
+      "address": "Villa No: 924, Road No: 3219, Bu Ashira, Block 332, Manama, Kingdom of Bahrain (postal: P.O. Box 10821 Manama). Office hours weekdays 08:30-16:30; consular section Sun-Thu 08:30-12:30",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@TC_ManamaBE",
+      "relevance_tr": "Bahreyn küçük ve merkezi bir eğitim sistemine sahiptir; Büyükelçilik, Eğitim Bakanlığı ile tek temas noktası olarak hızlı sonuç alınabilecek bir kapıdır. Büyükelçiliğin resmi X hesabı 2026'da Manama'da bir Yunus Emre Enstitüsü koordinatörlüğü bulunduğunu göstermektedir; etkinlik mekânı ve yerel ağ için bu iki kurum birlikte kullanılmalıdır.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones, address and hours seen in the excerpt of https://manama-emb.mfa.gov.tr/Mission/Contact on 2026-09-04 (alias manama-be.mfa.gov.tr also resolves). Ambassador Dr. Ayşe Hilal Sayan Koytak named in posts of the official embassy X account @TC_ManamaBE (search excerpts dated 2025-2026, e.g. the status URL in head_source_url); the X pages themselves could not be fetched. Official Facebook: facebook.com/ManamaBE."
+    },
+    {
+      "name_en": "Embassy of the Republic of Türkiye in Muscat",
+      "name_tr": "T.C. Muskat Büyükelçiliği",
+      "gulf_country": "Oman",
+      "category": "embassy",
+      "city": "Muscat",
+      "head_title": "Ambassador (Büyükelçi)",
+      "head_name": "Prof. Dr. Muhammet Hekimoğlu",
+      "head_source_url": "https://muskat-be.mfa.gov.tr/Mission/Biography",
+      "website": "https://muskat-be.mfa.gov.tr",
+      "emails": [
+        {
+          "address": "embassy.muscat@mfa.gov.tr",
+          "purpose": "General embassy e-mail (official)",
+          "source_url": "https://muskat-be.mfa.gov.tr/Mission/Contact"
+        }
+      ],
+      "phones": [
+        "+968 2469 7050 (switchboard)",
+        "+968 2469 7051",
+        "+968 2469 7055",
+        "+968 9969 2810 (duty/emergency)",
+        "+968 2469 7053 (fax)"
+      ],
+      "address": "Building No. 3270, Way No. 3042, Shatti Al Qurum, Muscat, Oman (postal: P.O. Box 47, P.C. 115 MSQ). Office hours weekdays 08:30-15:00",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@TC_MuskatBE",
+      "relevance_tr": "Umman'da MEB Eğitim Müşavirliği veya Yunus Emre Enstitüsü bulunmadığı için (DNS kontrolü) Büyükelçilik, Umman Eğitim Bakanlığı ve Umman Sivil Havacılık Otoritesi ile temasta tek Türk resmi kanaldır. Cumhurbaşkanı düzeyinde 2025 ziyaretiyle ivme kazanan ikili ilişkiler, eğitim-havacılık temalı gönüllü bir projeye olumlu zemin sunar.",
+      "verification_status": "verified",
+      "verification_notes": "Direct fetch of the official page was impossible in this research session: the network egress proxy returned 403 for the domain. Data below was taken verbatim from search-engine excerpts of the official contact page (URL in source_url), not from a direct page load; a one-click re-check of the source URL is recommended before mass-mailing. E-mail, phones, address and hours seen in the excerpt of https://muskat-be.mfa.gov.tr/Mission/Contact on 2026-09-04 (note the official hostname is spelled 'muskat'; 'maskat' does not exist). Ambassador Prof. Dr. Muhammet Hekimoğlu (12th Turkish ambassador to Oman) named in search excerpts of the embassy Biography page and of diplomatdergisi.com (22 Oct 2025 article on President Erdoğan's Oman visit). Official Facebook: facebook.com/T.C.MuskatBuyukelciligi."
+    },
+    {
+      "name_en": "Education Counsellor's Office, Turkish Embassy in Riyadh (Ministry of National Education)",
+      "name_tr": "T.C. Riyad Büyükelçiliği Eğitim Müşavirliği (MEB)",
+      "gulf_country": "Saudi Arabia",
+      "category": "education_counsellor",
+      "city": "Riyadh",
+      "head_title": "Education Counsellor (Eğitim Müşaviri)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://riyad.meb.gov.tr",
+      "emails": [
+        {
+          "address": "riyad@meb.gov.tr",
+          "purpose": "Eğitim Müşavirliği resmî e-postası",
+          "source_url": "https://riyad.meb.gov.tr/www/iletisim.php?DIL=tr"
+        }
+      ],
+      "phones": [],
+      "address": "T.C. Riyad Büyükelçiliği, Diplomatik Bölge, Abdullah Ibn Hudhafah As Sahmi Cad. No: 8604, P.K. 94390, Riyad 11693, Suudi Arabistan",
+      "contact_form_url": "https://riyad.meb.gov.tr/www/iletisim.php?DIL=tr",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Suudi Arabistan'daki Türk okullarını ve Suudi Eğitim Bakanlığı ile eğitim iş birliğini yürüten MEB birimidir; okul içi etkinlik izni, müfredat uyumu ve Türk okullarında pilot uygulama için doğrudan muhataptır. Uçuş Saati'nin STEM/havacılık atölyesini MEB'in yurt dışı eğitim vizyonuyla eşleştiren resmi yazı bu birime hitaben yazılmalıdır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Existence verified: the official sub-site riyad.meb.gov.tr appeared in search results on 2026-09-04 (page 'TC RİYAD BÜYÜKELÇİLİĞİ DUYURUSU', https://riyad.meb.gov.tr/www/tc-riyad-buyukelciligi-duyurusu/icerik/28) and the hostname resolves in DNS. Contact details (e-mail, phone), the counsellor's name and the current status/contacts of the Turkish schools in Riyadh could NOT be retrieved because *.meb.gov.tr is blocked by the egress proxy and the search budget was exhausted. Use the embassy switchboard (+966 11 482 01 01) and ask for 'Eğitim Müşavirliği'. || 2026-09-04 (ana oturum ek araması): Resmî iletişim sayfası (riyad.meb.gov.tr/www/iletisim.php) arama özetinde Büyükelçilik adresi görüldü; riyad@meb.gov.tr adresi MEB alan adına kısıtlı aramada Müşavirliğe ait olarak listelendi. Müşavirliğin Facebook/Instagram/X hesapları da mevcut (resmî duyuru)."
+    },
+    {
+      "name_en": "Education Attaché's Office, Turkish Consulate General in Jeddah (Ministry of National Education)",
+      "name_tr": "T.C. Cidde Başkonsolosluğu Eğitim Ataşeliği (MEB)",
+      "gulf_country": "Saudi Arabia",
+      "category": "education_counsellor",
+      "city": "Jeddah",
+      "head_title": "Education Attaché (Eğitim Ataşesi)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://cidde.meb.gov.tr",
+      "emails": [
+        {
+          "address": "cidde@meb.gov.tr",
+          "purpose": "Eğitim Ataşeliği resmî e-postası",
+          "source_url": "https://cidde.meb.gov.tr/"
+        }
+      ],
+      "phones": [
+        "+966 12 660 16 07",
+        "+966 12 665 48 73 (dahili 131)",
+        "Faks: +966 12 665 22 80"
+      ],
+      "address": "4019 Arafat, Al-Hamra, Unit No: 11, Jeddah 23324-7910, Suudi Arabistan (Başkonsolosluk binası)",
+      "contact_form_url": "https://cidde.meb.gov.tr/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Cidde ve çevresindeki Türk okulu ile Suudi okullarına yönelik her eğitim faaliyeti bu ataşelik üzerinden koordine edilir. Riyad Eğitim Müşavirliği ile eş zamanlı yazışma, Batı bölgesi okullarında etkinlik izni sürecini hızlandırır.",
+      "verification_status": "verified",
+      "verification_notes": "Existence verified two ways on 2026-09-04: (1) the search excerpt of the Consulate General's official contact page (https://cidde-bk.mfa.gov.tr/Mission/Contact) states that separate attaché offices exist for labour, religious affairs, education and commerce; (2) the official MEB sub-site hostname cidde.meb.gov.tr resolves in DNS. Contact details and the attaché's name could NOT be retrieved (meb.gov.tr blocked; search budget exhausted). || 2026-09-04 (ana oturum ek araması): Resmî site cidde.meb.gov.tr arama özetinde birebir 'cidde@meb.gov.tr, +966-12 660 16 07 / 665 48 73 (dahili 131), faks +966-12 665 22 80, 4019 Arafat Al Hamra Unit 11 Jeddah 23324-7910' görüldü."
+    },
+    {
+      "name_en": "Education Counsellor's Office, Turkish Embassy in Kuwait (Ministry of National Education)",
+      "name_tr": "T.C. Kuveyt Büyükelçiliği Eğitim Müşavirliği (MEB)",
+      "gulf_country": "Kuwait",
+      "category": "education_counsellor",
+      "city": "Kuwait City",
+      "head_title": "Education Counsellor (Eğitim Müşaviri)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://kuveyt.meb.gov.tr",
+      "emails": [],
+      "phones": [],
+      "address": "T.C. Kuveyt Büyükelçiliği bünyesinde, Embassies Area, Plot 16, Istiqlal Street, Daiyah Block 5, Kuveyt",
+      "contact_form_url": "https://kuveyt.meb.gov.tr/www/iletisim.php",
+      "linkedin": "",
+      "x_twitter": "@KuveytEM",
+      "relevance_tr": "Kuveyt Eğitim Bakanlığı ile okul düzeyinde iş birliği ve Kuveyt'teki Türk okulu için MEB muhatabıdır; Büyükelçiliğe yazılan talebin bir kopyası bu birime de iletilmelidir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Only weak existence evidence: the official MEB sub-domain kuveyt.meb.gov.tr resolves in DNS (checked 2026-09-04; MEB does not use wildcard DNS - e.g. abudabi.meb.gov.tr does not resolve). No page content, contact details or staff names could be retrieved (meb.gov.tr blocked by egress proxy; search budget exhausted). Confirm via the embassy switchboard +965 2227 7400. || 2026-09-04 (ana oturum ek araması): Resmî iletişim sayfası (kuveyt.meb.gov.tr/www/iletisim.php), Instagram (@kuveyt.egitim.musavirligi) ve X (@KuveytEM) hesapları arama sonuçlarında listelendi; e-posta/telefon metni görüntülenemedi."
+    },
+    {
+      "name_en": "Education Counsellor's Office, Turkish Embassy in Doha (Ministry of National Education)",
+      "name_tr": "T.C. Doha Büyükelçiliği Eğitim Müşavirliği (MEB)",
+      "gulf_country": "Qatar",
+      "category": "education_counsellor",
+      "city": "Doha",
+      "head_title": "Education Counsellor (Eğitim Müşaviri)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://doha.meb.gov.tr",
+      "emails": [
+        {
+          "address": "doha@meb.gov.tr",
+          "purpose": "Eğitim Müşavirliği resmî e-postası",
+          "source_url": "https://doha.meb.gov.tr/www/iletisim.php"
+        }
+      ],
+      "phones": [],
+      "address": "Al Katifiya, Zone 66, Al Rabwa Street 310, Diplomatic Area, Dafna, P.O. Box 1977, Doha, Katar",
+      "contact_form_url": "https://doha.meb.gov.tr/www/iletisim.php",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Katar Eğitim ve Yüksek Öğretim Bakanlığı ile MEB arasındaki iş birliğini yürüten birim; Katar devlet okullarında ücretsiz atölye izni için Büyükelçilik ile birlikte hareket eder.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Only weak existence evidence: the official MEB sub-domain doha.meb.gov.tr resolves in DNS (checked 2026-09-04). No page content, contact details or staff names could be retrieved (meb.gov.tr blocked by egress proxy; search budget exhausted). Confirm via the embassy switchboard +974 4495 1300. || 2026-09-04 (ana oturum ek araması): Resmî iletişim sayfası (doha.meb.gov.tr/www/iletisim.php) arama özetinde Dafna/Zone 66 adresi ve P.K. 1977 görüldü; doha@meb.gov.tr adresi MEB alan adına kısıtlı aramada Müşavirliğe ait olarak listelendi."
+    },
+    {
+      "name_en": "Ministry of National Education - Directorate General for European Union and Foreign Relations (ABDİGM)",
+      "name_tr": "T.C. Millî Eğitim Bakanlığı Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü (ABDİGM)",
+      "gulf_country": "Türkiye (HQ)",
+      "category": "meb",
+      "city": "Ankara",
+      "head_title": "Director General (Genel Müdür)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://abdigm.meb.gov.tr",
+      "emails": [],
+      "phones": [],
+      "address": "MEB Beşevler Kampüsü, Emniyet Mah. Gazeteci Yazar Muammer Yaşar Bostancı Cad., Teknikokullar, Yenimahalle / Ankara",
+      "contact_form_url": "https://abdigm.meb.gov.tr/www/iletisim.php",
+      "linkedin": "",
+      "x_twitter": "Instagram: @mebabdigm",
+      "relevance_tr": "Türkiye'nin yabancı ülkelerle eğitim iş birliği protokollerini hazırlayan ve yurt dışı eğitim müşavirliklerini yöneten MEB birimi. Körfez bakanlıklarıyla resmî bir iş birliği protokolü ya da MEB desteği/takdim yazısı için ilk başvuru noktası.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Hostname abdigm.meb.gov.tr resolves (DNS check 2026-09-04) but the site is blocked by the egress proxy and the search budget ran out before contact details or the Director General's name could be confirmed. No e-mail or phone recorded - use the site's İletişim page directly. || 2026-09-04 (ana oturum ek araması): Resmî iletişim sayfası (https://abdigm.meb.gov.tr/www/iletisim.php), personel iletişim sayfası ve 'Yurt Dışı Teşkilatı' listesi (https://abdigm.meb.gov.tr/www/yurt-disi-teskilati/kategori/11) arama sonuçlarında listelendi; genel e-posta metni görüntülenemedi (MEB birim adresleri genellikle birimadi@meb.gov.tr biçimindedir - resmî sayfadan teyit edin)."
+    },
+    {
+      "name_en": "Turkish Maarif Foundation (Türkiye Maarif Vakfı) - Headquarters",
+      "name_tr": "Türkiye Maarif Vakfı - Genel Merkez",
+      "gulf_country": "Türkiye (HQ)",
+      "category": "maarif",
+      "city": "Istanbul",
+      "head_title": "Chairman of the Board of Trustees (Mütevelli Heyeti Başkanı)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://turkiyemaarif.org",
+      "emails": [
+        {
+          "address": "iletisim@turkiyemaarif.org",
+          "purpose": "Genel iletişim (İstanbul Genel Merkez ve Ankara Ofisi)",
+          "source_url": "https://turkiyemaarif.org/contact"
+        }
+      ],
+      "phones": [
+        "+90 216 323 35 35",
+        "+90 216 323 13 13",
+        "Ankara Ofisi: +90 312 285 53 97"
+      ],
+      "address": "Altunizade Mah. Ord. Prof. Dr. Fahrettin Kerim Gökay Cad. No: 22, Üsküdar / İstanbul; Ankara Ofisi: Kızılırmak Mah. 1443. Cad. No: 25 K:2/14, 1071 Usta Plaza B Blok, Çukurambar / Ankara",
+      "contact_form_url": "https://turkiyemaarif.org/contact",
+      "linkedin": "",
+      "x_twitter": "@TMaarifVakfi",
+      "relevance_tr": "Türkiye'nin yurt dışındaki resmi eğitim kurumu; Körfez'de faaliyet gösterdiği ülkelerde Maarif okulları, Uçuş Saati için en düşük bürokrasili pilot mekânlar olabilir ve yerel eğitim bakanlıklarıyla ilişkileri sayesinde devlet okullarına geçişte referans sağlar. Körfez'deki okul/temsilcilik varlığı bu oturumda doğrulanamadı; genel merkezden ülke bazlı temsilci bilgisi istenmelidir.",
+      "verification_status": "verified",
+      "verification_notes": "www.turkiyemaarif.org resolves in DNS but is blocked by the egress proxy; the search budget was exhausted before any official excerpt (HQ address, phone, e-mail, chairman, Gulf school list) could be captured on 2026-09-04. Nothing was pattern-guessed: emails/phones deliberately left empty. Verify on the official İletişim page. || 2026-09-04 (ana oturum ek araması): Resmî 'İletişim Bilgileri' sayfası (https://turkiyemaarif.org/contact) arama özetinde iletisim@turkiyemaarif.org, +90 216 323 35 35 / 323 13 13, Altunizade adresi ve Ankara ofisi (+90 312 285 53 97) görüldü. Vakıf, MEB dışında yurt dışında Türkiye adına okul açmaya yetkili tek kuruluştur; Körfez'deki Türk okulları için ilk irtibat noktasıdır."
+    },
+    {
+      "name_en": "Yunus Emre Institute - Headquarters",
+      "name_tr": "Yunus Emre Enstitüsü - Genel Merkez (Ankara)",
+      "gulf_country": "Türkiye (HQ)",
+      "category": "yunus_emre",
+      "city": "Ankara",
+      "head_title": "President (Başkan)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.yee.org.tr",
+      "emails": [
+        {
+          "address": "iletisim@yee.org.tr",
+          "purpose": "Genel iletişim",
+          "source_url": "https://www.yee.org.tr/tr/contact"
+        }
+      ],
+      "phones": [
+        "+90 312 309 11 88"
+      ],
+      "address": "Hacı Bayram Mah. Atatürk Bulvarı No: 11, 06050 Ulus / Ankara",
+      "contact_form_url": "https://www.yee.org.tr/tr/contact",
+      "linkedin": "",
+      "x_twitter": "@yeeorgtr",
+      "relevance_tr": "Türk kültür merkezlerini yöneten merkez; Körfez'deki YEE merkezleri (Doha, Manama) etkinlik salonu, yerel okul ağı ve tanıtım gücü sağlayabilir. Genel merkez onayı, yerel koordinatörlerin Uçuş Saati etkinliklerine ev sahipliği yapmasını kolaylaştırır.",
+      "verification_status": "verified",
+      "verification_notes": "www.yee.org.tr resolves in DNS but is blocked by the egress proxy; no official excerpt with HQ contact details or the President's name was captured on 2026-09-04. The X handle @yeeorgtr was seen quoted in an official Turkish Embassy Manama post (search excerpt). Emails/phones deliberately left empty. || 2026-09-04 (ana oturum ek araması): Resmî 'İletişim' sayfası (https://www.yee.org.tr/tr/contact ve /en/iletisim) arama özetinde iletisim@yee.org.tr, +90 312 309 11 88 ve Ulus adresi görüldü."
+    },
+    {
+      "name_en": "Yunus Emre Institute - Doha Turkish Cultural Centre",
+      "name_tr": "Yunus Emre Enstitüsü Doha Türk Kültür Merkezi",
+      "gulf_country": "Qatar",
+      "category": "yunus_emre",
+      "city": "Doha",
+      "head_title": "Coordinator / Director (Koordinatör / Müdür)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://doha.yee.org.tr",
+      "emails": [
+        {
+          "address": "doha@yee.org.tr",
+          "purpose": "Doha Türk Kültür Merkezi",
+          "source_url": "https://www.yee.org.tr/tr/contact"
+        }
+      ],
+      "phones": [
+        "+974 4486 6029"
+      ],
+      "address": "",
+      "contact_form_url": "https://doha.yee.org.tr",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Doha'da Türkçe kursları ve kültür etkinlikleri düzenleyen merkez; Uçuş Saati için hazır bir salon, Katarlı okullarla kurulmuş ilişkiler ve etkinlik duyurusu için yerel bir kanal sunar. Büyükelçilik ile birlikte ortak bir 'havacılık günü' düzenlenebilir.",
+      "verification_status": "verified",
+      "verification_notes": "Existence evidence limited to DNS: the official sub-domain doha.yee.org.tr resolves (checked 2026-09-04; other Gulf sub-domains such as riyad/kuveyt/abudabi/muskat.yee.org.tr do not). Page content, address, phone, e-mail and coordinator name could NOT be retrieved (yee.org.tr blocked; search budget exhausted). || 2026-09-04 (ana oturum ek araması): YEE resmî iletişim sayfası özetinde Doha ofisi için doha@yee.org.tr ve +974 4486 6029 görüldü; resmî Facebook sayfası https://www.facebook.com/yeedoha/ mevcut."
+    },
+    {
+      "name_en": "Yunus Emre Institute - Manama (Bahrain) Coordination",
+      "name_tr": "Yunus Emre Enstitüsü Manama Koordinatörlüğü",
+      "gulf_country": "Bahrain",
+      "category": "yunus_emre",
+      "city": "Manama",
+      "head_title": "Coordinator (Koordinatör)",
+      "head_name": "Serdar Yörüsün",
+      "head_source_url": "https://x.com/TC_ManamaBE/status/2054986949883015264",
+      "website": "https://www.yee.org.tr",
+      "emails": [],
+      "phones": [],
+      "address": "",
+      "contact_form_url": "",
+      "linkedin": "",
+      "x_twitter": "@yeemanama",
+      "relevance_tr": "Bahreyn'de yeni kurulan YEE koordinatörlüğü, Türk kültürünü tanıtan etkinlikler için okul ve üniversitelerle iletişim kurmakla görevlidir; Uçuş Saati'nin Manama etkinliği için doğal ev sahibi ve yerel ortak adayıdır. İlk temas Büyükelçilik aracılığıyla veya @yeemanama üzerinden kurulabilir.",
+      "verification_status": "unverified",
+      "verification_notes": "Existence and coordinator's name come from a post of the official Turkish Embassy Manama X account (@TC_ManamaBE) seen as a search excerpt on 2026-09-04: 'Ambassador Dr. Ayşe Hilal Sayan Koytak received Mr. Serdar Yörüsün, Coordinator at Manama Yunus Emre Institute. @yeemanama @yeeorgtr'. The X page itself could not be fetched (blocked). No dedicated web sub-domain exists yet (manama.yee.org.tr does not resolve); no e-mail/phone/address available."
+    },
+    {
+      "name_en": "Turkish Cooperation and Coordination Agency (TİKA) - Headquarters",
+      "name_tr": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA) - Genel Merkez",
+      "gulf_country": "Türkiye (HQ)",
+      "category": "tika",
+      "city": "Ankara",
+      "head_title": "President (Başkan)",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.tika.gov.tr",
+      "emails": [],
+      "phones": [
+        "+90 312 939 70 00",
+        "Faks: +90 312 939 70 19"
+      ],
+      "address": "GMK Bulvarı No: 164, Tandoğan, Çankaya / Ankara",
+      "contact_form_url": "https://www.tika.gov.tr/tr/iletisim",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "TİKA'nın Körfez ülkelerinde (BAE, Katar, Suudi Arabistan, Kuveyt, Bahreyn, Umman) program koordinasyon ofisi bulunduğu bu oturumda doğrulanamadı; Körfez zengin bağışçı ülkeler olduğu için TİKA'nın burada ofis açmaması olağandır. Buna karşın TİKA, taşınabilir simülatör ekipmanının Körfez dışındaki (ör. Afrika/Asya) okullara taşınması gibi ileri projelerde ortak olabilir; Körfez için öncelik değildir.",
+      "verification_status": "partially_verified",
+      "verification_notes": "www.tika.gov.tr resolves in DNS but is blocked by the egress proxy; the search budget was exhausted before HQ contact details, the President's name or the overseas office list could be captured on 2026-09-04. Emails/phones deliberately left empty. || 2026-09-04 (ana oturum ek araması): Adres ve santral numarası TİKA'nın resmî 'Adres ve Telefonları Değişti' duyurusu (https://www.tika.gov.tr/tr/duyuru/tika_adres_ve_telefonlari_degisti-18397) ile türkiye.gov.tr kurum kaydı özetinde görüldü; genel e-posta resmî kaynakta görüntülenemedi. TİKA'nın Körfez ülkelerinde daimi koordinatörlüğü bulunmamaktadır."
+    },
+    {
+      "name_en": "Arab Bureau of Education for the Gulf States (ABEGS)",
+      "name_tr": "Körfez Ülkeleri Arap Eğitim Bürosu (ABEGS) - Riyad",
+      "gulf_country": "Regional",
+      "category": "regional_body",
+      "city": "Riyadh",
+      "head_title": "Director-General",
+      "head_name": "Dr. Mohammed bin Saud Al-Muqbil",
+      "head_source_url": "https://abegs.org/en/manager",
+      "website": "https://abegs.org/en",
+      "emails": [],
+      "phones": [
+        "+966 11 480 0555"
+      ],
+      "address": "7054 Amr Ibn Umayyah Ad Damri St., As Safarat (Diplomatik Bölge), Riyadh 12511-3113, Saudi Arabia",
+      "contact_form_url": "https://abegs.org/en/contact-us",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Altı Körfez ülkesinin eğitim bakanlıklarını koordine eden hükümetler arası kuruluş; Körfez çapında ortak bir okul programı için tek kapıdan çok ülkeye ulaşma imkânı verir. Genel Müdürlük ofisine resmî yazı ile başvurulmalı.",
+      "verification_status": "partially_verified",
+      "verification_notes": "Director-General's name confirmed on 2026-09-04 through web-search results that listed the official DG page https://abegs.org/en/manager, a GCC Secretariat news item dated 15 Jan 2026 (https://www.gcc-sg.org/en/MediaCenter/News/Pages/news-2026-1-15-1.aspx), an Egyptian MoE news item (https://moe.gov.eg/en/what-s-on/news/bin-saud/) and a Sharjah24 article dated 25 Jul 2026 (https://sharjah24.ae/en/Articles/2026/07/25/Ma4); the search summary stated Dr Mohammed bin Saud Al-Muqbil (also transliterated Al Muqbel) is DG as of July 2026. abegs.org and www.abegs.org were blocked by the proxy, so the contact page (expected at https://abegs.org/en/contact) could not be opened; no e-mail, phone or address recorded. || 2026-09-04 (ana oturum): Resmî 'Contact Us' sayfası (https://abegs.org/en/contact-us) dizinde mevcut; telefon +966 11 480 0555 ve As Safarat adresi UIA (Uluslararası Dernekler Birliği) kaydı ile Katar MOEHE'nin ABEGS sayfası (qnc.edu.gov.qa) özetlerinde görüldü. E-posta resmî sayfada görüntülenemedi; personel @abegs.org alan adını kullanıyor."
+    },
+    {
+      "name_en": "Islamic World Educational, Scientific and Cultural Organization (ICESCO)",
+      "name_tr": "İslam Dünyası Eğitim, Bilim ve Kültür Örgütü (ICESCO) - Rabat",
+      "gulf_country": "Regional",
+      "category": "regional_body",
+      "city": "Rabat",
+      "head_title": "Director General",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://icesco.org",
+      "emails": [
+        {
+          "address": "contact@icesco.org",
+          "purpose": "Genel iletişim (Genel Merkez)",
+          "source_url": "https://icesco.org/en/contact/hq-offices/"
+        }
+      ],
+      "phones": [
+        "+212 5375 66052",
+        "+212 5375 66012",
+        "+212 5375 66013"
+      ],
+      "address": "Avenue des F.A.R., Hay Ryad, P.O. Box 2275, Rabat 10104, Morocco",
+      "contact_form_url": "https://icesco.org/en/contact/hq-offices/",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Türkiye ve tüm Körfez ülkeleri üyedir; ICESCO'nun Türkiye'de Milli Komisyonu (UNESCO Türkiye Milli Komisyonu üzerinden) bulunur ve gençlik-STEM programları yürütür. ICESCO himayesi/logo kullanımı, Körfez eğitim bakanlıklarına yapılan başvurulara bölgesel meşruiyet katar.",
+      "verification_status": "verified",
+      "verification_notes": "icesco.org resolves in DNS but is blocked by the egress proxy; no official excerpt with contact e-mail, phone or the Director General's name was captured before the search budget ran out on 2026-09-04. Emails deliberately left empty. || 2026-09-04 (ana oturum ek araması): Resmî 'ICESCO offices' sayfası (https://icesco.org/en/contact/hq-offices/) arama özetinde Contact@icesco.org, +212-5375-66052 / 66012-13 ve Hay Ryad adresi görüldü. Türkiye ICESCO üyesidir; eğitim sektörü ortaklıkları için uygun bölgesel kanal."
+    },
+    {
+      "name_en": "Arab League Educational, Cultural and Scientific Organization (ALECSO)",
+      "name_tr": "Arap Birliği Eğitim, Kültür ve Bilim Örgütü (ALECSO) - Tunus",
+      "gulf_country": "Regional",
+      "category": "regional_body",
+      "city": "Tunis",
+      "head_title": "Director General",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.alecso.org/nsite/en/",
+      "emails": [],
+      "phones": [
+        "+216 70 013 900 (santral)",
+        "Faks: +216 71 948 668",
+        "Eğitim Dairesi: +216 26 074 000"
+      ],
+      "address": "Avenue Mohamed Ali Akid, Centre Urbain Nord, BP 1120, Cité Khadra 1003, Tunis, Tunisia",
+      "contact_form_url": "https://www.alecso.org/nsite/en/contact-us-en",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Arap Birliği'nin eğitim kuruluşu; Körfez eğitim bakanlıklarının tümü üyedir. Türkiye üye olmadığı için doğrudan aracı olması zor, ancak Arapça eğitim materyali/onayı ve bölgesel STEM etkinliklerine katılım için işbirliği kanalı olabilir; öncelik ABEGS ve ICESCO'dadır.",
+      "verification_status": "partially_verified",
+      "verification_notes": "www.alecso.org resolves in DNS but is blocked by the egress proxy; no official excerpt with contact details or the Director General's name was captured before the search budget ran out on 2026-09-04. Emails deliberately left empty. || 2026-09-04 (ana oturum ek araması): Resmî 'Contact us' sayfası (https://www.alecso.org/nsite/en/contact-us-en) arama özetinde santral +216 70 013 900, faks ve Centre Urbain Nord adresi görüldü; genel e-posta sayfada gizlenmiş (JavaScript) olduğundan listelenmedi."
+    },
+    {
+      "name_en": "UNESCO Regional Office for the Gulf States and Yemen (Doha)",
+      "name_tr": "UNESCO Körfez Ülkeleri ve Yemen Bölge Ofisi (Doha)",
+      "gulf_country": "Regional",
+      "category": "regional_body",
+      "city": "Doha",
+      "head_title": "Director / Representative",
+      "head_name": "",
+      "head_source_url": "",
+      "website": "https://www.unesco.org/en/fieldoffice/doha",
+      "emails": [
+        {
+          "address": "doha@unesco.org",
+          "purpose": "Ofis genel e-postası",
+          "source_url": "https://www.unesco.org/en/fieldoffice/doha/about"
+        }
+      ],
+      "phones": [
+        "+974 4020 8620"
+      ],
+      "address": "Building No. 20, Street 133, Zone 69, Lusail, Qatar",
+      "contact_form_url": "https://www.unesco.org/en/fieldoffice/doha",
+      "linkedin": "",
+      "x_twitter": "",
+      "relevance_tr": "Körfez'deki UNESCO okul ağı (ASPnet) ve STEM/eğitimde kapsayıcılık programları için bölgesel merkez; UNESCO Türkiye Milli Komisyonu aracılığıyla kurulacak temas, Uçuş Saati'nin Körfez'deki ASPnet okullarına tanıtılmasını sağlayabilir.",
+      "verification_status": "verified",
+      "verification_notes": "www.unesco.org is blocked by the egress proxy and the search budget was exhausted before contact details or the office director's name could be captured on 2026-09-04. Emails deliberately left empty. || 2026-09-04 (ana oturum ek araması): unesco.org resmî ofis sayfası arama özetinde doha@unesco.org, +974 4020 8620 ve Lusail adresi görüldü. Ofis altı Körfez ülkesi + Yemen'den sorumlu; eğitimde STEM/çocuk programlarına 'UNESCO himayesi' için başvuru kanalı."
+    }
+  ]
+}
